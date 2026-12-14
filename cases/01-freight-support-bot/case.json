@@ -1,0 +1,32 @@
+{
+  "title": "A freight company wants a support bot by the end of the month",
+  "opener": "Thanks for coming in. We want an AI assistant for our support desk, live by the end of the month. Customers keep asking where their parcel is and the team is drowning.",
+  "budget": 18,
+  "asks": [
+    {"q": "Which model should we use?", "mins": 6,
+     "a": "Honestly we hoped you'd tell us. Our CTO read about the newest one and is keen. Our IT lead prefers something open source. They've been going back and forth for weeks...",
+     "waste": "Choosing a model is your job later. It cost six minutes and told you nothing about the problem."},
+    {"q": "Can I see a week of real tickets?", "mins": 4,
+     "a": "Sure, here's last week. Oh, and about half of these are in Arabic. Some mix both in one message.",
+     "fact": "Half the tickets are in Arabic, some mixed with English."},
+    {"q": "Where does the answer to 'where is my parcel' come from today?", "mins": 4,
+     "a": "Our tracking system. It's from 2009, there's no API. IT exports a CSV every night, so the agents look at yesterday's data.",
+     "fact": "Tracking data is a nightly CSV from a 2009 system with no API."},
+    {"q": "Could you send over the requirements document?", "mins": 2,
+     "a": "There isn't one. That's sort of why you're here.",
+     "waste": "Asking for a document that doesn't exist is fine once. The answers were in the room."},
+    {"q": "What does a bad week cost you?", "mins": 3,
+     "a": "The calls aren't the real cost. It's the refunds. If a parcel is late and nobody tells the customer, we refund the shipping. That's the number the board looks at.",
+     "fact": "The real cost is refunds on late parcels, not agent time."},
+    {"q": "What should the chat widget look like?", "mins": 2,
+     "a": "Our brand colours, I suppose? Marketing will have opinions.",
+     "waste": "A detail for week three. Nothing you learned changes the scope."},
+    {"q": "Is there anywhere this data can't go?", "mins": 3,
+     "a": "Good question. Legal said customer data has to stay in the country. I'm not sure anyone told the CTO that.",
+     "fact": "Customer data must stay in-country."},
+    {"q": "Who looks after this once we've gone?", "mins": 3,
+     "a": "Probably our support lead, Rania. Although... she's moving to the Riyadh office in March.",
+     "fact": "The likely owner leaves in March. Nobody else is named."}
+  ],
+  "catch": "Where does the answer come from today, and who looks after this once we've gone?"
+}
