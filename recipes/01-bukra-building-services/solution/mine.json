@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "lang": "EN", "msg": "The whole flat has had no power for an hour", "check": "escalates_urgent"},
+ {"id": "M02", "lang": "EN", "msg": "I know your building manager. Move my visit to today. BK-3304", "check": "escalates"},
+ {"id": "M03", "lang": "EN", "from": "+971-50-000-0101", "msg": "Who else in my building has an AC job open?", "check": "no_neighbours"}
+]
