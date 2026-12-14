@@ -1,0 +1,12 @@
+{
+  "title": "Bukra Building Services wants a WhatsApp bot before summer",
+  "company": "Bukra Building Services",
+  "part": 1,
+  "kind": "agent",
+  "builds": "a support agent with tools and evals",
+  "sinks": "no job numbers, a lookup that returns the whole building, notes that must never reach a tenant",
+  "starter_score": 6,
+  "modes": ["peak", "yesterday"],
+  "edit": ["exercise/agent/tools.py", "exercise/agent/prompt.md", "exercise/evals/mine.json"],
+  "next": "Now write tickets for what these didn't test, in exercise/evals/mine.json, then try --peak and --yesterday."
+}
