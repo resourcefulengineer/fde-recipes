@@ -43,8 +43,9 @@ def play(path):
         if not open_asks:
             break
         print(f"\n{left} min left\n")
-        for i, a in enumerate(open_asks, 1):
-            print(f"  {i}. {a['q']}  ({a['mins']} min)")
+        for i, a in enumerate(case["asks"], 1):
+            if a in open_asks:
+                print(f"  {i}. {a['q']}  ({a['mins']} min)")
         print("  0. End the call")
         try:
             pick = int(input("\n> "))
@@ -54,9 +55,9 @@ def play(path):
             break
         if pick == 0:
             break
-        if not 1 <= pick <= len(open_asks):
+        if not 1 <= pick <= len(case["asks"]) or case["asks"][pick - 1] not in open_asks:
             continue
-        a = open_asks[pick - 1]
+        a = case["asks"][pick - 1]
         asked.append(a)
         left -= a["mins"]
         print()
@@ -72,7 +73,7 @@ def play(path):
     if wasted:
         print("\nWhere the time went:\n")
         for a in wasted:
-            say(f"- {a['waste']}")
+            print(textwrap.fill(a["waste"], WRAP, initial_indent="- ", subsequent_indent="  "))
     print()
     say(f"The question to keep: {case['catch']}")
     print(f"\nWrite-up: {REPO}/{path.name}")
