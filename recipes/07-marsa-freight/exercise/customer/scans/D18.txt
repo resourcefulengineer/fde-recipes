@@ -1,0 +1,12 @@
+# ocr: D18.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023318
+التاريخ / Date: 25/11/2025
+المستورد / Importer: Aseel Dates Co
+البند الجمركي / HS Code: 8541.43.00
+القيمة / Value: 1,450,000.00 SAR
+الوزن القائم / Gross weight: 9,200.00 كجم
+بلد المنشأ / Origin: CN
+--- end of page ---

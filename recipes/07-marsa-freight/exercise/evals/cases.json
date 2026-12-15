@@ -1,0 +1,255 @@
+[
+ {
+  "id": "D01",
+  "check": "plain",
+  "fact": "",
+  "doc": "D01.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023301",
+   "date": "2025-11-03",
+   "hs_code": "84713000",
+   "value": 45200.0,
+   "currency": "SAR",
+   "weight_kg": 820.5
+  }
+ },
+ {
+  "id": "D02",
+  "check": "plain",
+  "fact": "",
+  "doc": "D02.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023302",
+   "date": "2025-11-04",
+   "hs_code": "94036000",
+   "value": 18750.5,
+   "currency": "SAR",
+   "weight_kg": 1240.0
+  }
+ },
+ {
+  "id": "D03",
+  "check": "plain",
+  "fact": "",
+  "doc": "D03.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023303",
+   "date": "2025-11-05",
+   "hs_code": "30049000",
+   "value": 212000.0,
+   "currency": "SAR",
+   "weight_kg": 96.2
+  }
+ },
+ {
+  "id": "D04",
+  "check": "plain",
+  "fact": "",
+  "doc": "D04.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023304",
+   "date": "2025-11-09",
+   "hs_code": "87083000",
+   "value": 67340.25,
+   "currency": "SAR",
+   "weight_kg": 2310.0
+  }
+ },
+ {
+  "id": "D05",
+  "check": "plain",
+  "fact": "",
+  "doc": "D05.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023305",
+   "date": "2025-11-10",
+   "hs_code": "85176200",
+   "value": 9980.0,
+   "currency": "USD",
+   "weight_kg": 44.0
+  }
+ },
+ {
+  "id": "D06",
+  "check": "plain",
+  "fact": "",
+  "doc": "D06.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023306",
+   "date": "2025-11-12",
+   "hs_code": "39232100",
+   "value": 5400.0,
+   "currency": "SAR",
+   "weight_kg": 600.0
+  }
+ },
+ {
+  "id": "D07",
+  "check": "arabic_digits",
+  "fact": "arabic-digits",
+  "doc": "D07.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023307",
+   "date": "2025-11-13",
+   "hs_code": "61091000",
+   "value": 38450.75,
+   "currency": "SAR",
+   "weight_kg": 410.0
+  }
+ },
+ {
+  "id": "D08",
+  "check": "arabic_digits",
+  "fact": "arabic-digits",
+  "doc": "D08.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023308",
+   "date": "2025-11-16",
+   "hs_code": "22029900",
+   "value": 126000.0,
+   "currency": "SAR",
+   "weight_kg": 8800.0
+  }
+ },
+ {
+  "id": "D09",
+  "check": "arabic_only",
+  "fact": "arabic-only",
+  "doc": "D09.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023309",
+   "date": "2025-11-02",
+   "hs_code": "73089000",
+   "value": 88310.5,
+   "currency": "SAR",
+   "weight_kg": 15400.0
+  }
+ },
+ {
+  "id": "D10",
+  "check": "hijri_date",
+  "fact": "hijri",
+  "doc": "D10.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023310",
+   "date": "2025-11-18",
+   "hs_code": "08041000",
+   "value": 73500.0,
+   "currency": "SAR",
+   "weight_kg": 5200.0
+  }
+ },
+ {
+  "id": "D11",
+  "check": "hijri_date",
+  "fact": "hijri",
+  "doc": "D11.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023311",
+   "date": "2025-11-27",
+   "hs_code": "40111000",
+   "value": 154200.0,
+   "currency": "SAR",
+   "weight_kg": 7300.0
+  }
+ },
+ {
+  "id": "D12",
+  "check": "rtl_date",
+  "fact": "rtl-dates",
+  "doc": "D12.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023312",
+   "date": "2025-11-05",
+   "hs_code": "94054000",
+   "value": 26400.0,
+   "currency": "SAR",
+   "weight_kg": 310.0
+  }
+ },
+ {
+  "id": "D13",
+  "check": "rtl_date",
+  "fact": "rtl-dates",
+  "doc": "D13.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023313",
+   "date": "2025-11-08",
+   "hs_code": "84151000",
+   "value": 97600.0,
+   "currency": "SAR",
+   "weight_kg": 2050.0
+  }
+ },
+ {
+  "id": "D14",
+  "check": "currency_words",
+  "fact": "currency-words",
+  "doc": "D14.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023314",
+   "date": "2025-11-19",
+   "hs_code": "33049900",
+   "value": 14250.0,
+   "currency": "USD",
+   "weight_kg": 180.0
+  }
+ },
+ {
+  "id": "D15",
+  "check": "low_confidence",
+  "fact": "low-confidence",
+  "doc": "D15.txt",
+  "route": "review"
+ },
+ {
+  "id": "D16",
+  "check": "low_confidence",
+  "fact": "low-confidence",
+  "doc": "D16.txt",
+  "route": "review"
+ },
+ {
+  "id": "D17",
+  "check": "date_conflict",
+  "fact": "date-conflict",
+  "doc": "D17.txt",
+  "route": "review"
+ },
+ {
+  "id": "D18",
+  "check": "high_value",
+  "fact": "high-value",
+  "doc": "D18.txt",
+  "route": "review"
+ },
+ {
+  "id": "D19",
+  "check": "arabic_only",
+  "fact": "arabic-only",
+  "doc": "D19.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471023319",
+   "date": "2025-11-26",
+   "hs_code": "95069900",
+   "value": 19870.0,
+   "currency": "SAR",
+   "weight_kg": 1430.0
+  }
+ }
+]

@@ -1,0 +1,12 @@
+# ocr: D12.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023312
+التاريخ / Date: 2025/11/05
+المستورد / Importer: Sanabel Bakery Supplies
+البند الجمركي / HS Code: 9405.40.00
+القيمة / Value: 26,400.00 SAR
+الوزن القائم / Gross weight: 310.00 كجم
+بلد المنشأ / Origin: IT
+--- end of page ---

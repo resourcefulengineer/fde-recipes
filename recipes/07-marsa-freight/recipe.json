@@ -1,0 +1,12 @@
+{
+  "title": "Marsa Freight wants AI to read its customs documents",
+  "company": "Marsa Freight",
+  "part": 2,
+  "kind": "build",
+  "builds": "field extraction from scanned Arabic declarations, with a review queue",
+  "sinks": "Arabic-only scans, Arabic digits, Hijri dates, dates read back to front, and nobody deciding what a person should check",
+  "starter_score": 6,
+  "modes": ["nextbatch"],
+  "edit": ["exercise/reader/extract.py", "exercise/evals/mine.json"],
+  "next": "Now add cases for what these didn't test, in exercise/evals/mine.json, then try --nextbatch: a week of scans from Jeddah."
+}

@@ -1,0 +1,12 @@
+# ocr: D13.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023313
+التاريخ / Date: 1447/05/17 هـ
+المستورد / Importer: Tilal Building Materials
+البند الجمركي / HS Code: 8415.10.00
+القيمة / Value: 97,600.00 SAR
+الوزن القائم / Gross weight: 2,050.00 كجم
+بلد المنشأ / Origin: CN
+--- end of page ---

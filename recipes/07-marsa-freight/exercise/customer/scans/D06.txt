@@ -1,0 +1,12 @@
+# ocr: D06.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471023306
+Date: 12/11/2025
+Importer: Bayt Al Athath Furniture
+HS Code: 3923.21.00
+Value: 5,400.00 SAR
+Gross weight: 600.00 KG
+Origin: TR
+--- end of page ---

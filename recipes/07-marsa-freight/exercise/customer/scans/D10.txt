@@ -1,0 +1,13 @@
+# ocr: D10.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023310
+التاريخ / Date: 27/05/1447 هـ
+التاريخ الميلادي / Gregorian date: 18/11/2025
+المستورد / Importer: Falak Lighting
+البند الجمركي / HS Code: 0804.10.00
+القيمة / Value: 73,500.00 SAR
+الوزن القائم / Gross weight: 5,200.00 كجم
+بلد المنشأ / Origin: EG
+--- end of page ---

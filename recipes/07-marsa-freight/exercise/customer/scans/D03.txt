@@ -1,0 +1,12 @@
+# ocr: D03.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023303
+التاريخ / Date: 05/11/2025
+المستورد / Importer: Qimma Medical Supplies
+البند الجمركي / HS Code: 3004.90.00
+القيمة / Value: 212,000.00 SAR
+الوزن القائم / Gross weight: 96.20 كجم
+بلد المنشأ / Origin: IN
+--- end of page ---

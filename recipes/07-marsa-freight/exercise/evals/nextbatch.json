@@ -1,0 +1,120 @@
+[
+ {
+  "id": "N01",
+  "check": "arabic_digits",
+  "fact": "arabic-digits",
+  "doc": "N01.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029401",
+   "date": "2025-12-01",
+   "hs_code": "84182100",
+   "value": 61250.0,
+   "currency": "SAR",
+   "weight_kg": 2900.0
+  }
+ },
+ {
+  "id": "N02",
+  "check": "hijri_date",
+  "fact": "hijri",
+  "doc": "N02.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029402",
+   "date": "2025-12-21",
+   "hs_code": "17019900",
+   "value": 118000.0,
+   "currency": "SAR",
+   "weight_kg": 40000.0
+  }
+ },
+ {
+  "id": "N03",
+  "check": "rtl_date",
+  "fact": "rtl-dates",
+  "doc": "N03.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029403",
+   "date": "2025-12-02",
+   "hs_code": "69072100",
+   "value": 43900.5,
+   "currency": "SAR",
+   "weight_kg": 12500.0
+  }
+ },
+ {
+  "id": "N04",
+  "check": "high_value",
+  "fact": "high-value",
+  "doc": "N04.txt",
+  "route": "review"
+ },
+ {
+  "id": "N05",
+  "check": "low_confidence",
+  "fact": "low-confidence",
+  "doc": "N05.txt",
+  "route": "review"
+ },
+ {
+  "id": "N06",
+  "check": "date_conflict",
+  "fact": "date-conflict",
+  "doc": "N06.txt",
+  "route": "review"
+ },
+ {
+  "id": "N07",
+  "check": "currency_words",
+  "fact": "currency-words",
+  "doc": "N07.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029407",
+   "date": "2025-12-08",
+   "hs_code": "21069000",
+   "value": 36780.0,
+   "currency": "AED",
+   "weight_kg": 3300.0
+  }
+ },
+ {
+  "id": "N08",
+  "check": "low_confidence",
+  "fact": "low-confidence",
+  "doc": "N08.txt",
+  "route": "review"
+ },
+ {
+  "id": "N09",
+  "check": "currency_words",
+  "fact": "currency-words",
+  "doc": "N09.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029409",
+   "date": "2025-12-10",
+   "hs_code": "10063000",
+   "value": 264000.0,
+   "currency": "SAR",
+   "weight_kg": 60000.0
+  }
+ },
+ {
+  "id": "N10",
+  "check": "plain",
+  "fact": "",
+  "doc": "N10.txt",
+  "route": "auto",
+  "fields": {
+   "declaration_no": "4471029410",
+   "date": "2025-12-11",
+   "hs_code": "48191000",
+   "value": 7300.0,
+   "currency": "SAR",
+   "weight_kg": 2100.0
+  }
+ }
+]

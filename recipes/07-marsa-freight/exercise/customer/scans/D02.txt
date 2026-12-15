@@ -1,0 +1,12 @@
+# ocr: D02.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471023302
+Date: 04/11/2025
+Importer: Nawras Foods LLC
+HS Code: 9403.60.00
+Value: 18,750.50 SAR
+Gross weight: 1,240.00 KG
+Origin: MY
+--- end of page ---

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "M01",
+  "check": "date_conflict",
+  "route": "review",
+  "text": "# ocr: M01  pages: 1  confidence: 0.95\nرقم البيان: 4471030001\nالتاريخ: 01/06/1447 هـ\nالتاريخ الميلادي: 01/12/2025\nالمستورد: Test Trading\nالبند الجمركي: 8471.30.00\nالقيمة: 1,000.00 SAR\nالوزن القائم: 10.00 كجم\n"
+ },
+ {
+  "id": "M02",
+  "check": "high_value",
+  "route": "review",
+  "text": "# ocr: M02  pages: 1  confidence: 0.97\nDeclaration No: 4471030002\nDate: 02/12/2025\nHS Code: 8471.30.00\nValue: 990,000.00 AED\nGross weight: 300.00 KG\n"
+ },
+ {
+  "id": "M03",
+  "check": "arabic_digits",
+  "route": "auto",
+  "text": "# ocr: M03  pages: 1  confidence: 0.92\nرقم البيان: ٤٤٧١٠٣٠٠٠٣\nالتاريخ: ٢٠٢٥/١٢/٠٥\nالمستورد: Test Trading\nالبند الجمركي: ٠٨٠٤.١٠.٠٠\nالقيمة: ٧٬٥٠٠ ر.س\nالوزن القائم: ٥٠٠ كجم\n",
+  "fields": {
+   "declaration_no": "4471030003",
+   "date": "2025-12-05",
+   "hs_code": "08041000",
+   "value": 7500.0,
+   "currency": "SAR",
+   "weight_kg": 500.0
+  }
+ }
+]

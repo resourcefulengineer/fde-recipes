@@ -1,0 +1,12 @@
+# ocr: D04.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023304
+التاريخ / Date: 09/11/2025
+المستورد / Importer: Rimal Auto Parts
+البند الجمركي / HS Code: 8708.30.00
+القيمة / Value: 67,340.25 SAR
+الوزن القائم / Gross weight: 2,310.00 كجم
+بلد المنشأ / Origin: JP
+--- end of page ---

@@ -1,0 +1,12 @@
+# ocr: N10.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471029410
+Date: 11/12/2025
+Importer: Durra Rice Traders
+HS Code: 4819.10.00
+Value: 7,300.00 SAR
+Gross weight: 2,100.00 KG
+Origin: SA
+--- end of page ---

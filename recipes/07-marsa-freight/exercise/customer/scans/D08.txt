@@ -1,0 +1,12 @@
+# ocr: D08.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: ٤٤٧١٠٢٣٣٠٨
+التاريخ / Date: ١٦/١١/٢٠٢٥
+المستورد / Importer: Zahra Cosmetics
+البند الجمركي / HS Code: ٢٢٠٢.٩٩.٠٠
+القيمة / Value: ١٢٦٬٠٠٠٫٠٠ SAR
+الوزن القائم / Gross weight: ٨٬٨٠٠٫٠٠ كجم
+بلد المنشأ / Origin: AE
+--- end of page ---

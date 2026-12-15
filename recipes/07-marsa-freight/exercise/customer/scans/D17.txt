@@ -1,0 +1,13 @@
+# ocr: D17.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023317
+التاريخ / Date: 03/06/1447 هـ
+التاريخ الميلادي / Gregorian date: 14/12/2025
+المستورد / Importer: Diyafa Hotel Supplies
+البند الجمركي / HS Code: 7214.20.00
+القيمة / Value: 402,000.00 SAR
+الوزن القائم / Gross weight: 48,000.00 كجم
+بلد المنشأ / Origin: OM
+--- end of page ---

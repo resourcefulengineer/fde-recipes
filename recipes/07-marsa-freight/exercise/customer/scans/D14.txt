@@ -1,0 +1,12 @@
+# ocr: D14.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023314
+التاريخ / Date: 19/11/2025
+المستورد / Importer: Marjan Textiles
+البند الجمركي / HS Code: 3304.99.00
+القيمة / Value: 14,250.00 دولار أمريكي
+الوزن القائم / Gross weight: 180.00 كجم
+بلد المنشأ / Origin: FR
+--- end of page ---

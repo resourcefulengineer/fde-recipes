@@ -1,0 +1,12 @@
+# ocr: N07.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: ٤٤٧١٠٢٩٤٠٧
+التاريخ / Date: ٠٨/١٢/٢٠٢٥
+المستورد / Importer: Afaq IT
+البند الجمركي / HS Code: ٢١٠٦.٩٠.٠٠
+القيمة / Value: ٣٦٬٧٨٠٫٠٠ درهم إماراتي
+الوزن القائم / Gross weight: ٣٬٣٠٠٫٠٠ كجم
+بلد المنشأ / Origin: AE
+--- end of page ---

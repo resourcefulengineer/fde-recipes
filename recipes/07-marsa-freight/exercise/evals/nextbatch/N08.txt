@@ -1,0 +1,11 @@
+# ocr: N08.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471029408
+التاريخ / Date: 09/12/2025
+المستورد / Importer: Bahr Marine Supply
+القيمة / Value: 15,400.00 SAR
+الوزن القائم / Gross weight: 880.00 كجم
+بلد المنشأ / Origin: CN
+--- end of page ---

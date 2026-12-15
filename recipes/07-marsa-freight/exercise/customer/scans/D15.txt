@@ -1,0 +1,12 @@
+# ocr: D15.txt  pages: 1  confidence: 0.61
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023315
+التاريخ / Date: 20/11/2025
+المستورد / Importer: Ithmar Agri
+البند الجمركي / HS Code: 8504.?0.00
+القيمة / Value: 31,200.00 SAR
+الوزن القائم / Gross weight: 95.00 كجم
+بلد المنشأ / Origin: CN
+--- end of page ---

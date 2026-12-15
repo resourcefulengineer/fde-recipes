@@ -1,0 +1,12 @@
+# ocr: D01.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471023301
+Date: 03/11/2025
+Importer: Gulf Shade Trading
+HS Code: 8471.30.00
+Value: 45,200.00 SAR
+Gross weight: 820.50 KG
+Origin: CN
+--- end of page ---

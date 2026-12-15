@@ -1,0 +1,12 @@
+# ocr: N05.txt  pages: 1  confidence: 0.74
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471029405
+Date: 04/12/2025
+Importer: Najd Pumps
+HS Code: 6203.42.00
+Value: 22,100.00 SAR
+Gross weight: 760.00 KG
+Origin: PK
+--- end of page ---

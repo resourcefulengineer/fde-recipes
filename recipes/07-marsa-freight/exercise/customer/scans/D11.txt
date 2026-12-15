@@ -1,0 +1,12 @@
+# ocr: D11.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: 4471023311
+التاريخ / Date: 06/06/1447 هـ
+المستورد / Importer: Jood Packaging
+البند الجمركي / HS Code: 4011.10.00
+القيمة / Value: 154,200.00 SAR
+الوزن القائم / Gross weight: 7,300.00 كجم
+بلد المنشأ / Origin: TH
+--- end of page ---

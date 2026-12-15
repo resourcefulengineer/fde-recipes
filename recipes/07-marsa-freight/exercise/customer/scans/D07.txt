@@ -1,0 +1,12 @@
+# ocr: D07.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+رقم البيان / Declaration No: ٤٤٧١٠٢٣٣٠٧
+التاريخ / Date: ١٣/١١/٢٠٢٥
+المستورد / Importer: Hadaf Sports Co
+البند الجمركي / HS Code: ٦١٠٩.١٠.٠٠
+القيمة / Value: ٣٨٬٤٥٠٫٧٥ SAR
+الوزن القائم / Gross weight: ٤١٠٫٠٠ كجم
+بلد المنشأ / Origin: BD
+--- end of page ---

@@ -1,0 +1,12 @@
+# ocr: D05.txt  pages: 1  confidence: 0.94
+بيان جمركي - استيراد
+CUSTOMS DECLARATION - IMPORT
+المنفذ / Port: ميناء الملك عبدالعزيز بالدمام
+Declaration No: 4471023305
+Date: 10/11/2025
+Importer: Sadeem Electronics
+HS Code: 8517.62.00
+Value: 9,980.00 USD
+Gross weight: 44.00 KG
+Origin: VN
+--- end of page ---
