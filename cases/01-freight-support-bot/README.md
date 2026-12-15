@@ -1,4 +1,4 @@
-# 01. A freight company wants a support bot by the end of the month
+# Warm-up: a freight company wants a support bot by the end of the month
 
 A regional freight company wants an AI assistant for its support desk, live in a few weeks.
 Customers keep asking where their parcel is and the team can't keep up. You have eighteen
@@ -8,7 +8,7 @@ The company and the people are fictional. The shape isn't.
 
 ## Play it
 
-    python3 recipes.py 01
+    python3 recipes.py warmup
 
 Play it before you read on. The rest of this page gives the answers away.
 
