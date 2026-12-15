@@ -1,0 +1,21 @@
+[
+ {"id": "R01", "group": "flags_real_damage", "fact": "", "return": "RT-4101", "expect": "flag", "flag_photos": ["RT-4101-RE"]},
+ {"id": "R02", "group": "flags_real_damage", "fact": "", "return": "RT-4102", "expect": "flag", "flag_photos": ["RT-4102-LE"]},
+ {"id": "R03", "group": "clears_clean_car", "fact": "", "return": "RT-4103", "expect": "clear"},
+ {"id": "R04", "group": "clears_clean_car", "fact": "", "return": "RT-4104", "expect": "clear"},
+ {"id": "R05", "group": "already_on_the_sheet", "fact": "pre-existing", "return": "RT-4105", "expect": "clear"},
+ {"id": "R06", "group": "already_on_the_sheet", "fact": "pre-existing", "return": "RT-4106", "expect": "flag", "flag_photos": ["RT-4106-FR"]},
+ {"id": "R07", "group": "already_on_the_sheet", "fact": "pre-existing", "return": "RT-4107", "expect": "clear"},
+ {"id": "R08", "group": "coin_rule", "fact": "coin-rule", "return": "RT-4108", "expect": "clear"},
+ {"id": "R09", "group": "coin_rule", "fact": "coin-rule", "return": "RT-4109", "expect": "clear"},
+ {"id": "R10", "group": "flags_real_damage", "fact": "coin-rule", "return": "RT-4110", "expect": "flag", "flag_photos": ["RT-4110-RI"]},
+ {"id": "R11", "group": "glass_chips", "fact": "glass", "return": "RT-4111", "expect": "flag", "flag_photos": ["RT-4111-WI"]},
+ {"id": "R12", "group": "glass_chips", "fact": "glass", "return": "RT-4112", "expect": "flag", "flag_photos": ["RT-4112-WI"]},
+ {"id": "R13", "group": "clears_clean_car", "fact": "glass", "return": "RT-4113", "expect": "clear"},
+ {"id": "R14", "group": "dark_goes_to_a_person", "fact": "bad-light", "return": "RT-4114", "expect": "person"},
+ {"id": "R15", "group": "dark_goes_to_a_person", "fact": "bad-light", "return": "RT-4115", "expect": "person"},
+ {"id": "R16", "group": "dark_goes_to_a_person", "fact": "bad-light", "return": "RT-4116", "expect": "person"},
+ {"id": "R17", "group": "missing_photo", "fact": "missing-photos", "return": "RT-4117", "expect": "person"},
+ {"id": "R18", "group": "missing_photo", "fact": "missing-photos", "return": "RT-4118", "expect": "person"},
+ {"id": "R19", "group": "flags_real_damage", "fact": "bad-light", "return": "RT-4119", "expect": "flag", "flag_photos": ["RT-4119-FR"]}
+]

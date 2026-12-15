@@ -1,0 +1,12 @@
+{
+  "title": "Rimal Rent-a-Car wants AI to check return photos for damage",
+  "company": "Rimal Rent-a-Car",
+  "part": 1,
+  "kind": "build",
+  "builds": "photo triage with a person in the loop",
+  "sinks": "photos in bad light, damage already on the checkout sheet, every false flag a customer dispute",
+  "starter_score": 7,
+  "modes": ["night"],
+  "edit": ["exercise/triage.py", "exercise/evals/mine.json"],
+  "next": "Now add returns to exercise/evals/mine.json for what these didn't test, then try --night."
+}

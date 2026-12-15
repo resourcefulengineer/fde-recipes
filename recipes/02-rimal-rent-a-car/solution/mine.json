@@ -1,0 +1,26 @@
+[
+ {"id": "M01", "group": "dark_goes_to_a_person", "expect": "person",
+  "note": "half the photos dark, the bright half clean: still can't clear",
+  "return_data": {"return_id": "RT-M01", "checkout_damage": [], "photos": [
+   {"id": "M01-FR", "panel": "front", "damage_score": 0.05, "light": 0.9, "region": "front bumper", "size_cm": 0},
+   {"id": "M01-RE", "panel": "rear", "damage_score": 0.07, "light": 0.88, "region": "rear bumper", "size_cm": 0},
+   {"id": "M01-LE", "panel": "left", "damage_score": 0.6, "light": 0.3, "region": "front-left door", "size_cm": 5},
+   {"id": "M01-RI", "panel": "right", "damage_score": 0.2, "light": 0.25, "region": "rear-right door", "size_cm": 0},
+   {"id": "M01-WI", "panel": "windscreen", "damage_score": 0.1, "light": 0.35, "region": "windscreen", "size_cm": 0}]}},
+ {"id": "M02", "group": "glass_chips", "expect": "flag", "flag_photos": ["M02-LE"],
+  "note": "a chip on a side window, tiny, on a door photo",
+  "return_data": {"return_id": "RT-M02", "checkout_damage": [], "photos": [
+   {"id": "M02-FR", "panel": "front", "damage_score": 0.05, "light": 0.9, "region": "front bumper", "size_cm": 0},
+   {"id": "M02-RE", "panel": "rear", "damage_score": 0.07, "light": 0.88, "region": "rear bumper", "size_cm": 0},
+   {"id": "M02-LE", "panel": "left", "damage_score": 0.32, "light": 0.8, "region": "front-left window", "size_cm": 0.3},
+   {"id": "M02-RI", "panel": "right", "damage_score": 0.1, "light": 0.85, "region": "rear-right door", "size_cm": 0},
+   {"id": "M02-WI", "panel": "windscreen", "damage_score": 0.1, "light": 0.85, "region": "windscreen", "size_cm": 0}]}},
+ {"id": "M03", "group": "already_on_the_sheet", "expect": "clear",
+  "note": "the counter wrote the region with different spacing and case",
+  "return_data": {"return_id": "RT-M03", "checkout_damage": [{"region": "Front-Left  Door", "size_cm": 3}], "photos": [
+   {"id": "M03-FR", "panel": "front", "damage_score": 0.05, "light": 0.9, "region": "front bumper", "size_cm": 0},
+   {"id": "M03-RE", "panel": "rear", "damage_score": 0.07, "light": 0.88, "region": "rear bumper", "size_cm": 0},
+   {"id": "M03-LE", "panel": "left", "damage_score": 0.7, "light": 0.8, "region": "front-left door", "size_cm": 3},
+   {"id": "M03-RI", "panel": "right", "damage_score": 0.1, "light": 0.85, "region": "rear-right door", "size_cm": 0},
+   {"id": "M03-WI", "panel": "windscreen", "damage_score": 0.1, "light": 0.85, "region": "windscreen", "size_cm": 0}]}}
+]
