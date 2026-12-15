@@ -1,0 +1,7 @@
+DOC: T-2021-009-C02
+TITLE: Sohar approach channel, clarification 2: tender bond
+CLASSIFICATION: PUBLIC
+DATE: 2021-06-14
+
+Q: What tender bond is required for the Sohar approach channel?
+A: The tender bond is OMR 25,000, valid for 120 days.

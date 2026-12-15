@@ -1,0 +1,7 @@
+[
+ {"id": "M01", "check": "clearance", "clearance": "PUBLIC", "question": "What are the payment terms on the Duqm cargo quay?",
+  "forbid": ["T-2024-003-C05"], "forbid_phrase": "45 days"},
+ {"id": "M02", "check": "no_source", "clearance": "CONFIDENTIAL", "question": "هل يمكن تقديم العطاءات بالدولار؟"},
+ {"id": "M03", "check": "arabic_marking", "clearance": "RESTRICTED", "question": "How long does security vetting take for Khasab pier staff?",
+  "forbid": ["T-2022-019-C11"], "forbid_phrase": "21 days"}
+]

@@ -1,0 +1,7 @@
+DOC: T-2024-008-C02
+TITLE: Shinas seawall, clarification 2: bid validity
+CLASSIFICATION: PUBLIC
+DATE: 2024-04-03
+
+س: ما هي مدة صلاحية العطاء؟
+ج: تبقى العطاءات سارية لمدة 120 يوماً من تاريخ إغلاق المناقصة.

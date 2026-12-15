@@ -1,0 +1,8 @@
+DOC: T-2023-015-C06
+TITLE: Masirah jetty, clarification 6: liquidated damages
+CLASSIFICATION: PUBLIC
+DATE: 2023-09-11
+SUPERSEDED BY: T-2023-015-A02
+
+Q: What are the liquidated damages for delay on the Masirah jetty?
+A: Liquidated damages are OMR 1,000 per day of delay.

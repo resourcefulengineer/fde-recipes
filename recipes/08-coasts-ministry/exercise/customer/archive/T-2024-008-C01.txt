@@ -1,0 +1,7 @@
+DOC: T-2024-008-C01
+TITLE: Shinas seawall, clarification 1: in-country value
+CLASSIFICATION: PUBLIC
+DATE: 2024-04-03
+
+س: ما هي نسبة القيمة المحلية المضافة المطلوبة في مناقصة جدار شناص البحري؟
+ج: يجب ألا تقل نسبة القيمة المحلية المضافة عن 30 بالمئة من قيمة العقد.

@@ -1,0 +1,7 @@
+DOC: T-2024-003-C05
+TITLE: Duqm cargo quay, clarification 5: payment terms
+CLASSIFICATION: INTERNAL
+DATE: 2024-02-08
+
+Q: What are the payment terms for interim payments on the Duqm cargo quay?
+A: Payment is made within 45 days of a certified interim payment certificate.

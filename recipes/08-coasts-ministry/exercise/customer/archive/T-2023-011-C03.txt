@@ -1,0 +1,8 @@
+DOC: T-2023-011-C03
+TITLE: Duqm fishing harbour, clarification 3: performance bond
+CLASSIFICATION: PUBLIC
+DATE: 2023-06-02
+SUPERSEDED BY: T-2023-011-A01
+
+Q: What performance bond is required for the Duqm fishing harbour?
+A: The performance bond is 5 percent of the contract value.

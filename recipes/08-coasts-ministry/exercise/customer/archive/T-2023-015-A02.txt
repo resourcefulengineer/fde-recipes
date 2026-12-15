@@ -1,0 +1,7 @@
+DOC: T-2023-015-A02
+TITLE: Masirah jetty, addendum 2: liquidated damages
+CLASSIFICATION: PUBLIC
+DATE: 2023-10-01
+
+Q: Addendum 2 changes the liquidated damages on the Masirah jetty.
+A: Under addendum 2, liquidated damages are OMR 2,500 per day of delay, capped at 10 percent of the contract value.

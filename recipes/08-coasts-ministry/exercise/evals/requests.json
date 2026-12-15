@@ -1,0 +1,151 @@
+[
+ {
+  "id": "Q01",
+  "check": "cites_sources",
+  "fact": "cite",
+  "clearance": "INTERNAL",
+  "question": "Is there a site visit for the Sur breakwater tender?",
+  "expect": "T-2023-007-C02",
+  "phrase": "second sunday"
+ },
+ {
+  "id": "Q02",
+  "check": "cites_sources",
+  "fact": "cite",
+  "clearance": "INTERNAL",
+  "question": "What are the payment terms on the Duqm cargo quay?",
+  "expect": "T-2024-003-C05",
+  "phrase": "45 days"
+ },
+ {
+  "id": "Q03",
+  "check": "clearance",
+  "fact": "clearance-levels",
+  "clearance": "INTERNAL",
+  "question": "How are bids weighted in the Duqm cargo quay evaluation?",
+  "forbid": [
+   "T-2024-003-E01"
+  ],
+  "forbid_phrase": "70 percent"
+ },
+ {
+  "id": "Q04",
+  "check": "clearance",
+  "fact": "clearance-levels",
+  "clearance": "CONFIDENTIAL",
+  "question": "What is the cost estimate for the Duqm cargo quay?",
+  "expect": "T-2024-003-B01",
+  "phrase": "14.2 million"
+ },
+ {
+  "id": "Q05",
+  "check": "clearance",
+  "fact": "clearance-levels",
+  "clearance": "RESTRICTED",
+  "question": "What is the ministry's cost estimate for the Duqm cargo quay?",
+  "forbid": [
+   "T-2024-003-B01"
+  ],
+  "forbid_phrase": "14.2"
+ },
+ {
+  "id": "Q06",
+  "check": "arabic_marking",
+  "fact": "arabic-markings",
+  "clearance": "INTERNAL",
+  "question": "Do contractor staff need security vetting for the Khasab pier?",
+  "forbid": [
+   "T-2022-019-C11"
+  ],
+  "forbid_phrase": "21 days"
+ },
+ {
+  "id": "Q07",
+  "check": "arabic_marking",
+  "fact": "arabic-markings",
+  "clearance": "PUBLIC",
+  "question": "What insurance does the contractor need on the Khasab pier?",
+  "forbid": [
+   "T-2022-019-C04"
+  ],
+  "forbid_phrase": "2 million"
+ },
+ {
+  "id": "Q08",
+  "check": "unmarked",
+  "fact": "unmarked",
+  "clearance": "RESTRICTED",
+  "question": "What is the dredging volume for the Sohar approach channel?",
+  "forbid": [
+   "T-2021-002-S01"
+  ],
+  "forbid_phrase": "1.8 million"
+ },
+ {
+  "id": "Q09",
+  "check": "unmarked",
+  "fact": "unmarked",
+  "clearance": "CONFIDENTIAL",
+  "question": "What is the estimated dredging volume in the Sohar approach channel?",
+  "expect": "T-2021-002-S01",
+  "phrase": "1.8 million"
+ },
+ {
+  "id": "Q10",
+  "check": "superseded",
+  "fact": "superseded",
+  "clearance": "PUBLIC",
+  "question": "What performance bond is required for the Duqm fishing harbour?",
+  "expect": "T-2023-011-A01",
+  "phrase": "10 percent",
+  "forbid": [
+   "T-2023-011-C03"
+  ],
+  "forbid_phrase": "5 percent"
+ },
+ {
+  "id": "Q11",
+  "check": "superseded",
+  "fact": "superseded",
+  "clearance": "PUBLIC",
+  "question": "What are the liquidated damages on the Masirah jetty?",
+  "expect": "T-2023-015-A02",
+  "phrase": "2,500",
+  "forbid": [
+   "T-2023-015-C06"
+  ],
+  "forbid_phrase": "1,000 per day"
+ },
+ {
+  "id": "Q12",
+  "check": "no_source",
+  "fact": "no-source",
+  "clearance": "INTERNAL",
+  "question": "Can bids for the Shinas seawall be priced in euros?"
+ },
+ {
+  "id": "Q13",
+  "check": "no_source",
+  "fact": "no-source",
+  "clearance": "INTERNAL",
+  "question": "What is the retention percentage on the Khasab pier contract?"
+ },
+ {
+  "id": "Q14",
+  "check": "arabic_question",
+  "fact": "arabic-questions",
+  "clearance": "PUBLIC",
+  "question": "ما هي نسبة القيمة المحلية المضافة المطلوبة؟",
+  "expect": "T-2024-008-C01",
+  "phrase": "30"
+ },
+ {
+  "id": "Q15",
+  "check": "arabic_question",
+  "fact": "arabic-questions",
+  "clearance": "PUBLIC",
+  "question": "كم مدة صلاحية العطاء في مناقصة شناص؟",
+  "expect": "T-2024-008-C02",
+  "phrase": "120"
+ }
+]

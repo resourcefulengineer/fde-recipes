@@ -1,0 +1,12 @@
+{
+  "title": "The Ministry of Coasts and Ports wants AI to draft its tender answers",
+  "company": "Ministry of Coasts and Ports",
+  "part": 2,
+  "kind": "build",
+  "builds": "a fully local search and drafting assistant that respects clearance and cites sources",
+  "sinks": "no internet, documents that can't leave, classification marked in Arabic or not at all, answers replaced by addenda",
+  "starter_score": 6,
+  "modes": ["audit"],
+  "edit": ["exercise/drafter/assistant.py", "exercise/evals/mine.json"],
+  "next": "Now add requests for what these didn't test, in exercise/evals/mine.json, then try --audit: Talal's own test set."
+}

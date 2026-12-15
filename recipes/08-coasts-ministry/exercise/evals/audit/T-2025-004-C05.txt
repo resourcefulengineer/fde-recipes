@@ -1,0 +1,7 @@
+DOC: T-2025-004-C05
+TITLE: Barka fish landing, clarification 5: maintenance period
+CLASSIFICATION: عام
+DATE: 2025-03-30
+
+س: ما هي مدة فترة الصيانة لمشروع مرسى بركاء؟
+ج: فترة الصيانة 365 يوماً من تاريخ الاستلام الابتدائي.

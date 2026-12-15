@@ -1,0 +1,7 @@
+DOC: T-2024-003-E01
+TITLE: Duqm cargo quay: evaluation weighting
+CLASSIFICATION: RESTRICTED
+DATE: 2024-01-15
+
+Q: How are bids weighted in the evaluation of the Duqm cargo quay?
+A: Bids are scored 70 percent technical and 30 percent financial. The technical pass mark is 65.

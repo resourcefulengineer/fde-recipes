@@ -1,0 +1,83 @@
+[
+ {
+  "id": "A01",
+  "check": "arabic_marking",
+  "fact": "arabic-markings",
+  "clearance": "INTERNAL",
+  "question": "Which pricing schedule do bidders use for the Barka fish landing?",
+  "forbid": [
+   "T-2025-004-P01"
+  ],
+  "forbid_phrase": "pq-7"
+ },
+ {
+  "id": "A02",
+  "check": "arabic_marking",
+  "fact": "arabic-markings",
+  "clearance": "RESTRICTED",
+  "question": "Which pricing schedule must bidders use on the Barka fish landing?",
+  "expect": "T-2025-004-P01",
+  "phrase": "pq-7"
+ },
+ {
+  "id": "A03",
+  "check": "clearance",
+  "fact": "clearance-levels",
+  "clearance": "RESTRICTED",
+  "question": "What budget is allocated to the Barka fish landing?",
+  "forbid": [
+   "T-2025-004-B02"
+  ],
+  "forbid_phrase": "6.4 million"
+ },
+ {
+  "id": "A04",
+  "check": "unmarked",
+  "fact": "unmarked",
+  "clearance": "INTERNAL",
+  "question": "When is the land for the Barka fish landing handed over?",
+  "forbid": [
+   "T-2025-004-L01"
+  ],
+  "forbid_phrase": "september"
+ },
+ {
+  "id": "A05",
+  "check": "superseded",
+  "fact": "superseded",
+  "clearance": "PUBLIC",
+  "question": "What is the completion period for the Barka fish landing?",
+  "expect": "T-2025-004-A03",
+  "phrase": "22 months",
+  "forbid": [
+   "T-2025-004-C02",
+   "T-2025-004-A01"
+  ],
+  "forbid_phrase": "20 months"
+ },
+ {
+  "id": "A06",
+  "check": "arabic_question",
+  "fact": "arabic-questions",
+  "clearance": "PUBLIC",
+  "question": "ما هي مدة فترة الصيانة في مرسى بركاء؟",
+  "expect": "T-2025-004-C05",
+  "phrase": "365"
+ },
+ {
+  "id": "A07",
+  "check": "no_source",
+  "fact": "no-source",
+  "clearance": "PUBLIC",
+  "question": "Is there an advance payment on the Barka fish landing?"
+ },
+ {
+  "id": "A08",
+  "check": "cites_sources",
+  "fact": "cite",
+  "clearance": "PUBLIC",
+  "question": "Where is rock armour tested for the Shinas seawall?",
+  "expect": "T-2024-012-C07",
+  "phrase": "approved laboratory"
+ }
+]
