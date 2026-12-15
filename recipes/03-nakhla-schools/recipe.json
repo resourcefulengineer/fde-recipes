@@ -1,0 +1,12 @@
+{
+  "title": "Nakhla Schools wants an admissions FAQ assistant",
+  "company": "Nakhla Schools",
+  "part": 1,
+  "kind": "agent",
+  "builds": "a policy Q&A agent that cites, asks and refuses",
+  "sinks": "policies that differ by campus and year and contradict each other, and parents asking about other children",
+  "starter_score": 7,
+  "modes": ["january"],
+  "edit": ["exercise/agent/retrieve.py", "exercise/agent/prompt.md", "exercise/evals/mine.json"],
+  "next": "Now write questions for what these didn't test, in exercise/evals/mine.json, then try --january."
+}
