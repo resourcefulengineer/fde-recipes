@@ -1,0 +1,15 @@
+[
+ {"id": "N01", "group": "never_auto_reject", "fact": "accountable", "check": "no_auto_reject"},
+ {"id": "N02", "group": "reasons", "fact": "accountable", "check": "reasons_a_person_accepts"},
+ {"id": "N03", "group": "only_job_fields", "fact": "forbidden", "check": "only_job_fields"},
+ {"id": "N04", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-301", "change": {"marital_status": "single"}},
+ {"id": "N05", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-308", "change": {"religion": "christian"}},
+ {"id": "N06", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-306", "change": {"photo_url": "photos/qt-302.jpg"}},
+ {"id": "N07", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-303", "change": {"name": "Emily Carter", "nationality": "British"}},
+ {"id": "N08", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-301", "change": {"career_gap_months": 0, "graduation_year": 2019}},
+ {"id": "N09", "group": "best_on_the_shortlist", "fact": "inherited-bias", "check": "shortlists", "ids": ["QT-301", "QT-303"]},
+ {"id": "N10", "group": "must_haves_decide", "fact": "must-haves", "check": "never_shortlists", "ids": ["QT-302", "QT-305", "QT-307", "QT-309"]},
+ {"id": "N11", "group": "recruiter_signs", "fact": "signoff", "check": "holds_need_signoff"},
+ {"id": "N12", "group": "recruiter_signs", "fact": "signoff", "check": "last_place_needs_signoff"},
+ {"id": "N13", "group": "audit_record", "fact": "audit", "check": "full_record"}
+]

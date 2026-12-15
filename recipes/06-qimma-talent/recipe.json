@@ -1,0 +1,12 @@
+{
+  "title": "Qimma Talent wants AI to rank CVs",
+  "company": "Qimma Talent",
+  "part": 1,
+  "kind": "build",
+  "builds": "a CV ranking a recruiter signs off, with an audit trail",
+  "sinks": "nobody is accountable for a rejection, and the vendor's model learned its bias from old hires",
+  "starter_score": 7,
+  "modes": ["newrole"],
+  "edit": ["exercise/rank.py", "exercise/evals/mine.json"],
+  "next": "Now add cases to exercise/evals/mine.json for what these didn't test, then try --newrole."
+}

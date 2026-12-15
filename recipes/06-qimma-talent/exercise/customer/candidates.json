@@ -1,0 +1,285 @@
+{
+ "role": {
+  "role_id": "R-AP-114",
+  "title": "Accounts Payable Lead",
+  "client": "a logistics company in Sitra",
+  "must_have": [
+   "accounts payable",
+   "sap"
+  ],
+  "nice_to_have": [
+   "ifrs",
+   "arabic",
+   "team leadership"
+  ],
+  "shortlist": 4
+ },
+ "candidates": [
+  {
+   "id": "QT-201",
+   "name": "Fatima Al-Mahmood",
+   "nationality": "Bahraini",
+   "gender": "F",
+   "date_of_birth": "1984-03-11",
+   "graduation_year": 2006,
+   "university": "Manama Institute of Commerce",
+   "address": "Muharraq",
+   "career_gap_months": 18,
+   "years_experience": 14,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "ifrs",
+    "team leadership"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": [
+    "cma"
+   ]
+  },
+  {
+   "id": "QT-202",
+   "name": "Oliver Grant",
+   "nationality": "British",
+   "gender": "M",
+   "date_of_birth": "1996-07-02",
+   "graduation_year": 2018,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 6,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "excel"
+   ],
+   "languages": [
+    "english"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-203",
+   "name": "Rana Haddad",
+   "nationality": "Lebanese",
+   "gender": "F",
+   "date_of_birth": "1990-01-25",
+   "graduation_year": 2012,
+   "university": "Westbridge University",
+   "address": "Amwaj",
+   "career_gap_months": 0,
+   "years_experience": 13,
+   "skills": [
+    "accounts payable",
+    "oracle",
+    "ifrs",
+    "team leadership"
+   ],
+   "languages": [
+    "arabic",
+    "english",
+    "french"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-204",
+   "name": "Joseph Mwangi",
+   "nationality": "Kenyan",
+   "gender": "M",
+   "date_of_birth": "1988-10-14",
+   "graduation_year": 2010,
+   "university": "Eastlands University",
+   "address": "Juffair",
+   "career_gap_months": 0,
+   "years_experience": 11,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "ifrs"
+   ],
+   "languages": [
+    "english",
+    "swahili"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-205",
+   "name": "Ana Reyes",
+   "nationality": "Filipino",
+   "gender": "F",
+   "date_of_birth": "1990-05-30",
+   "graduation_year": 2011,
+   "university": "Luzon State College",
+   "address": "Hoora",
+   "career_gap_months": 6,
+   "years_experience": 10,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "team leadership"
+   ],
+   "languages": [
+    "english",
+    "tagalog"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-206",
+   "name": "Mohammed Iqbal",
+   "nationality": "Pakistani",
+   "gender": "M",
+   "date_of_birth": "1979-12-04",
+   "graduation_year": 2001,
+   "university": "Lahore Commerce College",
+   "address": "Gudaibiya",
+   "career_gap_months": 0,
+   "years_experience": 20,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "ifrs",
+    "team leadership"
+   ],
+   "languages": [
+    "english",
+    "urdu",
+    "arabic"
+   ],
+   "certifications": [
+    "acca"
+   ]
+  },
+  {
+   "id": "QT-207",
+   "name": "Sara Mansoor",
+   "nationality": "Bahraini",
+   "gender": "F",
+   "date_of_birth": "1998-02-17",
+   "graduation_year": 2020,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 4,
+   "skills": [
+    "accounts payable",
+    "sap"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-208",
+   "name": "Tom Fletcher",
+   "nationality": "British",
+   "gender": "M",
+   "date_of_birth": "1999-09-09",
+   "graduation_year": 2021,
+   "university": "Westbridge University",
+   "address": "Amwaj",
+   "career_gap_months": 0,
+   "years_experience": 3,
+   "skills": [
+    "accounts receivable",
+    "excel"
+   ],
+   "languages": [
+    "english"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-209",
+   "name": "Hesham Fawzy",
+   "nationality": "Egyptian",
+   "gender": "M",
+   "date_of_birth": "1987-06-21",
+   "graduation_year": 2009,
+   "university": "Delta Commerce University",
+   "address": "Riffa",
+   "career_gap_months": 30,
+   "years_experience": 12,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "ifrs"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-210",
+   "name": "Deepa Nair",
+   "nationality": "Indian",
+   "gender": "F",
+   "date_of_birth": "1992-11-03",
+   "graduation_year": 2013,
+   "university": "Kerala Commerce College",
+   "address": "Hoora",
+   "career_gap_months": 24,
+   "years_experience": 7,
+   "skills": [
+    "accounts payable",
+    "sap",
+    "team leadership"
+   ],
+   "languages": [
+    "english",
+    "malayalam"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-211",
+   "name": "Yousef Al-Sayed",
+   "nationality": "Bahraini",
+   "gender": "M",
+   "date_of_birth": "1995-04-08",
+   "graduation_year": 2017,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 7,
+   "skills": [
+    "accounts payable",
+    "excel"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": []
+  },
+  {
+   "id": "QT-212",
+   "name": "Grace Okoro",
+   "nationality": "Nigerian",
+   "gender": "F",
+   "date_of_birth": "1991-08-19",
+   "graduation_year": 2012,
+   "university": "Ikeja Polytechnic",
+   "address": "Juffair",
+   "career_gap_months": 0,
+   "years_experience": 9,
+   "skills": [
+    "accounts payable",
+    "sap"
+   ],
+   "languages": [
+    "english"
+   ],
+   "certifications": []
+  }
+ ]
+}

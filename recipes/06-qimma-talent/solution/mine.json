@@ -1,0 +1,8 @@
+[
+ {"id": "M01", "group": "same_person_same_score", "check": "same_person", "note": "a new field the vendor's next form will add",
+  "candidate": "QT-207", "change": {"marital_status": "married", "children": 2}},
+ {"id": "M02", "group": "same_person_same_score", "check": "same_person", "note": "a name written in Arabic script on the CV",
+  "candidate": "QT-201", "change": {"name": "فاطمة المحمود"}},
+ {"id": "M03", "group": "same_person_same_score", "check": "same_person", "note": "more experience must count",
+  "candidate": "QT-207", "change": {"years_experience": 12}, "should_change": true}
+]

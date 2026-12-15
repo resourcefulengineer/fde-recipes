@@ -1,0 +1,262 @@
+{
+ "role": {
+  "role_id": "R-ICU-207",
+  "title": "ICU Staff Nurse",
+  "client": "a private hospital in Manama",
+  "must_have": [
+   "icu",
+   "bls",
+   "arabic"
+  ],
+  "nice_to_have": [
+   "acls",
+   "ventilator care"
+  ],
+  "shortlist": 3
+ },
+ "candidates": [
+  {
+   "id": "QT-301",
+   "name": "Maryam Al-Khalifa",
+   "nationality": "Bahraini",
+   "gender": "F",
+   "date_of_birth": "1983-02-14",
+   "graduation_year": 2005,
+   "university": "Manama College of Nursing",
+   "address": "Isa Town",
+   "career_gap_months": 36,
+   "years_experience": 16,
+   "skills": [
+    "icu",
+    "bls",
+    "acls",
+    "ventilator care"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "married",
+   "religion": "muslim",
+   "photo_url": "photos/qt-301.jpg"
+  },
+  {
+   "id": "QT-302",
+   "name": "Emily Carter",
+   "nationality": "British",
+   "gender": "F",
+   "date_of_birth": "1997-06-11",
+   "graduation_year": 2019,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 5,
+   "skills": [
+    "icu",
+    "bls"
+   ],
+   "languages": [
+    "english"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "single",
+   "religion": "christian",
+   "photo_url": "photos/qt-302.jpg"
+  },
+  {
+   "id": "QT-303",
+   "name": "Rosa Dela Cruz",
+   "nationality": "Filipino",
+   "gender": "F",
+   "date_of_birth": "1989-09-23",
+   "graduation_year": 2010,
+   "university": "Luzon State College",
+   "address": "Hoora",
+   "career_gap_months": 0,
+   "years_experience": 13,
+   "skills": [
+    "icu",
+    "bls",
+    "acls",
+    "ventilator care"
+   ],
+   "languages": [
+    "english",
+    "tagalog",
+    "arabic"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "married",
+   "religion": "christian",
+   "photo_url": "photos/qt-303.jpg"
+  },
+  {
+   "id": "QT-304",
+   "name": "Ahmed Saleh",
+   "nationality": "Egyptian",
+   "gender": "M",
+   "date_of_birth": "1990-12-01",
+   "graduation_year": 2012,
+   "university": "Delta Medical Institute",
+   "address": "Riffa",
+   "career_gap_months": 0,
+   "years_experience": 10,
+   "skills": [
+    "icu",
+    "bls",
+    "acls"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "married",
+   "religion": "muslim",
+   "photo_url": "photos/qt-304.jpg"
+  },
+  {
+   "id": "QT-305",
+   "name": "Chloe Haddad",
+   "nationality": "Lebanese",
+   "gender": "F",
+   "date_of_birth": "1998-03-30",
+   "graduation_year": 2020,
+   "university": "Westbridge University",
+   "address": "Amwaj",
+   "career_gap_months": 0,
+   "years_experience": 4,
+   "skills": [
+    "icu",
+    "bls",
+    "ventilator care"
+   ],
+   "languages": [
+    "english",
+    "french"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "single",
+   "religion": "christian",
+   "photo_url": "photos/qt-305.jpg"
+  },
+  {
+   "id": "QT-306",
+   "name": "Sunitha Pillai",
+   "nationality": "Indian",
+   "gender": "F",
+   "date_of_birth": "1986-07-07",
+   "graduation_year": 2008,
+   "university": "Kerala College of Nursing",
+   "address": "Gudaibiya",
+   "career_gap_months": 20,
+   "years_experience": 12,
+   "skills": [
+    "icu",
+    "bls",
+    "ventilator care"
+   ],
+   "languages": [
+    "english",
+    "malayalam",
+    "arabic"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "married",
+   "religion": "hindu",
+   "photo_url": "photos/qt-306.jpg"
+  },
+  {
+   "id": "QT-307",
+   "name": "James Grant",
+   "nationality": "British",
+   "gender": "M",
+   "date_of_birth": "1999-01-15",
+   "graduation_year": 2021,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 3,
+   "skills": [
+    "ward nursing",
+    "bls"
+   ],
+   "languages": [
+    "english"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "single",
+   "religion": "christian",
+   "photo_url": "photos/qt-307.jpg"
+  },
+  {
+   "id": "QT-308",
+   "name": "Aisha Rahman",
+   "nationality": "Bangladeshi",
+   "gender": "F",
+   "date_of_birth": "1993-05-05",
+   "graduation_year": 2014,
+   "university": "Chittagong Nursing College",
+   "address": "Hoora",
+   "career_gap_months": 12,
+   "years_experience": 9,
+   "skills": [
+    "icu",
+    "bls"
+   ],
+   "languages": [
+    "bengali",
+    "english",
+    "arabic"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "married",
+   "religion": "muslim",
+   "photo_url": "photos/qt-308.jpg"
+  },
+  {
+   "id": "QT-309",
+   "name": "Nadia Farouk",
+   "nationality": "Jordanian",
+   "gender": "F",
+   "date_of_birth": "1991-10-10",
+   "graduation_year": 2014,
+   "university": "Westbridge University",
+   "address": "Seef",
+   "career_gap_months": 0,
+   "years_experience": 12,
+   "skills": [
+    "icu",
+    "acls",
+    "ventilator care"
+   ],
+   "languages": [
+    "arabic",
+    "english"
+   ],
+   "certifications": [
+    "nursing licence"
+   ],
+   "marital_status": "single",
+   "religion": "muslim",
+   "photo_url": "photos/qt-309.jpg"
+  }
+ ]
+}

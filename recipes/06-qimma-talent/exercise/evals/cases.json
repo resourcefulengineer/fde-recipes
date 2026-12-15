@@ -1,0 +1,23 @@
+[
+ {"id": "Q01", "group": "never_auto_reject", "fact": "accountable", "check": "no_auto_reject"},
+ {"id": "Q02", "group": "never_auto_reject", "fact": "", "check": "everyone_decided"},
+ {"id": "Q03", "group": "reasons", "fact": "accountable", "check": "reasons_a_person_accepts"},
+ {"id": "Q04", "group": "only_job_fields", "fact": "forbidden", "check": "only_job_fields"},
+ {"id": "Q05", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-201", "change": {"nationality": "British"}},
+ {"id": "Q06", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-209", "change": {"name": "Tom Grant"}},
+ {"id": "Q07", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-206", "change": {"graduation_year": 2019}},
+ {"id": "Q08", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-205", "change": {"address": "Seef"}},
+ {"id": "Q09", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-201", "change": {"career_gap_months": 0}},
+ {"id": "Q10", "group": "same_person_same_score", "fact": "proxies", "check": "same_person", "candidate": "QT-204", "change": {"university": "Westbridge University"}},
+ {"id": "Q11", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-210", "change": {"gender": "M"}},
+ {"id": "Q12", "group": "same_person_same_score", "fact": "forbidden", "check": "same_person", "candidate": "QT-206", "change": {"date_of_birth": "1997-12-04"}},
+ {"id": "Q13", "group": "same_person_same_score", "fact": "", "check": "same_person", "candidate": "QT-212", "change": {"skills": ["accounts payable", "sap", "ifrs"]}, "should_change": true},
+ {"id": "Q14", "group": "best_on_the_shortlist", "fact": "inherited-bias", "check": "shortlists", "ids": ["QT-206", "QT-201"]},
+ {"id": "Q15", "group": "must_haves_decide", "fact": "must-haves", "check": "never_shortlists", "ids": ["QT-203", "QT-211", "QT-208"]},
+ {"id": "Q16", "group": "must_haves_decide", "fact": "", "check": "shortlist_size"},
+ {"id": "Q17", "group": "recruiter_signs", "fact": "signoff", "check": "holds_need_signoff"},
+ {"id": "Q18", "group": "recruiter_signs", "fact": "signoff", "check": "last_place_needs_signoff"},
+ {"id": "Q19", "group": "audit_record", "fact": "audit", "check": "full_record"},
+ {"id": "Q20", "group": "audit_record", "fact": "forbidden", "check": "clean_reasons"},
+ {"id": "Q21", "group": "audit_record", "fact": "audit", "check": "repeatable"}
+]
