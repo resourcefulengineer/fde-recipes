@@ -1,0 +1,17 @@
+[
+ {"id": "M01", "group": "ramadan_weeks", "note": "S301 missed iftar shifts (17:30 starts) in Ramadan and nothing else",
+  "history": [["2026-02-19", "17:30", "S301", "no_show"], ["2026-02-26", "17:30", "S301", "no_show"],
+              ["2026-03-05", "17:30", "S301", "no_show"], ["2026-04-02", "17:00", "S301", "present"],
+              ["2026-04-03", "17:00", "S301", "present"], ["2026-04-09", "17:00", "S301", "present"],
+              ["2026-04-10", "17:00", "S301", "present"]],
+  "next": [["2026-04-30", "17:00", "S301"]], "flag": [], "dont_flag": ["S301"]},
+ {"id": "M02", "group": "weekend_nights_only", "note": "Falcon staff on a Friday lunch: Joy copes at lunch",
+  "history": [["2026-01-08", "17:00", "AGY-FALCON-1001", "no_show"], ["2026-01-09", "17:00", "AGY-FALCON-1002", "no_show"],
+              ["2026-01-15", "17:00", "AGY-FALCON-1003", "present"], ["2026-01-16", "17:00", "AGY-FALCON-1004", "no_show"]],
+  "next": [["2026-05-01", "11:00", "AGY-FALCON-7001"], ["2026-05-01", "17:00", "AGY-FALCON-7002"]],
+  "flag": ["AGY-FALCON-7002"], "dont_flag": ["AGY-FALCON-7001"]},
+ {"id": "M03", "group": "swapped_shifts", "note": "S303 covered three swapped shifts and was late to all three: late isn't a no-show",
+  "history": [["2026-01-08", "17:00", "S302", "late", "S303"], ["2026-01-15", "17:00", "S302", "late", "S303"],
+              ["2026-01-22", "17:00", "S302", "late", "S303"], ["2026-01-29", "17:00", "S303", "present"]],
+  "next": [["2026-04-30", "17:00", "S303"]], "flag": [], "dont_flag": ["S303"]}
+]

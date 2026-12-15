@@ -1,0 +1,12 @@
+{
+  "title": "Sumac Kitchens wants sentiment analysis on its reviews",
+  "company": "Sumac Kitchens",
+  "part": 1,
+  "kind": "build",
+  "builds": "no-show flags for weekend shifts, from rotas and attendance",
+  "sinks": "the reviews are a symptom: staff don't turn up on Thursday and Friday nights",
+  "starter_score": 6,
+  "modes": ["june"],
+  "edit": ["exercise/forecast.py", "exercise/evals/mine.json"],
+  "next": "Now add histories to exercise/evals/mine.json for what these didn't test, then try --june."
+}
