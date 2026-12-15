@@ -1,0 +1,12 @@
+{
+  "title": "Nahr Power & Water wants AI to cut call handling time",
+  "company": "Nahr Power & Water",
+  "part": 1,
+  "kind": "build",
+  "builds": "a handling-time baseline from the call log, before any AI",
+  "sinks": "nobody measured today's handling time, and the log counts transfers, holds and duplicates wrong",
+  "starter_score": 7,
+  "modes": ["november"],
+  "edit": ["exercise/baseline.py", "exercise/evals/mine.json"],
+  "next": "Now add cases to exercise/evals/mine.json for what these didn't test, then try --november."
+}

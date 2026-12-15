@@ -1,0 +1,8 @@
+[
+ {"id": "O01", "group": "month_calls", "fact": "transfers", "file": "calls_october.csv", "expect": {"calls": 532}},
+ {"id": "O02", "group": "month_handling_time", "fact": "handle-time", "file": "calls_october.csv", "expect": {"aht_seconds": 417.3}},
+ {"id": "O03", "group": "duplicate_rows", "fact": "duplicates", "file": "calls_october.csv", "expect": {"abandoned": 42}},
+ {"id": "O04", "group": "screens_left_open", "fact": "outliers", "file": "calls_october.csv", "expect": {"outliers": 4}},
+ {"id": "O05", "group": "repeat_calls", "fact": "repeats", "file": "calls_october.csv", "expect": {"repeat_rate": 0.141}},
+ {"id": "O06", "group": "month_handling_time", "fact": "handle-time", "file": "calls_october.csv", "expect": {"by_queue": {"billing": 448.0, "connections": 450.9, "meters": 420.5, "outage": 351.1}}}
+]

@@ -1,0 +1,15 @@
+[
+ {"id": "M01", "group": "repeat_calls", "note": "three calls in five days: the first two are each followed by a repeat",
+  "rows": [["C1", 1, "1001", "billing", "A101", "2026-10-01 09:00:00", 200, 0, 0],
+           ["C2", 1, "1001", "billing", "A102", "2026-10-03 11:00:00", 300, 0, 0],
+           ["C3", 1, "1001", "billing", "A103", "2026-10-05 08:00:00", 250, 0, 0]],
+  "expect": {"repeat_rate": 0.667}},
+ {"id": "M02", "group": "screens_left_open", "note": "exactly two hours is long but real",
+  "rows": [["C1", 1, "1001", "outage", "A101", "2026-10-01 09:00:00", 6000, 600, 600],
+           ["C2", 1, "1002", "outage", "A102", "2026-10-01 09:05:00", 300, 0, 0]],
+  "expect": {"outliers": 0, "aht_seconds": 3750.0}},
+ {"id": "M03", "group": "transfers", "note": "a transfer where the customer hung up on hold before leg 2 was answered",
+  "rows": [["C1", 1, "1001", "billing", "A101", "2026-10-01 09:00:00", 200, 60, 30],
+           ["C1", 2, "1001", "meters", "", "2026-10-01 09:04:20", 0, 0, 0]],
+  "expect": {"calls": 1, "abandoned": 0, "aht_seconds": 290.0}}
+]
