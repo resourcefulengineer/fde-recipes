@@ -1,0 +1,12 @@
+{
+  "title": "Sadaf Bank wants its complaints classified for the regulator",
+  "company": "Sadaf Bank",
+  "part": 2,
+  "kind": "build",
+  "builds": "a complaint classifier scored per category, with the right category scheme for each date",
+  "sinks": "the regulator changed the categories mid-year, IT's mapping can't split fraud or digital out, the CRM date is the wrong date, and the vendor model can't read Arabic",
+  "starter_score": 4,
+  "modes": ["nextquarter"],
+  "edit": ["exercise/classifier/classify.py", "exercise/evals/mine.json"],
+  "next": "Now add checks for what these didn't test, in exercise/evals/mine.json, then try --nextquarter: January to March 2027, worded differently."
+}

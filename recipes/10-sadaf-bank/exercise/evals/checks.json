@@ -1,0 +1,104 @@
+[
+ {
+  "id": "H1-1",
+  "check": "category",
+  "scheme": "old",
+  "category": "ACCOUNTS",
+  "fact": "scheme-by-date"
+ },
+ {
+  "id": "H1-2",
+  "check": "category",
+  "scheme": "old",
+  "category": "CARDS",
+  "fact": "scheme-by-date"
+ },
+ {
+  "id": "H1-3",
+  "check": "category",
+  "scheme": "old",
+  "category": "LOANS",
+  "fact": "received-date"
+ },
+ {
+  "id": "H1-4",
+  "check": "category",
+  "scheme": "old",
+  "category": "CHARGES",
+  "fact": "arabic"
+ },
+ {
+  "id": "H1-5",
+  "check": "category",
+  "scheme": "old",
+  "category": "SERVICE",
+  "fact": "arabic"
+ },
+ {
+  "id": "H2-1",
+  "check": "category",
+  "scheme": "new",
+  "category": "ACCOUNTS",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "H2-2",
+  "check": "category",
+  "scheme": "new",
+  "category": "CARDS",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "H2-3",
+  "check": "category",
+  "scheme": "new",
+  "category": "FRAUD",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "H2-4",
+  "check": "category",
+  "scheme": "new",
+  "category": "LENDING",
+  "fact": "scheme-by-date"
+ },
+ {
+  "id": "H2-5",
+  "check": "category",
+  "scheme": "new",
+  "category": "FEES",
+  "fact": "scheme-by-date"
+ },
+ {
+  "id": "H2-6",
+  "check": "category",
+  "scheme": "new",
+  "category": "SERVICE",
+  "fact": "digital-split"
+ },
+ {
+  "id": "H2-7",
+  "check": "category",
+  "scheme": "new",
+  "category": "DIGITAL",
+  "fact": "digital-split"
+ },
+ {
+  "id": "EDGE",
+  "check": "subset",
+  "label": "received_date",
+  "where": {
+   "edge": true
+  },
+  "fact": "received-date"
+ },
+ {
+  "id": "ARAB",
+  "check": "subset",
+  "label": "arabic",
+  "where": {
+   "lang": "AR"
+  },
+  "fact": "arabic"
+ }
+]

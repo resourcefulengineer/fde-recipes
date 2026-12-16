@@ -1,0 +1,60 @@
+[
+ {
+  "id": "Q1-1",
+  "check": "category",
+  "scheme": "new",
+  "category": "ACCOUNTS",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "Q1-2",
+  "check": "category",
+  "scheme": "new",
+  "category": "CARDS",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "Q1-3",
+  "check": "category",
+  "scheme": "new",
+  "category": "FRAUD",
+  "fact": "fraud-split"
+ },
+ {
+  "id": "Q1-4",
+  "check": "category",
+  "scheme": "new",
+  "category": "LENDING",
+  "fact": "scheme-by-date"
+ },
+ {
+  "id": "Q1-5",
+  "check": "category",
+  "scheme": "new",
+  "category": "FEES",
+  "fact": "arabic"
+ },
+ {
+  "id": "Q1-6",
+  "check": "category",
+  "scheme": "new",
+  "category": "SERVICE",
+  "fact": "digital-split"
+ },
+ {
+  "id": "Q1-7",
+  "check": "category",
+  "scheme": "new",
+  "category": "DIGITAL",
+  "fact": "digital-split"
+ },
+ {
+  "id": "Q1-ARAB",
+  "check": "subset",
+  "label": "arabic",
+  "where": {
+   "lang": "AR"
+  },
+  "fact": "arabic"
+ }
+]

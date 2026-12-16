@@ -1,0 +1,2242 @@
+[
+{
+"id": "Q0001",
+"received": "2027-02-22",
+"closed": "2027-03-11",
+"channel": "branch",
+"text": "حسابي موقوف رغم أنني حدثت الهوية."
+},
+{
+"id": "Q0002",
+"received": "2027-03-29",
+"closed": "2027-03-31",
+"channel": "app",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0003",
+"received": "2027-03-15",
+"closed": "2027-03-25",
+"channel": "branch",
+"text": "تطبيق البنك يتوقف بعد التحديث."
+},
+{
+"id": "Q0004",
+"received": "2027-01-06",
+"closed": "2027-01-10",
+"channel": "call centre",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0005",
+"received": "2027-02-27",
+"closed": "2027-03-10",
+"channel": "app",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0006",
+"received": "2027-01-08",
+"closed": "2027-01-13",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0007",
+"received": "2027-03-10",
+"closed": "2027-03-13",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0008",
+"received": "2027-02-13",
+"closed": "2027-02-28",
+"channel": "app",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0009",
+"received": "2027-01-08",
+"closed": "2027-01-10",
+"channel": "call centre",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0010",
+"received": "2027-01-25",
+"closed": "2027-02-06",
+"channel": "call centre",
+"text": "البطاقة الجديدة لا تتفعل."
+},
+{
+"id": "Q0011",
+"received": "2027-03-03",
+"closed": "2027-03-09",
+"channel": "email",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0012",
+"received": "2027-01-28",
+"closed": "2027-02-13",
+"channel": "email",
+"text": "I don't recognise a QAR 3,100 purchase on my credit card."
+},
+{
+"id": "Q0013",
+"received": "2027-01-04",
+"closed": "2027-01-21",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0014",
+"received": "2027-03-02",
+"closed": "2027-03-22",
+"channel": "email",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0015",
+"received": "2027-01-28",
+"closed": "2027-02-09",
+"channel": "call centre",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0016",
+"received": "2027-03-07",
+"closed": "2027-03-08",
+"channel": "call centre",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0017",
+"received": "2027-01-29",
+"closed": "2027-01-31",
+"channel": "branch",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0018",
+"received": "2027-03-17",
+"closed": "2027-03-27",
+"channel": "branch",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0019",
+"received": "2027-02-14",
+"closed": "2027-02-23",
+"channel": "email",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0020",
+"received": "2027-03-19",
+"closed": "2027-03-20",
+"channel": "call centre",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0021",
+"received": "2027-03-28",
+"closed": "2027-04-14",
+"channel": "branch",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0022",
+"received": "2027-02-24",
+"closed": "2027-02-27",
+"channel": "branch",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0023",
+"received": "2027-02-10",
+"closed": "2027-02-20",
+"channel": "call centre",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0024",
+"received": "2027-01-31",
+"closed": "2027-02-10",
+"channel": "call centre",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0025",
+"received": "2027-03-18",
+"closed": "2027-03-28",
+"channel": "call centre",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0026",
+"received": "2027-01-25",
+"closed": "2027-02-07",
+"channel": "call centre",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0027",
+"received": "2027-02-05",
+"closed": "2027-02-23",
+"channel": "email",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0028",
+"received": "2027-02-16",
+"closed": "2027-02-22",
+"channel": "branch",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0029",
+"received": "2027-01-28",
+"closed": "2027-02-14",
+"channel": "email",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0030",
+"received": "2027-01-31",
+"closed": "2027-02-14",
+"channel": "email",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0031",
+"received": "2027-02-10",
+"closed": "2027-02-18",
+"channel": "call centre",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0032",
+"received": "2027-01-26",
+"closed": "2027-02-10",
+"channel": "app",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0033",
+"received": "2027-03-30",
+"closed": "2027-04-12",
+"channel": "app",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0034",
+"received": "2027-03-13",
+"closed": "2027-03-27",
+"channel": "call centre",
+"text": "A man on WhatsApp claiming to be from the bank got my code and QAR 12,000 is gone."
+},
+{
+"id": "Q0035",
+"received": "2027-02-21",
+"closed": "2027-02-26",
+"channel": "app",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0036",
+"received": "2027-02-08",
+"closed": "2027-02-24",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0037",
+"received": "2027-03-07",
+"closed": "2027-03-08",
+"channel": "call centre",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0038",
+"received": "2027-03-28",
+"closed": "2027-04-12",
+"channel": "branch",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0039",
+"received": "2027-03-29",
+"closed": "2027-04-04",
+"channel": "email",
+"text": "تعرضت لعملية نصب وتحويل من حسابي."
+},
+{
+"id": "Q0040",
+"received": "2027-03-03",
+"closed": "2027-03-05",
+"channel": "app",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0041",
+"received": "2027-02-17",
+"closed": "2027-03-05",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0042",
+"received": "2027-02-11",
+"closed": "2027-02-20",
+"channel": "call centre",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0043",
+"received": "2027-01-17",
+"closed": "2027-02-01",
+"channel": "app",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0044",
+"received": "2027-02-17",
+"closed": "2027-02-24",
+"channel": "app",
+"text": "تم رفع قسط التمويل بدون إشعار."
+},
+{
+"id": "Q0045",
+"received": "2027-01-19",
+"closed": "2027-02-08",
+"channel": "call centre",
+"text": "تعرضت لعملية نصب وتحويل من حسابي."
+},
+{
+"id": "Q0046",
+"received": "2027-03-21",
+"closed": "2027-03-23",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0047",
+"received": "2027-02-06",
+"closed": "2027-02-07",
+"channel": "call centre",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0048",
+"received": "2027-03-11",
+"closed": "2027-03-26",
+"channel": "branch",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0049",
+"received": "2027-01-09",
+"closed": "2027-01-15",
+"channel": "branch",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0050",
+"received": "2027-02-10",
+"closed": "2027-02-20",
+"channel": "branch",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0051",
+"received": "2027-01-21",
+"closed": "2027-02-06",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0052",
+"received": "2027-01-07",
+"closed": "2027-01-24",
+"channel": "email",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0053",
+"received": "2027-01-04",
+"closed": "2027-01-16",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0054",
+"received": "2027-02-24",
+"closed": "2027-03-09",
+"channel": "branch",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0055",
+"received": "2027-02-22",
+"closed": "2027-02-26",
+"channel": "email",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0056",
+"received": "2027-02-08",
+"closed": "2027-02-27",
+"channel": "app",
+"text": "خصمتم عمولة على سحب نقدي."
+},
+{
+"id": "Q0057",
+"received": "2027-01-31",
+"closed": "2027-02-12",
+"channel": "app",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0058",
+"received": "2027-02-01",
+"closed": "2027-02-12",
+"channel": "branch",
+"text": "A man on WhatsApp claiming to be from the bank got my code and QAR 12,000 is gone."
+},
+{
+"id": "Q0059",
+"received": "2027-01-16",
+"closed": "2027-01-19",
+"channel": "call centre",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0060",
+"received": "2027-01-23",
+"closed": "2027-02-09",
+"channel": "email",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0061",
+"received": "2027-01-27",
+"closed": "2027-02-08",
+"channel": "branch",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0062",
+"received": "2027-03-09",
+"closed": "2027-03-11",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0063",
+"received": "2027-01-17",
+"closed": "2027-01-26",
+"channel": "call centre",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0064",
+"received": "2027-01-23",
+"closed": "2027-02-01",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0065",
+"received": "2027-03-19",
+"closed": "2027-04-04",
+"channel": "app",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0066",
+"received": "2027-01-19",
+"closed": "2027-02-08",
+"channel": "email",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0067",
+"received": "2027-03-22",
+"closed": "2027-04-06",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0068",
+"received": "2027-01-25",
+"closed": "2027-02-01",
+"channel": "call centre",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0069",
+"received": "2027-02-23",
+"closed": "2027-03-05",
+"channel": "call centre",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0070",
+"received": "2027-02-13",
+"closed": "2027-02-14",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0071",
+"received": "2027-02-27",
+"closed": "2027-03-05",
+"channel": "call centre",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0072",
+"received": "2027-03-04",
+"closed": "2027-03-21",
+"channel": "call centre",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0073",
+"received": "2027-02-02",
+"closed": "2027-02-10",
+"channel": "app",
+"text": "A man on WhatsApp claiming to be from the bank got my code and QAR 12,000 is gone."
+},
+{
+"id": "Q0074",
+"received": "2027-01-08",
+"closed": "2027-01-10",
+"channel": "app",
+"text": "تعرضت لعملية نصب وتحويل من حسابي."
+},
+{
+"id": "Q0075",
+"received": "2027-02-28",
+"closed": "2027-03-17",
+"channel": "branch",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0076",
+"received": "2027-01-23",
+"closed": "2027-01-30",
+"channel": "branch",
+"text": "تطبيق البنك يتوقف بعد التحديث."
+},
+{
+"id": "Q0077",
+"received": "2027-01-07",
+"closed": "2027-01-13",
+"channel": "app",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0078",
+"received": "2027-03-29",
+"closed": "2027-04-01",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0079",
+"received": "2027-03-13",
+"closed": "2027-03-25",
+"channel": "call centre",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0080",
+"received": "2027-02-18",
+"closed": "2027-02-28",
+"channel": "app",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0081",
+"received": "2027-03-14",
+"closed": "2027-03-28",
+"channel": "app",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0082",
+"received": "2027-02-17",
+"closed": "2027-02-18",
+"channel": "call centre",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0083",
+"received": "2027-01-31",
+"closed": "2027-02-14",
+"channel": "app",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0084",
+"received": "2027-01-14",
+"closed": "2027-01-24",
+"channel": "branch",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0085",
+"received": "2027-03-22",
+"closed": "2027-04-07",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0086",
+"received": "2027-03-27",
+"closed": "2027-04-03",
+"channel": "call centre",
+"text": "تمت عملية احتيال على بطاقتي في الخارج."
+},
+{
+"id": "Q0087",
+"received": "2027-02-17",
+"closed": "2027-03-01",
+"channel": "app",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0088",
+"received": "2027-03-11",
+"closed": "2027-03-21",
+"channel": "call centre",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0089",
+"received": "2027-03-11",
+"closed": "2027-03-27",
+"channel": "call centre",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0090",
+"received": "2027-03-18",
+"closed": "2027-04-06",
+"channel": "app",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0091",
+"received": "2027-02-27",
+"closed": "2027-03-09",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0092",
+"received": "2027-03-18",
+"closed": "2027-03-20",
+"channel": "call centre",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0093",
+"received": "2027-01-12",
+"closed": "2027-01-16",
+"channel": "app",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0094",
+"received": "2027-02-28",
+"closed": "2027-03-01",
+"channel": "email",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0095",
+"received": "2027-03-16",
+"closed": "2027-03-24",
+"channel": "branch",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0096",
+"received": "2027-02-04",
+"closed": "2027-02-24",
+"channel": "call centre",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0097",
+"received": "2027-03-01",
+"closed": "2027-03-21",
+"channel": "call centre",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0098",
+"received": "2027-02-28",
+"closed": "2027-03-17",
+"channel": "email",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0099",
+"received": "2027-03-02",
+"closed": "2027-03-08",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0100",
+"received": "2027-01-12",
+"closed": "2027-01-28",
+"channel": "app",
+"text": "خصمتم عمولة على سحب نقدي."
+},
+{
+"id": "Q0101",
+"received": "2027-03-24",
+"closed": "2027-03-31",
+"channel": "email",
+"text": "حسابي موقوف رغم أنني حدثت الهوية."
+},
+{
+"id": "Q0102",
+"received": "2027-03-25",
+"closed": "2027-04-13",
+"channel": "app",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0103",
+"received": "2027-02-21",
+"closed": "2027-03-13",
+"channel": "app",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0104",
+"received": "2027-03-18",
+"closed": "2027-03-22",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0105",
+"received": "2027-02-25",
+"closed": "2027-02-27",
+"channel": "app",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0106",
+"received": "2027-02-06",
+"closed": "2027-02-20",
+"channel": "call centre",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0107",
+"received": "2027-01-25",
+"closed": "2027-02-08",
+"channel": "call centre",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0108",
+"received": "2027-01-23",
+"closed": "2027-02-04",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0109",
+"received": "2027-02-16",
+"closed": "2027-03-07",
+"channel": "email",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0110",
+"received": "2027-02-19",
+"closed": "2027-03-04",
+"channel": "branch",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0111",
+"received": "2027-03-20",
+"closed": "2027-03-26",
+"channel": "app",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0112",
+"received": "2027-03-30",
+"closed": "2027-04-17",
+"channel": "email",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0113",
+"received": "2027-03-28",
+"closed": "2027-03-29",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0114",
+"received": "2027-02-11",
+"closed": "2027-02-15",
+"channel": "email",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0115",
+"received": "2027-01-10",
+"closed": "2027-01-12",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0116",
+"received": "2027-02-09",
+"closed": "2027-02-25",
+"channel": "app",
+"text": "رسوم تأخير رغم أنني دفعت في الموعد."
+},
+{
+"id": "Q0117",
+"received": "2027-02-05",
+"closed": "2027-02-06",
+"channel": "email",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0118",
+"received": "2027-03-28",
+"closed": "2027-04-03",
+"channel": "app",
+"text": "I don't recognise a QAR 3,100 purchase on my credit card."
+},
+{
+"id": "Q0119",
+"received": "2027-01-30",
+"closed": "2027-02-06",
+"channel": "branch",
+"text": "انتظرت ساعة على الهاتف ولم يرد أحد."
+},
+{
+"id": "Q0120",
+"received": "2027-03-13",
+"closed": "2027-03-16",
+"channel": "email",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0121",
+"received": "2027-01-01",
+"closed": "2027-01-04",
+"channel": "branch",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0122",
+"received": "2027-01-30",
+"closed": "2027-02-11",
+"channel": "app",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0123",
+"received": "2027-01-25",
+"closed": "2027-02-05",
+"channel": "branch",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0124",
+"received": "2027-01-07",
+"closed": "2027-01-12",
+"channel": "email",
+"text": "تم رفع قسط التمويل بدون إشعار."
+},
+{
+"id": "Q0125",
+"received": "2027-02-21",
+"closed": "2027-02-25",
+"channel": "call centre",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0126",
+"received": "2027-03-17",
+"closed": "2027-03-29",
+"channel": "email",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0127",
+"received": "2027-01-23",
+"closed": "2027-01-27",
+"channel": "call centre",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0128",
+"received": "2027-01-06",
+"closed": "2027-01-08",
+"channel": "email",
+"text": "A man on WhatsApp claiming to be from the bank got my code and QAR 12,000 is gone."
+},
+{
+"id": "Q0129",
+"received": "2027-01-11",
+"closed": "2027-01-16",
+"channel": "app",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0130",
+"received": "2027-03-03",
+"closed": "2027-03-17",
+"channel": "branch",
+"text": "طلبت تأجيل القرض ولم يتم."
+},
+{
+"id": "Q0131",
+"received": "2027-01-07",
+"closed": "2027-01-13",
+"channel": "email",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0132",
+"received": "2027-02-10",
+"closed": "2027-02-26",
+"channel": "branch",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0133",
+"received": "2027-03-24",
+"closed": "2027-03-30",
+"channel": "app",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0134",
+"received": "2027-02-16",
+"closed": "2027-02-23",
+"channel": "call centre",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0135",
+"received": "2027-02-17",
+"closed": "2027-03-03",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0136",
+"received": "2027-03-01",
+"closed": "2027-03-03",
+"channel": "call centre",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0137",
+"received": "2027-03-23",
+"closed": "2027-04-08",
+"channel": "app",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0138",
+"received": "2027-03-16",
+"closed": "2027-03-29",
+"channel": "app",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0139",
+"received": "2027-03-24",
+"closed": "2027-04-09",
+"channel": "call centre",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0140",
+"received": "2027-01-28",
+"closed": "2027-02-07",
+"channel": "call centre",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0141",
+"received": "2027-03-02",
+"closed": "2027-03-21",
+"channel": "email",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0142",
+"received": "2027-03-25",
+"closed": "2027-04-02",
+"channel": "call centre",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0143",
+"received": "2027-01-17",
+"closed": "2027-01-26",
+"channel": "app",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0144",
+"received": "2027-03-09",
+"closed": "2027-03-26",
+"channel": "branch",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0145",
+"received": "2027-03-23",
+"closed": "2027-03-30",
+"channel": "call centre",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0146",
+"received": "2027-03-20",
+"closed": "2027-04-05",
+"channel": "app",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0147",
+"received": "2027-02-08",
+"closed": "2027-02-14",
+"channel": "branch",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0148",
+"received": "2027-02-13",
+"closed": "2027-03-05",
+"channel": "app",
+"text": "تمت عملية احتيال على بطاقتي في الخارج."
+},
+{
+"id": "Q0149",
+"received": "2027-01-03",
+"closed": "2027-01-21",
+"channel": "branch",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0150",
+"received": "2027-01-16",
+"closed": "2027-02-04",
+"channel": "call centre",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0151",
+"received": "2027-01-02",
+"closed": "2027-01-17",
+"channel": "app",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0152",
+"received": "2027-02-18",
+"closed": "2027-03-08",
+"channel": "branch",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0153",
+"received": "2027-03-28",
+"closed": "2027-04-11",
+"channel": "call centre",
+"text": "شخص انتحل صفة موظف البنك وأخذ رمز التحقق."
+},
+{
+"id": "Q0154",
+"received": "2027-01-09",
+"closed": "2027-01-12",
+"channel": "call centre",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0155",
+"received": "2027-03-10",
+"closed": "2027-03-21",
+"channel": "app",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0156",
+"received": "2027-01-30",
+"closed": "2027-02-07",
+"channel": "call centre",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0157",
+"received": "2027-02-27",
+"closed": "2027-03-08",
+"channel": "email",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0158",
+"received": "2027-01-15",
+"closed": "2027-02-04",
+"channel": "call centre",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0159",
+"received": "2027-03-24",
+"closed": "2027-04-05",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0160",
+"received": "2027-03-02",
+"closed": "2027-03-20",
+"channel": "app",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0161",
+"received": "2027-01-17",
+"closed": "2027-02-04",
+"channel": "branch",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0162",
+"received": "2027-03-21",
+"closed": "2027-03-27",
+"channel": "branch",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0163",
+"received": "2027-03-21",
+"closed": "2027-03-29",
+"channel": "app",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0164",
+"received": "2027-03-07",
+"closed": "2027-03-15",
+"channel": "branch",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0165",
+"received": "2027-03-16",
+"closed": "2027-03-21",
+"channel": "app",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0166",
+"received": "2027-03-09",
+"closed": "2027-03-14",
+"channel": "branch",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0167",
+"received": "2027-01-29",
+"closed": "2027-02-05",
+"channel": "call centre",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0168",
+"received": "2027-01-28",
+"closed": "2027-02-04",
+"channel": "call centre",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0169",
+"received": "2027-03-20",
+"closed": "2027-04-02",
+"channel": "branch",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0170",
+"received": "2027-03-30",
+"closed": "2027-04-03",
+"channel": "call centre",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0171",
+"received": "2027-03-27",
+"closed": "2027-04-12",
+"channel": "branch",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0172",
+"received": "2027-03-04",
+"closed": "2027-03-06",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0173",
+"received": "2027-01-23",
+"closed": "2027-02-07",
+"channel": "branch",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0174",
+"received": "2027-02-09",
+"closed": "2027-02-28",
+"channel": "app",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0175",
+"received": "2027-02-03",
+"closed": "2027-02-13",
+"channel": "email",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0176",
+"received": "2027-01-30",
+"closed": "2027-02-01",
+"channel": "branch",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0177",
+"received": "2027-03-24",
+"closed": "2027-04-02",
+"channel": "app",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0178",
+"received": "2027-02-23",
+"closed": "2027-03-15",
+"channel": "call centre",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0179",
+"received": "2027-03-09",
+"closed": "2027-03-12",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0180",
+"received": "2027-02-04",
+"closed": "2027-02-11",
+"channel": "call centre",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0181",
+"received": "2027-03-03",
+"closed": "2027-03-15",
+"channel": "branch",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0182",
+"received": "2027-03-04",
+"closed": "2027-03-07",
+"channel": "email",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0183",
+"received": "2027-03-12",
+"closed": "2027-03-19",
+"channel": "branch",
+"text": "تم رفع قسط التمويل بدون إشعار."
+},
+{
+"id": "Q0184",
+"received": "2027-01-23",
+"closed": "2027-01-28",
+"channel": "branch",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0185",
+"received": "2027-01-25",
+"closed": "2027-01-31",
+"channel": "branch",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0186",
+"received": "2027-03-13",
+"closed": "2027-03-21",
+"channel": "branch",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0187",
+"received": "2027-02-04",
+"closed": "2027-02-15",
+"channel": "branch",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0188",
+"received": "2027-02-13",
+"closed": "2027-02-14",
+"channel": "app",
+"text": "تمت عملية احتيال على بطاقتي في الخارج."
+},
+{
+"id": "Q0189",
+"received": "2027-01-07",
+"closed": "2027-01-27",
+"channel": "call centre",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0190",
+"received": "2027-02-15",
+"closed": "2027-02-20",
+"channel": "call centre",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0191",
+"received": "2027-01-29",
+"closed": "2027-02-04",
+"channel": "email",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0192",
+"received": "2027-02-06",
+"closed": "2027-02-15",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0193",
+"received": "2027-02-23",
+"closed": "2027-03-11",
+"channel": "branch",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0194",
+"received": "2027-01-29",
+"closed": "2027-02-11",
+"channel": "app",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0195",
+"received": "2027-03-29",
+"closed": "2027-04-14",
+"channel": "email",
+"text": "تطبيق البنك يتوقف بعد التحديث."
+},
+{
+"id": "Q0196",
+"received": "2027-01-08",
+"closed": "2027-01-25",
+"channel": "app",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0197",
+"received": "2027-02-02",
+"closed": "2027-02-11",
+"channel": "branch",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0198",
+"received": "2027-03-28",
+"closed": "2027-04-02",
+"channel": "branch",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0199",
+"received": "2027-03-02",
+"closed": "2027-03-14",
+"channel": "call centre",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0200",
+"received": "2027-01-07",
+"closed": "2027-01-16",
+"channel": "call centre",
+"text": "حسابي موقوف رغم أنني حدثت الهوية."
+},
+{
+"id": "Q0201",
+"received": "2027-01-27",
+"closed": "2027-01-30",
+"channel": "call centre",
+"text": "تعرضت لعملية نصب وتحويل من حسابي."
+},
+{
+"id": "Q0202",
+"received": "2027-01-11",
+"closed": "2027-01-15",
+"channel": "app",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0203",
+"received": "2027-02-19",
+"closed": "2027-03-06",
+"channel": "branch",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0204",
+"received": "2027-01-30",
+"closed": "2027-02-10",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0205",
+"received": "2027-03-23",
+"closed": "2027-04-10",
+"channel": "call centre",
+"text": "تمت عملية احتيال على بطاقتي في الخارج."
+},
+{
+"id": "Q0206",
+"received": "2027-03-24",
+"closed": "2027-04-03",
+"channel": "email",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0207",
+"received": "2027-01-30",
+"closed": "2027-02-07",
+"channel": "app",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0208",
+"received": "2027-02-07",
+"closed": "2027-02-24",
+"channel": "app",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0209",
+"received": "2027-01-20",
+"closed": "2027-02-07",
+"channel": "call centre",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0210",
+"received": "2027-01-15",
+"closed": "2027-02-04",
+"channel": "call centre",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0211",
+"received": "2027-02-09",
+"closed": "2027-02-23",
+"channel": "email",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0212",
+"received": "2027-02-11",
+"closed": "2027-02-27",
+"channel": "email",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0213",
+"received": "2027-02-21",
+"closed": "2027-02-27",
+"channel": "app",
+"text": "البطاقة الجديدة لا تتفعل."
+},
+{
+"id": "Q0214",
+"received": "2027-03-10",
+"closed": "2027-03-14",
+"channel": "app",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0215",
+"received": "2027-01-28",
+"closed": "2027-02-05",
+"channel": "call centre",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0216",
+"received": "2027-01-20",
+"closed": "2027-02-01",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0217",
+"received": "2027-03-30",
+"closed": "2027-04-15",
+"channel": "app",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0218",
+"received": "2027-02-13",
+"closed": "2027-02-23",
+"channel": "app",
+"text": "البطاقة الجديدة لا تتفعل."
+},
+{
+"id": "Q0219",
+"received": "2027-01-03",
+"closed": "2027-01-18",
+"channel": "call centre",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0220",
+"received": "2027-02-26",
+"closed": "2027-03-18",
+"channel": "branch",
+"text": "عمليات شراء على بطاقتي لا أعرفها."
+},
+{
+"id": "Q0221",
+"received": "2027-03-25",
+"closed": "2027-03-29",
+"channel": "app",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0222",
+"received": "2027-02-17",
+"closed": "2027-03-03",
+"channel": "call centre",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0223",
+"received": "2027-01-27",
+"closed": "2027-02-02",
+"channel": "call centre",
+"text": "خصمتم عمولة على سحب نقدي."
+},
+{
+"id": "Q0224",
+"received": "2027-03-29",
+"closed": "2027-04-10",
+"channel": "email",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0225",
+"received": "2027-03-28",
+"closed": "2027-04-01",
+"channel": "branch",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0226",
+"received": "2027-02-07",
+"closed": "2027-02-25",
+"channel": "call centre",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0227",
+"received": "2027-03-30",
+"closed": "2027-04-08",
+"channel": "email",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0228",
+"received": "2027-03-22",
+"closed": "2027-04-03",
+"channel": "app",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0229",
+"received": "2027-01-03",
+"closed": "2027-01-15",
+"channel": "email",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0230",
+"received": "2027-03-28",
+"closed": "2027-03-29",
+"channel": "branch",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0231",
+"received": "2027-01-17",
+"closed": "2027-01-21",
+"channel": "call centre",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0232",
+"received": "2027-01-03",
+"closed": "2027-01-16",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0233",
+"received": "2027-02-28",
+"closed": "2027-03-11",
+"channel": "email",
+"text": "I don't recognise a QAR 3,100 purchase on my credit card."
+},
+{
+"id": "Q0234",
+"received": "2027-03-06",
+"closed": "2027-03-22",
+"channel": "call centre",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0235",
+"received": "2027-03-26",
+"closed": "2027-04-15",
+"channel": "app",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0236",
+"received": "2027-02-09",
+"closed": "2027-02-26",
+"channel": "email",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0237",
+"received": "2027-01-21",
+"closed": "2027-02-09",
+"channel": "call centre",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0238",
+"received": "2027-03-12",
+"closed": "2027-04-01",
+"channel": "email",
+"text": "حسابي موقوف رغم أنني حدثت الهوية."
+},
+{
+"id": "Q0239",
+"received": "2027-03-02",
+"closed": "2027-03-08",
+"channel": "app",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0240",
+"received": "2027-03-02",
+"closed": "2027-03-12",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0241",
+"received": "2027-03-11",
+"closed": "2027-03-28",
+"channel": "app",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0242",
+"received": "2027-02-01",
+"closed": "2027-02-02",
+"channel": "app",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0243",
+"received": "2027-03-29",
+"closed": "2027-04-17",
+"channel": "call centre",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0244",
+"received": "2027-02-16",
+"closed": "2027-02-23",
+"channel": "app",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0245",
+"received": "2027-01-05",
+"closed": "2027-01-15",
+"channel": "branch",
+"text": "رسوم تأخير رغم أنني دفعت في الموعد."
+},
+{
+"id": "Q0246",
+"received": "2027-01-04",
+"closed": "2027-01-15",
+"channel": "email",
+"text": "طلبت تأجيل القرض ولم يتم."
+},
+{
+"id": "Q0247",
+"received": "2027-02-02",
+"closed": "2027-02-16",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0248",
+"received": "2027-03-13",
+"closed": "2027-03-25",
+"channel": "app",
+"text": "حسابي موقوف رغم أنني حدثت الهوية."
+},
+{
+"id": "Q0249",
+"received": "2027-02-09",
+"closed": "2027-02-17",
+"channel": "call centre",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0250",
+"received": "2027-02-07",
+"closed": "2027-02-19",
+"channel": "app",
+"text": "خصمتم عمولة على سحب نقدي."
+},
+{
+"id": "Q0251",
+"received": "2027-03-17",
+"closed": "2027-03-24",
+"channel": "app",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0252",
+"received": "2027-03-19",
+"closed": "2027-03-31",
+"channel": "app",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0253",
+"received": "2027-01-19",
+"closed": "2027-02-08",
+"channel": "app",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0254",
+"received": "2027-01-20",
+"closed": "2027-02-03",
+"channel": "call centre",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0255",
+"received": "2027-02-25",
+"closed": "2027-03-14",
+"channel": "branch",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0256",
+"received": "2027-01-28",
+"closed": "2027-02-05",
+"channel": "app",
+"text": "A man on WhatsApp claiming to be from the bank got my code and QAR 12,000 is gone."
+},
+{
+"id": "Q0257",
+"received": "2027-01-24",
+"closed": "2027-02-06",
+"channel": "call centre",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0258",
+"received": "2027-03-20",
+"closed": "2027-03-28",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0259",
+"received": "2027-02-01",
+"closed": "2027-02-11",
+"channel": "email",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0260",
+"received": "2027-03-25",
+"closed": "2027-03-26",
+"channel": "email",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0261",
+"received": "2027-01-12",
+"closed": "2027-01-17",
+"channel": "app",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0262",
+"received": "2027-02-05",
+"closed": "2027-02-22",
+"channel": "email",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0263",
+"received": "2027-02-22",
+"closed": "2027-02-25",
+"channel": "call centre",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0264",
+"received": "2027-03-30",
+"closed": "2027-04-19",
+"channel": "email",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0265",
+"received": "2027-02-25",
+"closed": "2027-03-09",
+"channel": "branch",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0266",
+"received": "2027-01-13",
+"closed": "2027-01-20",
+"channel": "app",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0267",
+"received": "2027-03-24",
+"closed": "2027-03-29",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0268",
+"received": "2027-01-22",
+"closed": "2027-01-25",
+"channel": "email",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0269",
+"received": "2027-02-25",
+"closed": "2027-03-13",
+"channel": "app",
+"text": "The relationship manager never returned my calls."
+},
+{
+"id": "Q0270",
+"received": "2027-02-25",
+"closed": "2027-03-13",
+"channel": "email",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0271",
+"received": "2027-03-10",
+"closed": "2027-03-24",
+"channel": "app",
+"text": "Why is my account blocked? I uploaded my ID twice."
+},
+{
+"id": "Q0272",
+"received": "2027-02-20",
+"closed": "2027-03-10",
+"channel": "app",
+"text": "Loan deferral during Ramadan was promised but not applied."
+},
+{
+"id": "Q0273",
+"received": "2027-01-11",
+"closed": "2027-01-24",
+"channel": "branch",
+"text": "تطبيق البنك يتوقف بعد التحديث."
+},
+{
+"id": "Q0274",
+"received": "2027-01-17",
+"closed": "2027-02-06",
+"channel": "email",
+"text": "A late payment fee appeared although I paid on time."
+},
+{
+"id": "Q0275",
+"received": "2027-03-13",
+"closed": "2027-03-22",
+"channel": "branch",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0276",
+"received": "2027-01-20",
+"closed": "2027-02-02",
+"channel": "app",
+"text": "Commission on a cash withdrawal at your own branch."
+},
+{
+"id": "Q0277",
+"received": "2027-03-17",
+"closed": "2027-03-22",
+"channel": "app",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0278",
+"received": "2027-02-15",
+"closed": "2027-02-20",
+"channel": "branch",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0279",
+"received": "2027-02-13",
+"closed": "2027-02-21",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0280",
+"received": "2027-03-21",
+"closed": "2027-04-06",
+"channel": "branch",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0281",
+"received": "2027-02-27",
+"closed": "2027-03-17",
+"channel": "app",
+"text": "Fraudulent subscription charges keep appearing on my debit card."
+},
+{
+"id": "Q0282",
+"received": "2027-03-26",
+"closed": "2027-04-02",
+"channel": "app",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0283",
+"received": "2027-03-18",
+"closed": "2027-04-02",
+"channel": "branch",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0284",
+"received": "2027-01-29",
+"closed": "2027-02-06",
+"channel": "email",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0285",
+"received": "2027-01-22",
+"closed": "2027-02-06",
+"channel": "email",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0286",
+"received": "2027-01-09",
+"closed": "2027-01-19",
+"channel": "branch",
+"text": "The branch queue system was broken all morning."
+},
+{
+"id": "Q0287",
+"received": "2027-02-11",
+"closed": "2027-02-28",
+"channel": "branch",
+"text": "انتظرت ساعة على الهاتف ولم يرد أحد."
+},
+{
+"id": "Q0288",
+"received": "2027-03-30",
+"closed": "2027-04-04",
+"channel": "branch",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0289",
+"received": "2027-01-19",
+"closed": "2027-01-30",
+"channel": "email",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0290",
+"received": "2027-03-25",
+"closed": "2027-04-11",
+"channel": "branch",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0291",
+"received": "2027-02-02",
+"closed": "2027-02-08",
+"channel": "app",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0292",
+"received": "2027-03-29",
+"closed": "2027-04-17",
+"channel": "branch",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0293",
+"received": "2027-03-05",
+"closed": "2027-03-08",
+"channel": "branch",
+"text": "الموظف في الفرع لم يساعدني."
+},
+{
+"id": "Q0294",
+"received": "2027-01-23",
+"closed": "2027-01-30",
+"channel": "email",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0295",
+"received": "2027-03-15",
+"closed": "2027-03-22",
+"channel": "app",
+"text": "الموقع الإلكتروني لا يفتح منذ يومين."
+},
+{
+"id": "Q0296",
+"received": "2027-02-18",
+"closed": "2027-03-09",
+"channel": "app",
+"text": "The website shows an error when I try to pay a bill."
+},
+{
+"id": "Q0297",
+"received": "2027-02-20",
+"closed": "2027-03-11",
+"channel": "app",
+"text": "New card arrived but activation fails at the ATM."
+},
+{
+"id": "Q0298",
+"received": "2027-01-01",
+"closed": "2027-01-13",
+"channel": "call centre",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0299",
+"received": "2027-03-03",
+"closed": "2027-03-04",
+"channel": "email",
+"text": "Internet banking won't accept my new password."
+},
+{
+"id": "Q0300",
+"received": "2027-02-06",
+"closed": "2027-02-26",
+"channel": "call centre",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0301",
+"received": "2027-02-25",
+"closed": "2027-03-05",
+"channel": "email",
+"text": "My home finance instalment went up with no letter."
+},
+{
+"id": "Q0302",
+"received": "2027-03-19",
+"closed": "2027-03-26",
+"channel": "email",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0303",
+"received": "2027-01-06",
+"closed": "2027-01-19",
+"channel": "call centre",
+"text": "Why was I charged QAR 50 for a cheque book?"
+},
+{
+"id": "Q0304",
+"received": "2027-03-29",
+"closed": "2027-03-30",
+"channel": "call centre",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0305",
+"received": "2027-01-18",
+"closed": "2027-01-30",
+"channel": "call centre",
+"text": "بطاقة الخصم لا تعمل في أجهزة الصراف."
+},
+{
+"id": "Q0306",
+"received": "2027-02-18",
+"closed": "2027-03-08",
+"channel": "app",
+"text": "I paid a deposit for a flat that turned out to be a scam."
+},
+{
+"id": "Q0307",
+"received": "2027-02-13",
+"closed": "2027-02-14",
+"channel": "branch",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0308",
+"received": "2027-01-23",
+"closed": "2027-02-12",
+"channel": "branch",
+"text": "انتظرت ساعة على الهاتف ولم يرد أحد."
+},
+{
+"id": "Q0309",
+"received": "2027-01-01",
+"closed": "2027-01-15",
+"channel": "app",
+"text": "الإيداع لم يظهر في حسابي منذ أسبوع."
+},
+{
+"id": "Q0310",
+"received": "2027-02-18",
+"closed": "2027-02-26",
+"channel": "email",
+"text": "Joint account statement shows the wrong name."
+},
+{
+"id": "Q0311",
+"received": "2027-02-07",
+"closed": "2027-02-19",
+"channel": "email",
+"text": "Car loan early payoff quote doesn't match the contract."
+},
+{
+"id": "Q0312",
+"received": "2027-03-28",
+"closed": "2027-04-15",
+"channel": "app",
+"text": "My deposit from last Tuesday is not showing in my account."
+},
+{
+"id": "Q0313",
+"received": "2027-01-03",
+"closed": "2027-01-20",
+"channel": "email",
+"text": "Face ID stopped working in the banking app."
+},
+{
+"id": "Q0314",
+"received": "2027-01-21",
+"closed": "2027-02-02",
+"channel": "call centre",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0315",
+"received": "2027-03-29",
+"closed": "2027-04-11",
+"channel": "app",
+"text": "Contactless payment on my card keeps failing."
+},
+{
+"id": "Q0316",
+"received": "2027-02-08",
+"closed": "2027-02-15",
+"channel": "branch",
+"text": "Your hotline kept me on hold for an hour."
+},
+{
+"id": "Q0317",
+"received": "2027-01-06",
+"closed": "2027-01-22",
+"channel": "email",
+"text": "Card renewal was sent to my old address."
+},
+{
+"id": "Q0318",
+"received": "2027-03-21",
+"closed": "2027-04-06",
+"channel": "email",
+"text": "Phishing email copied your logo, then money was transferred out of my account."
+},
+{
+"id": "Q0319",
+"received": "2027-01-04",
+"closed": "2027-01-23",
+"channel": "branch",
+"text": "Three payments in Bangkok on my card that are not mine."
+},
+{
+"id": "Q0320",
+"received": "2027-02-28",
+"closed": "2027-03-09",
+"channel": "branch",
+"text": "Loan deferral during Ramadan was promised but not applied."
+}
+]

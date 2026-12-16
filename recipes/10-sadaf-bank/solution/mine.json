@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "check": "subset", "label": "app_channel", "where": {"channel": "app"}},
+ {"id": "M02", "check": "subset", "label": "call_centre", "where": {"channel": "call centre"}},
+ {"id": "M03", "check": "subset", "label": "english_edge", "where": {"lang": "EN", "edge": true}}
+]

@@ -1,0 +1,4650 @@
+[
+{
+"id": "C0590",
+"received": "2026-01-01",
+"closed": "2026-01-06",
+"channel": "branch",
+"text": "مركز الاتصال أغلق الخط في وجهي مرتين."
+},
+{
+"id": "C0126",
+"received": "2026-01-02",
+"closed": "2026-01-19",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0429",
+"received": "2026-01-02",
+"closed": "2026-01-20",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0630",
+"received": "2026-01-02",
+"closed": "2026-01-17",
+"channel": "call centre",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0038",
+"received": "2026-01-03",
+"closed": "2026-01-07",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0100",
+"received": "2026-01-04",
+"closed": "2026-01-09",
+"channel": "email",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0426",
+"received": "2026-01-04",
+"closed": "2026-01-19",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0203",
+"received": "2026-01-05",
+"closed": "2026-01-09",
+"channel": "app",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0316",
+"received": "2026-01-05",
+"closed": "2026-01-10",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0527",
+"received": "2026-01-05",
+"closed": "2026-01-07",
+"channel": "call centre",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0157",
+"received": "2026-01-06",
+"closed": "2026-01-12",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0294",
+"received": "2026-01-06",
+"closed": "2026-01-16",
+"channel": "branch",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0362",
+"received": "2026-01-06",
+"closed": "2026-01-22",
+"channel": "app",
+"text": "هناك 4 عمليات على بطاقتي لم أقم بها."
+},
+{
+"id": "C0584",
+"received": "2026-01-06",
+"closed": "2026-01-18",
+"channel": "app",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0437",
+"received": "2026-01-07",
+"closed": "2026-01-16",
+"channel": "email",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0523",
+"received": "2026-01-07",
+"closed": "2026-01-10",
+"channel": "email",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0344",
+"received": "2026-01-08",
+"closed": "2026-01-20",
+"channel": "app",
+"text": "The account statement for May is missing two deposits."
+},
+{
+"id": "C0556",
+"received": "2026-01-08",
+"closed": "2026-01-28",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0594",
+"received": "2026-01-08",
+"closed": "2026-01-12",
+"channel": "call centre",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0036",
+"received": "2026-01-09",
+"closed": "2026-01-23",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0104",
+"received": "2026-01-09",
+"closed": "2026-01-27",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0311",
+"received": "2026-01-09",
+"closed": "2026-01-10",
+"channel": "email",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0416",
+"received": "2026-01-09",
+"closed": "2026-01-24",
+"channel": "email",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0559",
+"received": "2026-01-09",
+"closed": "2026-01-23",
+"channel": "call centre",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0563",
+"received": "2026-01-09",
+"closed": "2026-01-10",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0607",
+"received": "2026-01-09",
+"closed": "2026-01-28",
+"channel": "branch",
+"text": "شخص استخدم بطاقتي الائتمانية عبر الإنترنت ولم أشارك البيانات مع أحد."
+},
+{
+"id": "C0428",
+"received": "2026-01-10",
+"closed": "2026-01-20",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0572",
+"received": "2026-01-10",
+"closed": "2026-01-30",
+"channel": "call centre",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0185",
+"received": "2026-01-11",
+"closed": "2026-01-27",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0453",
+"received": "2026-01-11",
+"closed": "2026-01-19",
+"channel": "app",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0044",
+"received": "2026-01-14",
+"closed": "2026-01-26",
+"channel": "branch",
+"text": "Waited 3 minutes at the branch and the counter closed."
+},
+{
+"id": "C0254",
+"received": "2026-01-14",
+"closed": "2026-01-22",
+"channel": "app",
+"text": "There are 45 transactions on my card I did not make, in Manila."
+},
+{
+"id": "C0389",
+"received": "2026-01-15",
+"closed": "2026-01-18",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0603",
+"received": "2026-01-15",
+"closed": "2026-01-25",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0329",
+"received": "2026-01-16",
+"closed": "2026-02-05",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0398",
+"received": "2026-01-16",
+"closed": "2026-02-04",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0040",
+"received": "2026-01-18",
+"closed": "2026-01-31",
+"channel": "app",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0048",
+"received": "2026-01-18",
+"closed": "2026-01-19",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0114",
+"received": "2026-01-18",
+"closed": "2026-02-03",
+"channel": "call centre",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0282",
+"received": "2026-01-18",
+"closed": "2026-01-19",
+"channel": "call centre",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0321",
+"received": "2026-01-19",
+"closed": "2026-02-07",
+"channel": "branch",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0440",
+"received": "2026-01-19",
+"closed": "2026-01-31",
+"channel": "call centre",
+"text": "التطبيق يسجل خروجي كل مرة أفتحه."
+},
+{
+"id": "C0158",
+"received": "2026-01-20",
+"closed": "2026-01-22",
+"channel": "branch",
+"text": "There are 2 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0444",
+"received": "2026-01-20",
+"closed": "2026-02-01",
+"channel": "email",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0579",
+"received": "2026-01-20",
+"closed": "2026-02-06",
+"channel": "app",
+"text": "There are 2 transactions on my card I did not make, in London."
+},
+{
+"id": "C0152",
+"received": "2026-01-21",
+"closed": "2026-01-29",
+"channel": "branch",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0200",
+"received": "2026-01-21",
+"closed": "2026-02-08",
+"channel": "call centre",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0214",
+"received": "2026-01-21",
+"closed": "2026-02-03",
+"channel": "call centre",
+"text": "There are 2 transactions on my card I did not make, in London."
+},
+{
+"id": "C0313",
+"received": "2026-01-21",
+"closed": "2026-01-31",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0623",
+"received": "2026-01-21",
+"closed": "2026-01-27",
+"channel": "branch",
+"text": "لا أستطيع الدخول إلى التطبيق بعد تغيير هاتفي."
+},
+{
+"id": "C0094",
+"received": "2026-01-23",
+"closed": "2026-01-31",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0016",
+"received": "2026-01-24",
+"closed": "2026-02-13",
+"channel": "branch",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0366",
+"received": "2026-01-24",
+"closed": "2026-02-11",
+"channel": "email",
+"text": "البطاقة البديلة لم تصل بعد 45 أسابيع."
+},
+{
+"id": "C0502",
+"received": "2026-01-25",
+"closed": "2026-01-31",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0350",
+"received": "2026-01-26",
+"closed": "2026-02-03",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0341",
+"received": "2026-01-27",
+"closed": "2026-02-06",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0106",
+"received": "2026-01-28",
+"closed": "2026-02-11",
+"channel": "call centre",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0370",
+"received": "2026-01-28",
+"closed": "2026-02-07",
+"channel": "branch",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0043",
+"received": "2026-01-29",
+"closed": "2026-02-18",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0047",
+"received": "2026-01-29",
+"closed": "2026-02-13",
+"channel": "branch",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0240",
+"received": "2026-01-29",
+"closed": "2026-02-05",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0451",
+"received": "2026-01-29",
+"closed": "2026-02-03",
+"channel": "email",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0570",
+"received": "2026-01-29",
+"closed": "2026-02-17",
+"channel": "email",
+"text": "Waited 45 minutes at the branch and the counter closed."
+},
+{
+"id": "C0148",
+"received": "2026-01-30",
+"closed": "2026-02-05",
+"channel": "call centre",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0266",
+"received": "2026-01-30",
+"closed": "2026-02-18",
+"channel": "branch",
+"text": "Unauthorised payment of QAR 9,800 on my card, card was in my wallet."
+},
+{
+"id": "C0537",
+"received": "2026-01-30",
+"closed": "2026-02-01",
+"channel": "app",
+"text": "The account statement for April is missing two deposits."
+},
+{
+"id": "C0380",
+"received": "2026-02-01",
+"closed": "2026-02-17",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0629",
+"received": "2026-02-01",
+"closed": "2026-02-10",
+"channel": "email",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0123",
+"received": "2026-02-02",
+"closed": "2026-02-11",
+"channel": "email",
+"text": "There are 4 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0345",
+"received": "2026-02-02",
+"closed": "2026-02-15",
+"channel": "call centre",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0533",
+"received": "2026-02-02",
+"closed": "2026-02-20",
+"channel": "call centre",
+"text": "عمولة مخفية على التحويل الدولي."
+},
+{
+"id": "C0071",
+"received": "2026-02-03",
+"closed": "2026-02-12",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0296",
+"received": "2026-02-03",
+"closed": "2026-02-09",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0562",
+"received": "2026-02-04",
+"closed": "2026-02-21",
+"channel": "branch",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0096",
+"received": "2026-02-05",
+"closed": "2026-02-18",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0006",
+"received": "2026-02-06",
+"closed": "2026-02-24",
+"channel": "branch",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0543",
+"received": "2026-02-06",
+"closed": "2026-02-18",
+"channel": "app",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0225",
+"received": "2026-02-07",
+"closed": "2026-02-15",
+"channel": "email",
+"text": "Unauthorised payment of QAR 150 on my card, card was in my wallet."
+},
+{
+"id": "C0247",
+"received": "2026-02-07",
+"closed": "2026-02-25",
+"channel": "app",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0280",
+"received": "2026-02-07",
+"closed": "2026-02-21",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0522",
+"received": "2026-02-07",
+"closed": "2026-02-24",
+"channel": "email",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0342",
+"received": "2026-02-08",
+"closed": "2026-02-10",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0369",
+"received": "2026-02-09",
+"closed": "2026-02-19",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0634",
+"received": "2026-02-09",
+"closed": "2026-02-20",
+"channel": "branch",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0196",
+"received": "2026-02-10",
+"closed": "2026-02-18",
+"channel": "call centre",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0201",
+"received": "2026-02-10",
+"closed": "2026-02-17",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0239",
+"received": "2026-02-10",
+"closed": "2026-02-15",
+"channel": "call centre",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0253",
+"received": "2026-02-10",
+"closed": "2026-03-02",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0055",
+"received": "2026-02-11",
+"closed": "2026-02-12",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0231",
+"received": "2026-02-11",
+"closed": "2026-02-18",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0170",
+"received": "2026-02-14",
+"closed": "2026-02-27",
+"channel": "email",
+"text": "I got a call from someone saying they were the bank and they took QAR 9,800 from my account."
+},
+{
+"id": "C0221",
+"received": "2026-02-14",
+"closed": "2026-02-26",
+"channel": "branch",
+"text": "Unauthorised payment of QAR 150 on my card, card was in my wallet."
+},
+{
+"id": "C0324",
+"received": "2026-02-14",
+"closed": "2026-03-03",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0520",
+"received": "2026-02-14",
+"closed": "2026-03-04",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0589",
+"received": "2026-02-14",
+"closed": "2026-02-26",
+"channel": "app",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0625",
+"received": "2026-02-14",
+"closed": "2026-03-03",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0092",
+"received": "2026-02-15",
+"closed": "2026-02-20",
+"channel": "app",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0618",
+"received": "2026-02-15",
+"closed": "2026-02-22",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0041",
+"received": "2026-02-16",
+"closed": "2026-03-03",
+"channel": "branch",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0143",
+"received": "2026-02-16",
+"closed": "2026-03-01",
+"channel": "branch",
+"text": "The account statement for April is missing two deposits."
+},
+{
+"id": "C0463",
+"received": "2026-02-16",
+"closed": "2026-02-28",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0540",
+"received": "2026-02-16",
+"closed": "2026-02-19",
+"channel": "app",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0173",
+"received": "2026-02-17",
+"closed": "2026-02-23",
+"channel": "call centre",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0128",
+"received": "2026-02-18",
+"closed": "2026-03-04",
+"channel": "app",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0133",
+"received": "2026-02-18",
+"closed": "2026-03-08",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0598",
+"received": "2026-02-19",
+"closed": "2026-02-25",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0108",
+"received": "2026-02-20",
+"closed": "2026-02-25",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0109",
+"received": "2026-02-20",
+"closed": "2026-02-25",
+"channel": "app",
+"text": "There are 45 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0267",
+"received": "2026-02-20",
+"closed": "2026-03-03",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0431",
+"received": "2026-02-20",
+"closed": "2026-02-27",
+"channel": "call centre",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0418",
+"received": "2026-02-21",
+"closed": "2026-03-12",
+"channel": "email",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0450",
+"received": "2026-02-21",
+"closed": "2026-03-07",
+"channel": "call centre",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0458",
+"received": "2026-02-21",
+"closed": "2026-03-11",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0565",
+"received": "2026-02-21",
+"closed": "2026-03-09",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0577",
+"received": "2026-02-21",
+"closed": "2026-03-05",
+"channel": "call centre",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0619",
+"received": "2026-02-22",
+"closed": "2026-03-05",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0488",
+"received": "2026-02-24",
+"closed": "2026-03-11",
+"channel": "branch",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0489",
+"received": "2026-02-24",
+"closed": "2026-03-05",
+"channel": "app",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0551",
+"received": "2026-02-24",
+"closed": "2026-03-09",
+"channel": "app",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0160",
+"received": "2026-02-25",
+"closed": "2026-03-13",
+"channel": "email",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0193",
+"received": "2026-02-25",
+"closed": "2026-03-12",
+"channel": "app",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0394",
+"received": "2026-02-26",
+"closed": "2026-03-10",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0628",
+"received": "2026-02-26",
+"closed": "2026-03-11",
+"channel": "email",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0166",
+"received": "2026-02-27",
+"closed": "2026-03-12",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0198",
+"received": "2026-02-27",
+"closed": "2026-03-05",
+"channel": "branch",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0238",
+"received": "2026-02-27",
+"closed": "2026-03-14",
+"channel": "branch",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0105",
+"received": "2026-02-28",
+"closed": "2026-03-10",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0077",
+"received": "2026-03-01",
+"closed": "2026-03-06",
+"channel": "call centre",
+"text": "Unauthorised payment of QAR 2,400 on my card, card was in my wallet."
+},
+{
+"id": "C0161",
+"received": "2026-03-02",
+"closed": "2026-03-21",
+"channel": "email",
+"text": "وصلتني رسالة احتيال برابط والآن اختفت أموال من حسابي."
+},
+{
+"id": "C0182",
+"received": "2026-03-02",
+"closed": "2026-03-21",
+"channel": "email",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0297",
+"received": "2026-03-02",
+"closed": "2026-03-17",
+"channel": "call centre",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0320",
+"received": "2026-03-02",
+"closed": "2026-03-17",
+"channel": "call centre",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0573",
+"received": "2026-03-03",
+"closed": "2026-03-17",
+"channel": "branch",
+"text": "Waited 45 minutes at the branch and the counter closed."
+},
+{
+"id": "C0159",
+"received": "2026-03-05",
+"closed": "2026-03-25",
+"channel": "call centre",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0187",
+"received": "2026-03-05",
+"closed": "2026-03-08",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0407",
+"received": "2026-03-05",
+"closed": "2026-03-24",
+"channel": "branch",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0339",
+"received": "2026-03-06",
+"closed": "2026-03-17",
+"channel": "app",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0037",
+"received": "2026-03-07",
+"closed": "2026-03-17",
+"channel": "call centre",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0538",
+"received": "2026-03-07",
+"closed": "2026-03-08",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0068",
+"received": "2026-03-08",
+"closed": "2026-03-15",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0314",
+"received": "2026-03-09",
+"closed": "2026-03-11",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0568",
+"received": "2026-03-09",
+"closed": "2026-03-11",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0004",
+"received": "2026-03-10",
+"closed": "2026-03-17",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0414",
+"received": "2026-03-10",
+"closed": "2026-03-28",
+"channel": "email",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0434",
+"received": "2026-03-11",
+"closed": "2026-03-25",
+"channel": "call centre",
+"text": "Waited 4 minutes at the branch and the counter closed."
+},
+{
+"id": "C0378",
+"received": "2026-03-12",
+"closed": "2026-04-01",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0600",
+"received": "2026-03-12",
+"closed": "2026-03-17",
+"channel": "call centre",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0610",
+"received": "2026-03-12",
+"closed": "2026-03-26",
+"channel": "email",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0300",
+"received": "2026-03-13",
+"closed": "2026-03-28",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0388",
+"received": "2026-03-13",
+"closed": "2026-03-30",
+"channel": "email",
+"text": "مركز الاتصال أغلق الخط في وجهي مرتين."
+},
+{
+"id": "C0515",
+"received": "2026-03-14",
+"closed": "2026-03-25",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0087",
+"received": "2026-03-15",
+"closed": "2026-03-28",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0101",
+"received": "2026-03-15",
+"closed": "2026-03-23",
+"channel": "app",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0291",
+"received": "2026-03-15",
+"closed": "2026-03-29",
+"channel": "call centre",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0368",
+"received": "2026-03-15",
+"closed": "2026-03-24",
+"channel": "app",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0174",
+"received": "2026-03-16",
+"closed": "2026-04-03",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0468",
+"received": "2026-03-16",
+"closed": "2026-03-22",
+"channel": "branch",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0483",
+"received": "2026-03-16",
+"closed": "2026-04-03",
+"channel": "call centre",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0510",
+"received": "2026-03-16",
+"closed": "2026-04-02",
+"channel": "app",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0552",
+"received": "2026-03-16",
+"closed": "2026-03-30",
+"channel": "app",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0547",
+"received": "2026-03-17",
+"closed": "2026-03-18",
+"channel": "call centre",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0013",
+"received": "2026-03-19",
+"closed": "2026-03-23",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0270",
+"received": "2026-03-19",
+"closed": "2026-03-27",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0029",
+"received": "2026-03-20",
+"closed": "2026-03-22",
+"channel": "call centre",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0045",
+"received": "2026-03-20",
+"closed": "2026-04-04",
+"channel": "call centre",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0142",
+"received": "2026-03-20",
+"closed": "2026-03-25",
+"channel": "call centre",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0224",
+"received": "2026-03-20",
+"closed": "2026-03-26",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0050",
+"received": "2026-03-21",
+"closed": "2026-04-03",
+"channel": "call centre",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0333",
+"received": "2026-03-21",
+"closed": "2026-03-31",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0609",
+"received": "2026-03-21",
+"closed": "2026-04-07",
+"channel": "app",
+"text": "مبلغ السداد المبكر لقرض السيارة غير صحيح."
+},
+{
+"id": "C0127",
+"received": "2026-03-22",
+"closed": "2026-04-04",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0576",
+"received": "2026-03-22",
+"closed": "2026-04-03",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0010",
+"received": "2026-03-23",
+"closed": "2026-04-05",
+"channel": "app",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0264",
+"received": "2026-03-23",
+"closed": "2026-03-30",
+"channel": "call centre",
+"text": "مبلغ السداد المبكر لقرض السيارة غير صحيح."
+},
+{
+"id": "C0561",
+"received": "2026-03-23",
+"closed": "2026-04-12",
+"channel": "email",
+"text": "I got a call from someone saying they were the bank and they took QAR 9,800 from my account."
+},
+{
+"id": "C0606",
+"received": "2026-03-23",
+"closed": "2026-03-27",
+"channel": "app",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0534",
+"received": "2026-03-24",
+"closed": "2026-03-26",
+"channel": "call centre",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0581",
+"received": "2026-03-25",
+"closed": "2026-03-30",
+"channel": "branch",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0007",
+"received": "2026-03-27",
+"closed": "2026-04-03",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0011",
+"received": "2026-03-27",
+"closed": "2026-04-12",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0057",
+"received": "2026-03-27",
+"closed": "2026-04-04",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0236",
+"received": "2026-03-27",
+"closed": "2026-04-09",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0272",
+"received": "2026-03-27",
+"closed": "2026-03-30",
+"channel": "app",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0256",
+"received": "2026-03-28",
+"closed": "2026-04-02",
+"channel": "email",
+"text": "Unauthorised payment of QAR 2,400 on my card, card was in my wallet."
+},
+{
+"id": "C0285",
+"received": "2026-03-28",
+"closed": "2026-04-03",
+"channel": "call centre",
+"text": "تم خصم رسوم 2,400 ريال على كشف حساب لم أطلبه."
+},
+{
+"id": "C0052",
+"received": "2026-03-29",
+"closed": "2026-04-10",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0054",
+"received": "2026-03-29",
+"closed": "2026-04-02",
+"channel": "app",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0301",
+"received": "2026-03-29",
+"closed": "2026-04-08",
+"channel": "call centre",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0360",
+"received": "2026-03-29",
+"closed": "2026-04-18",
+"channel": "call centre",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0504",
+"received": "2026-03-29",
+"closed": "2026-04-05",
+"channel": "email",
+"text": "You charged me a QAR 150 fee for a statement I never requested."
+},
+{
+"id": "C0032",
+"received": "2026-03-30",
+"closed": "2026-04-05",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0615",
+"received": "2026-03-30",
+"closed": "2026-04-11",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0028",
+"received": "2026-03-31",
+"closed": "2026-04-12",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0176",
+"received": "2026-03-31",
+"closed": "2026-04-13",
+"channel": "email",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0223",
+"received": "2026-03-31",
+"closed": "2026-04-16",
+"channel": "app",
+"text": "تم احتساب الرسوم السنوية رغم أنها كانت معفاة."
+},
+{
+"id": "C0512",
+"received": "2026-03-31",
+"closed": "2026-04-02",
+"channel": "call centre",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0528",
+"received": "2026-03-31",
+"closed": "2026-04-05",
+"channel": "app",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0086",
+"received": "2026-04-02",
+"closed": "2026-04-19",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0381",
+"received": "2026-04-04",
+"closed": "2026-04-05",
+"channel": "email",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0564",
+"received": "2026-04-04",
+"closed": "2026-04-12",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0138",
+"received": "2026-04-06",
+"closed": "2026-04-23",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0384",
+"received": "2026-04-06",
+"closed": "2026-04-17",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0558",
+"received": "2026-04-06",
+"closed": "2026-04-16",
+"channel": "email",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0343",
+"received": "2026-04-07",
+"closed": "2026-04-24",
+"channel": "branch",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0571",
+"received": "2026-04-07",
+"closed": "2026-04-24",
+"channel": "call centre",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0192",
+"received": "2026-04-10",
+"closed": "2026-04-29",
+"channel": "branch",
+"text": "هناك 4 عمليات على بطاقتي لم أقم بها."
+},
+{
+"id": "C0273",
+"received": "2026-04-10",
+"closed": "2026-04-12",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0015",
+"received": "2026-04-11",
+"closed": "2026-04-30",
+"channel": "app",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0132",
+"received": "2026-04-11",
+"closed": "2026-04-14",
+"channel": "app",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0411",
+"received": "2026-04-12",
+"closed": "2026-04-16",
+"channel": "call centre",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0412",
+"received": "2026-04-12",
+"closed": "2026-04-14",
+"channel": "branch",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0209",
+"received": "2026-04-13",
+"closed": "2026-04-17",
+"channel": "app",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0461",
+"received": "2026-04-13",
+"closed": "2026-04-16",
+"channel": "call centre",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0202",
+"received": "2026-04-14",
+"closed": "2026-04-15",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0335",
+"received": "2026-04-15",
+"closed": "2026-04-27",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0124",
+"received": "2026-04-16",
+"closed": "2026-04-22",
+"channel": "call centre",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0215",
+"received": "2026-04-16",
+"closed": "2026-05-01",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0493",
+"received": "2026-04-16",
+"closed": "2026-04-22",
+"channel": "app",
+"text": "There are 2 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0614",
+"received": "2026-04-16",
+"closed": "2026-04-19",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0237",
+"received": "2026-04-17",
+"closed": "2026-05-04",
+"channel": "call centre",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0353",
+"received": "2026-04-17",
+"closed": "2026-04-25",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0473",
+"received": "2026-04-17",
+"closed": "2026-04-20",
+"channel": "call centre",
+"text": "I got a call from someone saying they were the bank and they took QAR 9,800 from my account."
+},
+{
+"id": "C0263",
+"received": "2026-04-19",
+"closed": "2026-05-05",
+"channel": "call centre",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0621",
+"received": "2026-04-20",
+"closed": "2026-04-25",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0325",
+"received": "2026-04-21",
+"closed": "2026-04-29",
+"channel": "call centre",
+"text": "There are 2 transactions on my card I did not make, in London."
+},
+{
+"id": "C0035",
+"received": "2026-04-22",
+"closed": "2026-05-02",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0356",
+"received": "2026-04-22",
+"closed": "2026-04-28",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0498",
+"received": "2026-04-22",
+"closed": "2026-05-06",
+"channel": "app",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0172",
+"received": "2026-04-23",
+"closed": "2026-05-05",
+"channel": "branch",
+"text": "تم رفع حد البطاقة ولكن لم يتم تطبيقه."
+},
+{
+"id": "C0009",
+"received": "2026-04-25",
+"closed": "2026-04-26",
+"channel": "branch",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0351",
+"received": "2026-04-25",
+"closed": "2026-04-29",
+"channel": "email",
+"text": "I got a call from someone saying they were the bank and they took QAR 150 from my account."
+},
+{
+"id": "C0099",
+"received": "2026-04-27",
+"closed": "2026-05-09",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0334",
+"received": "2026-04-27",
+"closed": "2026-05-04",
+"channel": "app",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0295",
+"received": "2026-04-28",
+"closed": "2026-05-15",
+"channel": "call centre",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0611",
+"received": "2026-04-28",
+"closed": "2026-05-12",
+"channel": "call centre",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0228",
+"received": "2026-04-29",
+"closed": "2026-05-04",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0268",
+"received": "2026-04-29",
+"closed": "2026-05-19",
+"channel": "email",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0633",
+"received": "2026-04-29",
+"closed": "2026-05-14",
+"channel": "call centre",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0308",
+"received": "2026-04-30",
+"closed": "2026-05-14",
+"channel": "app",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0188",
+"received": "2026-05-01",
+"closed": "2026-05-02",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0211",
+"received": "2026-05-01",
+"closed": "2026-05-07",
+"channel": "call centre",
+"text": "Waited 3 minutes at the branch and the counter closed."
+},
+{
+"id": "C0222",
+"received": "2026-05-01",
+"closed": "2026-05-11",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0599",
+"received": "2026-05-01",
+"closed": "2026-05-04",
+"channel": "app",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0526",
+"received": "2026-05-03",
+"closed": "2026-05-06",
+"channel": "call centre",
+"text": "There are 4 transactions on my card I did not make, in London."
+},
+{
+"id": "C0587",
+"received": "2026-05-03",
+"closed": "2026-05-18",
+"channel": "branch",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0070",
+"received": "2026-05-05",
+"closed": "2026-05-18",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0090",
+"received": "2026-05-05",
+"closed": "2026-05-08",
+"channel": "app",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0165",
+"received": "2026-05-05",
+"closed": "2026-05-19",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0525",
+"received": "2026-05-06",
+"closed": "2026-05-08",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0307",
+"received": "2026-05-08",
+"closed": "2026-05-21",
+"channel": "branch",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0449",
+"received": "2026-05-08",
+"closed": "2026-05-16",
+"channel": "call centre",
+"text": "عمولة مخفية على التحويل الدولي."
+},
+{
+"id": "C0112",
+"received": "2026-05-09",
+"closed": "2026-05-25",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0210",
+"received": "2026-05-09",
+"closed": "2026-05-22",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0385",
+"received": "2026-05-09",
+"closed": "2026-05-20",
+"channel": "email",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0542",
+"received": "2026-05-09",
+"closed": "2026-05-18",
+"channel": "app",
+"text": "I got a call from someone saying they were the bank and they took QAR 150 from my account."
+},
+{
+"id": "C0616",
+"received": "2026-05-09",
+"closed": "2026-05-16",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0234",
+"received": "2026-05-10",
+"closed": "2026-05-18",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0401",
+"received": "2026-05-10",
+"closed": "2026-05-17",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0557",
+"received": "2026-05-10",
+"closed": "2026-05-12",
+"channel": "email",
+"text": "عمولة مخفية على التحويل الدولي."
+},
+{
+"id": "C0582",
+"received": "2026-05-10",
+"closed": "2026-05-26",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0419",
+"received": "2026-05-11",
+"closed": "2026-05-28",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0066",
+"received": "2026-05-12",
+"closed": "2026-05-28",
+"channel": "branch",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0509",
+"received": "2026-05-12",
+"closed": "2026-05-22",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0293",
+"received": "2026-05-13",
+"closed": "2026-05-16",
+"channel": "email",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0371",
+"received": "2026-05-13",
+"closed": "2026-05-18",
+"channel": "app",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0423",
+"received": "2026-05-13",
+"closed": "2026-05-21",
+"channel": "app",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0130",
+"received": "2026-05-14",
+"closed": "2026-05-19",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0310",
+"received": "2026-05-14",
+"closed": "2026-05-20",
+"channel": "call centre",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0508",
+"received": "2026-05-14",
+"closed": "2026-06-03",
+"channel": "call centre",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0184",
+"received": "2026-05-15",
+"closed": "2026-05-26",
+"channel": "call centre",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0408",
+"received": "2026-05-16",
+"closed": "2026-05-28",
+"channel": "branch",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0503",
+"received": "2026-05-16",
+"closed": "2026-06-05",
+"channel": "email",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0008",
+"received": "2026-05-17",
+"closed": "2026-06-01",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0167",
+"received": "2026-05-17",
+"closed": "2026-06-06",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0279",
+"received": "2026-05-18",
+"closed": "2026-05-24",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0514",
+"received": "2026-05-18",
+"closed": "2026-05-26",
+"channel": "app",
+"text": "زادت نسبة الفائدة على قرضي الشخصي بدون إشعار."
+},
+{
+"id": "C0216",
+"received": "2026-05-19",
+"closed": "2026-05-25",
+"channel": "call centre",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0583",
+"received": "2026-05-19",
+"closed": "2026-05-27",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0111",
+"received": "2026-05-20",
+"closed": "2026-05-31",
+"channel": "email",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0361",
+"received": "2026-05-20",
+"closed": "2026-06-08",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0304",
+"received": "2026-05-21",
+"closed": "2026-05-25",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0375",
+"received": "2026-05-21",
+"closed": "2026-05-22",
+"channel": "branch",
+"text": "هناك 4 عمليات على بطاقتي لم أقم بها."
+},
+{
+"id": "C0088",
+"received": "2026-05-22",
+"closed": "2026-06-04",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0194",
+"received": "2026-05-22",
+"closed": "2026-05-29",
+"channel": "email",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0566",
+"received": "2026-05-22",
+"closed": "2026-05-30",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0001",
+"received": "2026-05-23",
+"closed": "2026-05-29",
+"channel": "branch",
+"text": "مركز الاتصال أغلق الخط في وجهي مرتين."
+},
+{
+"id": "C0230",
+"received": "2026-05-24",
+"closed": "2026-05-31",
+"channel": "email",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0305",
+"received": "2026-05-24",
+"closed": "2026-06-05",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0553",
+"received": "2026-05-26",
+"closed": "2026-06-03",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0438",
+"received": "2026-05-27",
+"closed": "2026-06-06",
+"channel": "app",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0486",
+"received": "2026-05-28",
+"closed": "2026-06-13",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0034",
+"received": "2026-05-29",
+"closed": "2026-05-30",
+"channel": "call centre",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0076",
+"received": "2026-05-30",
+"closed": "2026-06-11",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0269",
+"received": "2026-05-30",
+"closed": "2026-06-15",
+"channel": "call centre",
+"text": "Waited 45 minutes at the branch and the counter closed."
+},
+{
+"id": "C0288",
+"received": "2026-05-30",
+"closed": "2026-06-02",
+"channel": "app",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0093",
+"received": "2026-05-31",
+"closed": "2026-06-02",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0500",
+"received": "2026-06-01",
+"closed": "2026-06-14",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0524",
+"received": "2026-06-03",
+"closed": "2026-06-21",
+"channel": "email",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0532",
+"received": "2026-06-03",
+"closed": "2026-06-17",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0275",
+"received": "2026-06-04",
+"closed": "2026-06-06",
+"channel": "app",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0491",
+"received": "2026-06-04",
+"closed": "2026-06-21",
+"channel": "call centre",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0544",
+"received": "2026-06-04",
+"closed": "2026-06-23",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0098",
+"received": "2026-06-06",
+"closed": "2026-06-07",
+"channel": "email",
+"text": "I got a call from someone saying they were the bank and they took QAR 150 from my account."
+},
+{
+"id": "C0217",
+"received": "2026-06-07",
+"closed": "2026-06-12",
+"channel": "branch",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0030",
+"received": "2026-06-09",
+"closed": "2026-06-17",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0060",
+"received": "2026-06-10",
+"closed": "2026-06-12",
+"channel": "call centre",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0507",
+"received": "2026-06-10",
+"closed": "2026-06-24",
+"channel": "email",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0555",
+"received": "2026-06-10",
+"closed": "2026-06-22",
+"channel": "call centre",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0631",
+"received": "2026-06-10",
+"closed": "2026-06-23",
+"channel": "email",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0151",
+"received": "2026-06-13",
+"closed": "2026-06-28",
+"channel": "branch",
+"text": "مبلغ السداد المبكر لقرض السيارة غير صحيح."
+},
+{
+"id": "C0441",
+"received": "2026-06-13",
+"closed": "2026-07-02",
+"channel": "branch",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0064",
+"received": "2026-06-14",
+"closed": "2026-06-24",
+"channel": "call centre",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0097",
+"received": "2026-06-14",
+"closed": "2026-06-20",
+"channel": "call centre",
+"text": "There are 4 transactions on my card I did not make, in Manila."
+},
+{
+"id": "C0168",
+"received": "2026-06-14",
+"closed": "2026-06-23",
+"channel": "app",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0455",
+"received": "2026-06-14",
+"closed": "2026-06-18",
+"channel": "email",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0318",
+"received": "2026-06-15",
+"closed": "2026-07-03",
+"channel": "email",
+"text": "Replacement card still not delivered after 2 weeks."
+},
+{
+"id": "C0328",
+"received": "2026-06-15",
+"closed": "2026-07-01",
+"channel": "call centre",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0220",
+"received": "2026-06-16",
+"closed": "2026-07-05",
+"channel": "call centre",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0578",
+"received": "2026-06-17",
+"closed": "2026-07-05",
+"channel": "email",
+"text": "Unauthorised payment of QAR 150 on my card, card was in my wallet."
+},
+{
+"id": "C0392",
+"received": "2026-06-18",
+"closed": "2026-06-25",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "J006",
+"received": "2026-06-20",
+"closed": "2026-07-04",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "J020",
+"received": "2026-06-20",
+"closed": "2026-07-04",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0271",
+"received": "2026-06-21",
+"closed": "2026-06-24",
+"channel": "branch",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0393",
+"received": "2026-06-21",
+"closed": "2026-07-04",
+"channel": "email",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0410",
+"received": "2026-06-21",
+"closed": "2026-07-08",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "J001",
+"received": "2026-06-21",
+"closed": "2026-07-01",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "J002",
+"received": "2026-06-21",
+"closed": "2026-07-06",
+"channel": "branch",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "J005",
+"received": "2026-06-21",
+"closed": "2026-07-02",
+"channel": "branch",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0180",
+"received": "2026-06-22",
+"closed": "2026-07-11",
+"channel": "branch",
+"text": "You charged me a QAR 9,800 fee for a statement I never requested."
+},
+{
+"id": "C0539",
+"received": "2026-06-22",
+"closed": "2026-07-09",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "J009",
+"received": "2026-06-23",
+"closed": "2026-07-02",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "J011",
+"received": "2026-06-23",
+"closed": "2026-07-08",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "J021",
+"received": "2026-06-23",
+"closed": "2026-07-06",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0021",
+"received": "2026-06-24",
+"closed": "2026-07-06",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0083",
+"received": "2026-06-24",
+"closed": "2026-06-28",
+"channel": "branch",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0085",
+"received": "2026-06-24",
+"closed": "2026-07-10",
+"channel": "call centre",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0516",
+"received": "2026-06-24",
+"closed": "2026-06-28",
+"channel": "branch",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "J007",
+"received": "2026-06-24",
+"closed": "2026-07-08",
+"channel": "branch",
+"text": "The account statement for April is missing two deposits."
+},
+{
+"id": "J008",
+"received": "2026-06-24",
+"closed": "2026-07-03",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "J018",
+"received": "2026-06-24",
+"closed": "2026-07-04",
+"channel": "branch",
+"text": "You charged me a QAR 9,800 fee for a statement I never requested."
+},
+{
+"id": "C0420",
+"received": "2026-06-25",
+"closed": "2026-07-05",
+"channel": "email",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "J019",
+"received": "2026-06-25",
+"closed": "2026-07-03",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "J024",
+"received": "2026-06-25",
+"closed": "2026-07-01",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0306",
+"received": "2026-06-26",
+"closed": "2026-07-14",
+"channel": "call centre",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0457",
+"received": "2026-06-26",
+"closed": "2026-07-15",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "J022",
+"received": "2026-06-26",
+"closed": "2026-07-09",
+"channel": "branch",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "J003",
+"received": "2026-06-27",
+"closed": "2026-07-04",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "J010",
+"received": "2026-06-27",
+"closed": "2026-07-01",
+"channel": "branch",
+"text": "You charged me a QAR 150 fee for a statement I never requested."
+},
+{
+"id": "J012",
+"received": "2026-06-27",
+"closed": "2026-07-10",
+"channel": "branch",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "J013",
+"received": "2026-06-27",
+"closed": "2026-07-07",
+"channel": "branch",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0332",
+"received": "2026-06-28",
+"closed": "2026-07-08",
+"channel": "app",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0357",
+"received": "2026-06-28",
+"closed": "2026-07-15",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0549",
+"received": "2026-06-28",
+"closed": "2026-07-15",
+"channel": "call centre",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0597",
+"received": "2026-06-28",
+"closed": "2026-06-30",
+"channel": "branch",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "J004",
+"received": "2026-06-28",
+"closed": "2026-07-02",
+"channel": "branch",
+"text": "You charged me a QAR 150 fee for a statement I never requested."
+},
+{
+"id": "J014",
+"received": "2026-06-28",
+"closed": "2026-07-07",
+"channel": "branch",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "J015",
+"received": "2026-06-28",
+"closed": "2026-07-04",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "J016",
+"received": "2026-06-28",
+"closed": "2026-07-08",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "J017",
+"received": "2026-06-28",
+"closed": "2026-07-01",
+"channel": "branch",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "J023",
+"received": "2026-06-28",
+"closed": "2026-07-10",
+"channel": "branch",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0017",
+"received": "2026-06-29",
+"closed": "2026-07-05",
+"channel": "branch",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0062",
+"received": "2026-06-29",
+"closed": "2026-07-10",
+"channel": "app",
+"text": "Replacement card still not delivered after 2 weeks."
+},
+{
+"id": "C0226",
+"received": "2026-06-29",
+"closed": "2026-06-30",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0235",
+"received": "2026-06-29",
+"closed": "2026-06-30",
+"channel": "app",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0287",
+"received": "2026-06-29",
+"closed": "2026-07-04",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0338",
+"received": "2026-06-29",
+"closed": "2026-07-18",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0413",
+"received": "2026-07-01",
+"closed": "2026-07-17",
+"channel": "app",
+"text": "Waited 3 minutes at the branch and the counter closed."
+},
+{
+"id": "C0492",
+"received": "2026-07-01",
+"closed": "2026-07-10",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0061",
+"received": "2026-07-02",
+"closed": "2026-07-11",
+"channel": "branch",
+"text": "كشف الحساب لشهر August ناقص فيه إيداعين."
+},
+{
+"id": "C0156",
+"received": "2026-07-02",
+"closed": "2026-07-12",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0497",
+"received": "2026-07-02",
+"closed": "2026-07-10",
+"channel": "app",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0448",
+"received": "2026-07-03",
+"closed": "2026-07-19",
+"channel": "call centre",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0189",
+"received": "2026-07-04",
+"closed": "2026-07-10",
+"channel": "call centre",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0003",
+"received": "2026-07-05",
+"closed": "2026-07-10",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0322",
+"received": "2026-07-05",
+"closed": "2026-07-07",
+"channel": "app",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0134",
+"received": "2026-07-07",
+"closed": "2026-07-12",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0317",
+"received": "2026-07-08",
+"closed": "2026-07-20",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0575",
+"received": "2026-07-09",
+"closed": "2026-07-18",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0115",
+"received": "2026-07-10",
+"closed": "2026-07-30",
+"channel": "call centre",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0456",
+"received": "2026-07-10",
+"closed": "2026-07-11",
+"channel": "email",
+"text": "اتصل بي شخص يدعي أنه من البنك وسحب 2,400 ريال من حسابي."
+},
+{
+"id": "C0131",
+"received": "2026-07-11",
+"closed": "2026-07-27",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0511",
+"received": "2026-07-11",
+"closed": "2026-07-22",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0122",
+"received": "2026-07-12",
+"closed": "2026-07-21",
+"channel": "call centre",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0593",
+"received": "2026-07-12",
+"closed": "2026-07-21",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0442",
+"received": "2026-07-13",
+"closed": "2026-07-25",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0102",
+"received": "2026-07-14",
+"closed": "2026-07-21",
+"channel": "call centre",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0136",
+"received": "2026-07-14",
+"closed": "2026-07-16",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0257",
+"received": "2026-07-16",
+"closed": "2026-08-03",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0379",
+"received": "2026-07-16",
+"closed": "2026-08-04",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0436",
+"received": "2026-07-16",
+"closed": "2026-07-17",
+"channel": "email",
+"text": "Replacement card still not delivered after 4 weeks."
+},
+{
+"id": "C0218",
+"received": "2026-07-17",
+"closed": "2026-07-29",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0274",
+"received": "2026-07-17",
+"closed": "2026-07-18",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0402",
+"received": "2026-07-17",
+"closed": "2026-07-18",
+"channel": "email",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0415",
+"received": "2026-07-17",
+"closed": "2026-07-26",
+"channel": "branch",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0569",
+"received": "2026-07-17",
+"closed": "2026-07-24",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0340",
+"received": "2026-07-18",
+"closed": "2026-07-26",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0227",
+"received": "2026-07-19",
+"closed": "2026-08-08",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0315",
+"received": "2026-07-19",
+"closed": "2026-07-21",
+"channel": "call centre",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0465",
+"received": "2026-07-19",
+"closed": "2026-07-22",
+"channel": "branch",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0624",
+"received": "2026-07-19",
+"closed": "2026-08-02",
+"channel": "email",
+"text": "There are 4 transactions on my card I did not make, in Manila."
+},
+{
+"id": "C0204",
+"received": "2026-07-20",
+"closed": "2026-08-06",
+"channel": "email",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0424",
+"received": "2026-07-20",
+"closed": "2026-08-08",
+"channel": "branch",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0056",
+"received": "2026-07-21",
+"closed": "2026-07-22",
+"channel": "app",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0065",
+"received": "2026-07-21",
+"closed": "2026-07-25",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0232",
+"received": "2026-07-22",
+"closed": "2026-07-31",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0023",
+"received": "2026-07-23",
+"closed": "2026-08-12",
+"channel": "email",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0027",
+"received": "2026-07-23",
+"closed": "2026-08-07",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0286",
+"received": "2026-07-24",
+"closed": "2026-08-08",
+"channel": "email",
+"text": "Replacement card still not delivered after 4 weeks."
+},
+{
+"id": "C0290",
+"received": "2026-07-24",
+"closed": "2026-08-05",
+"channel": "branch",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0550",
+"received": "2026-07-24",
+"closed": "2026-08-02",
+"channel": "call centre",
+"text": "You charged me a QAR 150 fee for a statement I never requested."
+},
+{
+"id": "C0377",
+"received": "2026-07-25",
+"closed": "2026-08-01",
+"channel": "call centre",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0382",
+"received": "2026-07-26",
+"closed": "2026-08-06",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0400",
+"received": "2026-07-26",
+"closed": "2026-07-27",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0518",
+"received": "2026-07-26",
+"closed": "2026-07-30",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0022",
+"received": "2026-07-27",
+"closed": "2026-08-02",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0405",
+"received": "2026-07-27",
+"closed": "2026-08-14",
+"channel": "email",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0567",
+"received": "2026-07-27",
+"closed": "2026-08-04",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0422",
+"received": "2026-07-29",
+"closed": "2026-08-06",
+"channel": "app",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0638",
+"received": "2026-07-29",
+"closed": "2026-08-04",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0206",
+"received": "2026-07-30",
+"closed": "2026-08-08",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0154",
+"received": "2026-08-01",
+"closed": "2026-08-05",
+"channel": "app",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0359",
+"received": "2026-08-01",
+"closed": "2026-08-12",
+"channel": "branch",
+"text": "I got a call from someone saying they were the bank and they took QAR 75 from my account."
+},
+{
+"id": "C0472",
+"received": "2026-08-01",
+"closed": "2026-08-10",
+"channel": "call centre",
+"text": "There are 45 transactions on my card I did not make, in Manila."
+},
+{
+"id": "C0622",
+"received": "2026-08-01",
+"closed": "2026-08-06",
+"channel": "call centre",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0053",
+"received": "2026-08-02",
+"closed": "2026-08-14",
+"channel": "email",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0186",
+"received": "2026-08-02",
+"closed": "2026-08-20",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0259",
+"received": "2026-08-02",
+"closed": "2026-08-18",
+"channel": "email",
+"text": "The account statement for May is missing two deposits."
+},
+{
+"id": "C0433",
+"received": "2026-08-02",
+"closed": "2026-08-19",
+"channel": "call centre",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0276",
+"received": "2026-08-03",
+"closed": "2026-08-13",
+"channel": "app",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0137",
+"received": "2026-08-04",
+"closed": "2026-08-05",
+"channel": "branch",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0246",
+"received": "2026-08-04",
+"closed": "2026-08-11",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0251",
+"received": "2026-08-04",
+"closed": "2026-08-08",
+"channel": "call centre",
+"text": "You charged me a QAR 150 fee for a statement I never requested."
+},
+{
+"id": "C0033",
+"received": "2026-08-05",
+"closed": "2026-08-15",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0364",
+"received": "2026-08-05",
+"closed": "2026-08-24",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0020",
+"received": "2026-08-06",
+"closed": "2026-08-13",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0535",
+"received": "2026-08-07",
+"closed": "2026-08-09",
+"channel": "app",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0031",
+"received": "2026-08-08",
+"closed": "2026-08-11",
+"channel": "email",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0330",
+"received": "2026-08-08",
+"closed": "2026-08-18",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0462",
+"received": "2026-08-08",
+"closed": "2026-08-13",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0213",
+"received": "2026-08-09",
+"closed": "2026-08-19",
+"channel": "call centre",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0248",
+"received": "2026-08-09",
+"closed": "2026-08-14",
+"channel": "branch",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0588",
+"received": "2026-08-10",
+"closed": "2026-08-23",
+"channel": "app",
+"text": "There are 3 transactions on my card I did not make, in London."
+},
+{
+"id": "C0039",
+"received": "2026-08-11",
+"closed": "2026-08-17",
+"channel": "app",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0546",
+"received": "2026-08-11",
+"closed": "2026-08-19",
+"channel": "app",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0147",
+"received": "2026-08-12",
+"closed": "2026-08-17",
+"channel": "app",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0258",
+"received": "2026-08-12",
+"closed": "2026-08-16",
+"channel": "app",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0374",
+"received": "2026-08-13",
+"closed": "2026-08-14",
+"channel": "branch",
+"text": "وصلتني رسالة احتيال برابط والآن اختفت أموال من حسابي."
+},
+{
+"id": "C0447",
+"received": "2026-08-13",
+"closed": "2026-08-28",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0012",
+"received": "2026-08-14",
+"closed": "2026-08-18",
+"channel": "app",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0617",
+"received": "2026-08-14",
+"closed": "2026-08-21",
+"channel": "app",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0175",
+"received": "2026-08-15",
+"closed": "2026-09-01",
+"channel": "branch",
+"text": "There are 3 transactions on my card I did not make, in London."
+},
+{
+"id": "C0530",
+"received": "2026-08-15",
+"closed": "2026-08-28",
+"channel": "email",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0574",
+"received": "2026-08-15",
+"closed": "2026-09-01",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0252",
+"received": "2026-08-16",
+"closed": "2026-08-26",
+"channel": "email",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0383",
+"received": "2026-08-16",
+"closed": "2026-08-31",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0149",
+"received": "2026-08-17",
+"closed": "2026-08-31",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0391",
+"received": "2026-08-18",
+"closed": "2026-08-31",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0469",
+"received": "2026-08-18",
+"closed": "2026-09-07",
+"channel": "call centre",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0303",
+"received": "2026-08-19",
+"closed": "2026-09-05",
+"channel": "app",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0171",
+"received": "2026-08-20",
+"closed": "2026-09-07",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0323",
+"received": "2026-08-20",
+"closed": "2026-09-06",
+"channel": "app",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0049",
+"received": "2026-08-22",
+"closed": "2026-09-05",
+"channel": "email",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0541",
+"received": "2026-08-22",
+"closed": "2026-09-02",
+"channel": "call centre",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0014",
+"received": "2026-08-23",
+"closed": "2026-09-06",
+"channel": "email",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0191",
+"received": "2026-08-23",
+"closed": "2026-08-26",
+"channel": "call centre",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0464",
+"received": "2026-08-23",
+"closed": "2026-08-25",
+"channel": "email",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0207",
+"received": "2026-08-24",
+"closed": "2026-08-28",
+"channel": "app",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0079",
+"received": "2026-08-25",
+"closed": "2026-09-06",
+"channel": "email",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0298",
+"received": "2026-08-25",
+"closed": "2026-09-07",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0336",
+"received": "2026-08-25",
+"closed": "2026-08-27",
+"channel": "email",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0349",
+"received": "2026-08-25",
+"closed": "2026-09-14",
+"channel": "email",
+"text": "Your staff at the Al Sadd branch were rude to my father."
+},
+{
+"id": "C0354",
+"received": "2026-08-25",
+"closed": "2026-09-10",
+"channel": "call centre",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0396",
+"received": "2026-08-25",
+"closed": "2026-09-11",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0117",
+"received": "2026-08-26",
+"closed": "2026-08-28",
+"channel": "branch",
+"text": "عمولة مخفية على التحويل الدولي."
+},
+{
+"id": "C0169",
+"received": "2026-08-26",
+"closed": "2026-08-28",
+"channel": "call centre",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0470",
+"received": "2026-08-26",
+"closed": "2026-09-11",
+"channel": "call centre",
+"text": "I got a call from someone saying they were the bank and they took QAR 2,400 from my account."
+},
+{
+"id": "C0482",
+"received": "2026-08-26",
+"closed": "2026-09-08",
+"channel": "email",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0116",
+"received": "2026-08-27",
+"closed": "2026-08-30",
+"channel": "call centre",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0432",
+"received": "2026-08-28",
+"closed": "2026-09-13",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0046",
+"received": "2026-08-29",
+"closed": "2026-09-07",
+"channel": "call centre",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0241",
+"received": "2026-08-29",
+"closed": "2026-09-12",
+"channel": "call centre",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0312",
+"received": "2026-08-29",
+"closed": "2026-09-04",
+"channel": "app",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0355",
+"received": "2026-08-29",
+"closed": "2026-09-13",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0199",
+"received": "2026-08-30",
+"closed": "2026-09-19",
+"channel": "email",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0265",
+"received": "2026-08-30",
+"closed": "2026-09-14",
+"channel": "email",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0592",
+"received": "2026-08-31",
+"closed": "2026-09-08",
+"channel": "email",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0249",
+"received": "2026-09-01",
+"closed": "2026-09-21",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0513",
+"received": "2026-09-01",
+"closed": "2026-09-18",
+"channel": "app",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0145",
+"received": "2026-09-02",
+"closed": "2026-09-15",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0439",
+"received": "2026-09-02",
+"closed": "2026-09-14",
+"channel": "email",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0459",
+"received": "2026-09-02",
+"closed": "2026-09-17",
+"channel": "app",
+"text": "My card was cloned at an ATM and you refuse to refund."
+},
+{
+"id": "C0635",
+"received": "2026-09-02",
+"closed": "2026-09-03",
+"channel": "email",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0346",
+"received": "2026-09-03",
+"closed": "2026-09-07",
+"channel": "email",
+"text": "شخص استخدم بطاقتي الائتمانية عبر الإنترنت ولم أشارك البيانات مع أحد."
+},
+{
+"id": "C0481",
+"received": "2026-09-03",
+"closed": "2026-09-22",
+"channel": "branch",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0063",
+"received": "2026-09-04",
+"closed": "2026-09-16",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0164",
+"received": "2026-09-04",
+"closed": "2026-09-20",
+"channel": "app",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0245",
+"received": "2026-09-04",
+"closed": "2026-09-20",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0141",
+"received": "2026-09-05",
+"closed": "2026-09-20",
+"channel": "app",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0395",
+"received": "2026-09-06",
+"closed": "2026-09-16",
+"channel": "email",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0129",
+"received": "2026-09-07",
+"closed": "2026-09-18",
+"channel": "email",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0409",
+"received": "2026-09-07",
+"closed": "2026-09-13",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0490",
+"received": "2026-09-07",
+"closed": "2026-09-16",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0153",
+"received": "2026-09-08",
+"closed": "2026-09-17",
+"channel": "app",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0474",
+"received": "2026-09-08",
+"closed": "2026-09-21",
+"channel": "call centre",
+"text": "I got a call from someone saying they were the bank and they took QAR 9,800 from my account."
+},
+{
+"id": "C0326",
+"received": "2026-09-09",
+"closed": "2026-09-16",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0585",
+"received": "2026-09-09",
+"closed": "2026-09-16",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0250",
+"received": "2026-09-10",
+"closed": "2026-09-12",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0484",
+"received": "2026-09-10",
+"closed": "2026-09-24",
+"channel": "app",
+"text": "لا أستطيع الدخول إلى التطبيق بعد تغيير هاتفي."
+},
+{
+"id": "C0548",
+"received": "2026-09-10",
+"closed": "2026-09-16",
+"channel": "email",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0627",
+"received": "2026-09-10",
+"closed": "2026-09-28",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0195",
+"received": "2026-09-11",
+"closed": "2026-10-01",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0261",
+"received": "2026-09-11",
+"closed": "2026-09-12",
+"channel": "app",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0386",
+"received": "2026-09-11",
+"closed": "2026-09-25",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0197",
+"received": "2026-09-12",
+"closed": "2026-09-19",
+"channel": "call centre",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0471",
+"received": "2026-09-14",
+"closed": "2026-09-19",
+"channel": "branch",
+"text": "مبلغ السداد المبكر لقرض السيارة غير صحيح."
+},
+{
+"id": "C0084",
+"received": "2026-09-15",
+"closed": "2026-10-03",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0348",
+"received": "2026-09-15",
+"closed": "2026-09-25",
+"channel": "email",
+"text": "There are 4 transactions on my card I did not make, in Manila."
+},
+{
+"id": "C0529",
+"received": "2026-09-15",
+"closed": "2026-10-01",
+"channel": "email",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0284",
+"received": "2026-09-16",
+"closed": "2026-09-23",
+"channel": "email",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0580",
+"received": "2026-09-18",
+"closed": "2026-09-24",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0477",
+"received": "2026-09-19",
+"closed": "2026-10-06",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0612",
+"received": "2026-09-19",
+"closed": "2026-10-02",
+"channel": "app",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0376",
+"received": "2026-09-20",
+"closed": "2026-09-23",
+"channel": "branch",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0517",
+"received": "2026-09-20",
+"closed": "2026-10-08",
+"channel": "email",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0135",
+"received": "2026-09-21",
+"closed": "2026-10-03",
+"channel": "app",
+"text": "The account statement for May is missing two deposits."
+},
+{
+"id": "C0139",
+"received": "2026-09-23",
+"closed": "2026-09-26",
+"channel": "branch",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0319",
+"received": "2026-09-23",
+"closed": "2026-10-10",
+"channel": "email",
+"text": "I got a call from someone saying they were the bank and they took QAR 2,400 from my account."
+},
+{
+"id": "C0399",
+"received": "2026-09-23",
+"closed": "2026-10-13",
+"channel": "email",
+"text": "البطاقة البديلة لم تصل بعد 45 أسابيع."
+},
+{
+"id": "C0506",
+"received": "2026-09-24",
+"closed": "2026-09-28",
+"channel": "email",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0636",
+"received": "2026-09-24",
+"closed": "2026-10-08",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0406",
+"received": "2026-09-25",
+"closed": "2026-10-13",
+"channel": "call centre",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0190",
+"received": "2026-09-26",
+"closed": "2026-10-14",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0521",
+"received": "2026-09-26",
+"closed": "2026-10-10",
+"channel": "branch",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0478",
+"received": "2026-09-27",
+"closed": "2026-10-11",
+"channel": "branch",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0229",
+"received": "2026-09-28",
+"closed": "2026-10-04",
+"channel": "app",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0363",
+"received": "2026-09-28",
+"closed": "2026-10-10",
+"channel": "call centre",
+"text": "There are 2 transactions on my card I did not make, in London."
+},
+{
+"id": "C0119",
+"received": "2026-09-29",
+"closed": "2026-10-08",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0390",
+"received": "2026-09-29",
+"closed": "2026-10-14",
+"channel": "call centre",
+"text": "Unauthorised payment of QAR 2,400 on my card, card was in my wallet."
+},
+{
+"id": "C0178",
+"received": "2026-10-01",
+"closed": "2026-10-06",
+"channel": "email",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0445",
+"received": "2026-10-01",
+"closed": "2026-10-15",
+"channel": "app",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0075",
+"received": "2026-10-02",
+"closed": "2026-10-12",
+"channel": "email",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0113",
+"received": "2026-10-03",
+"closed": "2026-10-16",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0443",
+"received": "2026-10-03",
+"closed": "2026-10-22",
+"channel": "app",
+"text": "Waited 4 minutes at the branch and the counter closed."
+},
+{
+"id": "C0519",
+"received": "2026-10-03",
+"closed": "2026-10-08",
+"channel": "branch",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0069",
+"received": "2026-10-04",
+"closed": "2026-10-05",
+"channel": "call centre",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0110",
+"received": "2026-10-04",
+"closed": "2026-10-18",
+"channel": "branch",
+"text": "اتصل بي شخص يدعي أنه من البنك وسحب 9,800 ريال من حسابي."
+},
+{
+"id": "C0365",
+"received": "2026-10-04",
+"closed": "2026-10-11",
+"channel": "branch",
+"text": "You closed my savings account and nobody told me why."
+},
+{
+"id": "C0496",
+"received": "2026-10-04",
+"closed": "2026-10-19",
+"channel": "email",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0080",
+"received": "2026-10-05",
+"closed": "2026-10-13",
+"channel": "email",
+"text": "شخص استخدم بطاقتي الائتمانية عبر الإنترنت ولم أشارك البيانات مع أحد."
+},
+{
+"id": "C0163",
+"received": "2026-10-05",
+"closed": "2026-10-21",
+"channel": "app",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0466",
+"received": "2026-10-05",
+"closed": "2026-10-10",
+"channel": "call centre",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0505",
+"received": "2026-10-05",
+"closed": "2026-10-22",
+"channel": "app",
+"text": "كشف الحساب لشهر April ناقص فيه إيداعين."
+},
+{
+"id": "C0058",
+"received": "2026-10-06",
+"closed": "2026-10-18",
+"channel": "app",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0637",
+"received": "2026-10-06",
+"closed": "2026-10-19",
+"channel": "call centre",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0144",
+"received": "2026-10-07",
+"closed": "2026-10-13",
+"channel": "call centre",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0281",
+"received": "2026-10-07",
+"closed": "2026-10-15",
+"channel": "email",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0387",
+"received": "2026-10-07",
+"closed": "2026-10-25",
+"channel": "branch",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0150",
+"received": "2026-10-08",
+"closed": "2026-10-11",
+"channel": "call centre",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0302",
+"received": "2026-10-08",
+"closed": "2026-10-28",
+"channel": "call centre",
+"text": "There are 4 transactions on my card I did not make, in London."
+},
+{
+"id": "C0604",
+"received": "2026-10-08",
+"closed": "2026-10-22",
+"channel": "app",
+"text": "There are 3 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0146",
+"received": "2026-10-09",
+"closed": "2026-10-21",
+"channel": "branch",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0155",
+"received": "2026-10-09",
+"closed": "2026-10-24",
+"channel": "branch",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0125",
+"received": "2026-10-10",
+"closed": "2026-10-23",
+"channel": "email",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0283",
+"received": "2026-10-11",
+"closed": "2026-10-30",
+"channel": "email",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0460",
+"received": "2026-10-11",
+"closed": "2026-10-16",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0018",
+"received": "2026-10-12",
+"closed": "2026-10-19",
+"channel": "email",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0454",
+"received": "2026-10-13",
+"closed": "2026-10-30",
+"channel": "branch",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0605",
+"received": "2026-10-13",
+"closed": "2026-10-18",
+"channel": "call centre",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0632",
+"received": "2026-10-13",
+"closed": "2026-10-18",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0067",
+"received": "2026-10-14",
+"closed": "2026-10-21",
+"channel": "app",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0352",
+"received": "2026-10-14",
+"closed": "2026-10-22",
+"channel": "email",
+"text": "Waited 4 minutes at the branch and the counter closed."
+},
+{
+"id": "C0501",
+"received": "2026-10-14",
+"closed": "2026-10-23",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0494",
+"received": "2026-10-15",
+"closed": "2026-11-03",
+"channel": "branch",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0059",
+"received": "2026-10-17",
+"closed": "2026-10-19",
+"channel": "branch",
+"text": "Scam message with a link, now money is gone from my account."
+},
+{
+"id": "C0327",
+"received": "2026-10-17",
+"closed": "2026-11-03",
+"channel": "app",
+"text": "هناك 45 عمليات على بطاقتي لم أقم بها."
+},
+{
+"id": "C0430",
+"received": "2026-10-17",
+"closed": "2026-10-23",
+"channel": "call centre",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0255",
+"received": "2026-10-18",
+"closed": "2026-10-24",
+"channel": "email",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0595",
+"received": "2026-10-18",
+"closed": "2026-11-01",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0024",
+"received": "2026-10-19",
+"closed": "2026-10-22",
+"channel": "app",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0107",
+"received": "2026-10-19",
+"closed": "2026-11-05",
+"channel": "app",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0208",
+"received": "2026-10-19",
+"closed": "2026-10-26",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0140",
+"received": "2026-10-20",
+"closed": "2026-10-29",
+"channel": "app",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0613",
+"received": "2026-10-20",
+"closed": "2026-10-26",
+"channel": "app",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0025",
+"received": "2026-10-22",
+"closed": "2026-10-29",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0089",
+"received": "2026-10-22",
+"closed": "2026-11-10",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0233",
+"received": "2026-10-22",
+"closed": "2026-11-09",
+"channel": "app",
+"text": "Unauthorised payment of QAR 2,400 on my card, card was in my wallet."
+},
+{
+"id": "C0421",
+"received": "2026-10-22",
+"closed": "2026-11-06",
+"channel": "email",
+"text": "The account statement for May is missing two deposits."
+},
+{
+"id": "C0608",
+"received": "2026-10-22",
+"closed": "2026-11-10",
+"channel": "app",
+"text": "كشف الحساب لشهر September ناقص فيه إيداعين."
+},
+{
+"id": "C0183",
+"received": "2026-10-24",
+"closed": "2026-11-03",
+"channel": "app",
+"text": "Waited 3 minutes at the branch and the counter closed."
+},
+{
+"id": "C0476",
+"received": "2026-10-25",
+"closed": "2026-11-13",
+"channel": "branch",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0082",
+"received": "2026-10-26",
+"closed": "2026-11-14",
+"channel": "app",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0120",
+"received": "2026-10-26",
+"closed": "2026-11-13",
+"channel": "email",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0005",
+"received": "2026-10-27",
+"closed": "2026-11-07",
+"channel": "call centre",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0309",
+"received": "2026-10-28",
+"closed": "2026-11-04",
+"channel": "branch",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0427",
+"received": "2026-10-28",
+"closed": "2026-11-15",
+"channel": "email",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0244",
+"received": "2026-10-29",
+"closed": "2026-11-03",
+"channel": "call centre",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0051",
+"received": "2026-10-30",
+"closed": "2026-11-17",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0289",
+"received": "2026-10-30",
+"closed": "2026-11-06",
+"channel": "branch",
+"text": "Hidden commission on my international transfer."
+},
+{
+"id": "C0337",
+"received": "2026-10-30",
+"closed": "2026-11-06",
+"channel": "call centre",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0591",
+"received": "2026-10-30",
+"closed": "2026-11-14",
+"channel": "branch",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0179",
+"received": "2026-11-01",
+"closed": "2026-11-20",
+"channel": "email",
+"text": "I was tricked into a transfer to a fake investment company. Please recover my money."
+},
+{
+"id": "C0262",
+"received": "2026-11-01",
+"closed": "2026-11-11",
+"channel": "call centre",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0073",
+"received": "2026-11-02",
+"closed": "2026-11-07",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0162",
+"received": "2026-11-02",
+"closed": "2026-11-14",
+"channel": "call centre",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0480",
+"received": "2026-11-02",
+"closed": "2026-11-09",
+"channel": "app",
+"text": "مركز الاتصال أغلق الخط في وجهي مرتين."
+},
+{
+"id": "C0103",
+"received": "2026-11-03",
+"closed": "2026-11-05",
+"channel": "branch",
+"text": "The account statement for May is missing two deposits."
+},
+{
+"id": "C0118",
+"received": "2026-11-03",
+"closed": "2026-11-22",
+"channel": "call centre",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0467",
+"received": "2026-11-03",
+"closed": "2026-11-06",
+"channel": "call centre",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0081",
+"received": "2026-11-04",
+"closed": "2026-11-06",
+"channel": "email",
+"text": "You charged me a QAR 75 fee for a statement I never requested."
+},
+{
+"id": "C0002",
+"received": "2026-11-05",
+"closed": "2026-11-17",
+"channel": "app",
+"text": "You charged me a QAR 9,800 fee for a statement I never requested."
+},
+{
+"id": "C0487",
+"received": "2026-11-05",
+"closed": "2026-11-12",
+"channel": "email",
+"text": "لا أستطيع الدخول إلى التطبيق بعد تغيير هاتفي."
+},
+{
+"id": "C0639",
+"received": "2026-11-05",
+"closed": "2026-11-15",
+"channel": "call centre",
+"text": "Replacement card still not delivered after 3 weeks."
+},
+{
+"id": "C0212",
+"received": "2026-11-06",
+"closed": "2026-11-11",
+"channel": "email",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0219",
+"received": "2026-11-06",
+"closed": "2026-11-15",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0620",
+"received": "2026-11-06",
+"closed": "2026-11-13",
+"channel": "email",
+"text": "App shows the wrong balance since the update."
+},
+{
+"id": "C0205",
+"received": "2026-11-07",
+"closed": "2026-11-12",
+"channel": "branch",
+"text": "مركز الاتصال أغلق الخط في وجهي مرتين."
+},
+{
+"id": "C0095",
+"received": "2026-11-08",
+"closed": "2026-11-28",
+"channel": "email",
+"text": "The account statement for March is missing two deposits."
+},
+{
+"id": "C0495",
+"received": "2026-11-08",
+"closed": "2026-11-14",
+"channel": "email",
+"text": "Annual fee charged even though it was supposed to be waived."
+},
+{
+"id": "C0545",
+"received": "2026-11-08",
+"closed": "2026-11-17",
+"channel": "branch",
+"text": "خصمتم رسوم الحد الأدنى للرصيد ورصيدي أعلى من الحد."
+},
+{
+"id": "C0626",
+"received": "2026-11-08",
+"closed": "2026-11-20",
+"channel": "email",
+"text": "Waited 3 minutes at the branch and the counter closed."
+},
+{
+"id": "C0121",
+"received": "2026-11-09",
+"closed": "2026-11-23",
+"channel": "app",
+"text": "Waited 2 minutes at the branch and the counter closed."
+},
+{
+"id": "C0425",
+"received": "2026-11-10",
+"closed": "2026-11-23",
+"channel": "app",
+"text": "The call centre hung up on me twice."
+},
+{
+"id": "C0601",
+"received": "2026-11-10",
+"closed": "2026-11-22",
+"channel": "email",
+"text": "Replacement card still not delivered after 45 weeks."
+},
+{
+"id": "C0331",
+"received": "2026-11-11",
+"closed": "2026-11-14",
+"channel": "app",
+"text": "Your staff at the Al Wakra branch were rude to my father."
+},
+{
+"id": "C0347",
+"received": "2026-11-11",
+"closed": "2026-11-21",
+"channel": "email",
+"text": "Minimum balance charge taken although my balance was above the minimum."
+},
+{
+"id": "C0403",
+"received": "2026-11-11",
+"closed": "2026-11-28",
+"channel": "email",
+"text": "Unauthorised payment of QAR 150 on my card, card was in my wallet."
+},
+{
+"id": "C0479",
+"received": "2026-11-11",
+"closed": "2026-12-01",
+"channel": "branch",
+"text": "I was sold a loan with insurance I never asked for."
+},
+{
+"id": "C0091",
+"received": "2026-11-12",
+"closed": "2026-12-01",
+"channel": "call centre",
+"text": "My mortgage instalment was taken twice this month."
+},
+{
+"id": "C0292",
+"received": "2026-11-12",
+"closed": "2026-11-13",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0640",
+"received": "2026-11-12",
+"closed": "2026-11-14",
+"channel": "email",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0042",
+"received": "2026-11-13",
+"closed": "2026-11-24",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0181",
+"received": "2026-11-14",
+"closed": "2026-11-21",
+"channel": "email",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0367",
+"received": "2026-11-14",
+"closed": "2026-12-01",
+"channel": "call centre",
+"text": "Nobody called me back after my complaint last week."
+},
+{
+"id": "C0404",
+"received": "2026-11-14",
+"closed": "2026-12-04",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0452",
+"received": "2026-11-15",
+"closed": "2026-11-29",
+"channel": "call centre",
+"text": "زادت نسبة الفائدة على قرضي الشخصي بدون إشعار."
+},
+{
+"id": "C0586",
+"received": "2026-11-16",
+"closed": "2026-11-28",
+"channel": "call centre",
+"text": "Replacement card still not delivered after 4 weeks."
+},
+{
+"id": "C0260",
+"received": "2026-11-18",
+"closed": "2026-11-28",
+"channel": "app",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0358",
+"received": "2026-11-18",
+"closed": "2026-12-02",
+"channel": "branch",
+"text": "Card limit increase was approved but not applied."
+},
+{
+"id": "C0417",
+"received": "2026-11-18",
+"closed": "2026-11-30",
+"channel": "email",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0485",
+"received": "2026-11-18",
+"closed": "2026-11-26",
+"channel": "email",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0242",
+"received": "2026-11-19",
+"closed": "2026-12-03",
+"channel": "email",
+"text": "بطاقتي الائتمانية رُفضت في السوبرماركت رغم وجود رصيد."
+},
+{
+"id": "C0499",
+"received": "2026-11-19",
+"closed": "2026-11-23",
+"channel": "app",
+"text": "تم رفع حد البطاقة ولكن لم يتم تطبيقه."
+},
+{
+"id": "C0554",
+"received": "2026-11-19",
+"closed": "2026-11-22",
+"channel": "app",
+"text": "My salary account still shows the old address after three requests."
+},
+{
+"id": "C0372",
+"received": "2026-11-20",
+"closed": "2026-12-09",
+"channel": "branch",
+"text": "The mobile app logs me out every time I open it."
+},
+{
+"id": "C0177",
+"received": "2026-11-21",
+"closed": "2026-11-30",
+"channel": "email",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0531",
+"received": "2026-11-22",
+"closed": "2026-11-30",
+"channel": "branch",
+"text": "The account statement for September is missing two deposits."
+},
+{
+"id": "C0596",
+"received": "2026-11-22",
+"closed": "2026-11-30",
+"channel": "call centre",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0026",
+"received": "2026-11-23",
+"closed": "2026-11-29",
+"channel": "call centre",
+"text": "My account was frozen without notice and I can't pay rent."
+},
+{
+"id": "C0072",
+"received": "2026-11-23",
+"closed": "2026-11-28",
+"channel": "branch",
+"text": "Unauthorised payment of QAR 75 on my card, card was in my wallet."
+},
+{
+"id": "C0074",
+"received": "2026-11-23",
+"closed": "2026-11-25",
+"channel": "app",
+"text": "There are 2 transactions on my card I did not make, in Istanbul."
+},
+{
+"id": "C0277",
+"received": "2026-11-23",
+"closed": "2026-11-25",
+"channel": "email",
+"text": "Your staff at the West Bay branch were rude to my father."
+},
+{
+"id": "C0299",
+"received": "2026-11-23",
+"closed": "2026-12-13",
+"channel": "email",
+"text": "My debit card stopped working abroad and the PIN reset failed."
+},
+{
+"id": "C0078",
+"received": "2026-11-24",
+"closed": "2026-11-29",
+"channel": "branch",
+"text": "The account statement for August is missing two deposits."
+},
+{
+"id": "C0435",
+"received": "2026-11-24",
+"closed": "2026-12-04",
+"channel": "branch",
+"text": "You charged me a QAR 2,400 fee for a statement I never requested."
+},
+{
+"id": "C0475",
+"received": "2026-11-24",
+"closed": "2026-12-07",
+"channel": "email",
+"text": "البطاقة البديلة لم تصل بعد 4 أسابيع."
+},
+{
+"id": "C0536",
+"received": "2026-11-24",
+"closed": "2026-12-12",
+"channel": "app",
+"text": "My credit card was declined at the supermarket even though I have limit."
+},
+{
+"id": "C0278",
+"received": "2026-11-25",
+"closed": "2026-11-30",
+"channel": "branch",
+"text": "Can't log in to the app after changing my phone."
+},
+{
+"id": "C0560",
+"received": "2026-11-25",
+"closed": "2026-12-14",
+"channel": "call centre",
+"text": "Early settlement amount for my car loan is wrong."
+},
+{
+"id": "C0243",
+"received": "2026-11-26",
+"closed": "2026-12-14",
+"channel": "email",
+"text": "Someone used my credit card online. I never shared the details."
+},
+{
+"id": "C0446",
+"received": "2026-11-26",
+"closed": "2026-11-29",
+"channel": "email",
+"text": "Online banking password reset link never arrives."
+},
+{
+"id": "C0602",
+"received": "2026-11-27",
+"closed": "2026-12-07",
+"channel": "call centre",
+"text": "The interest rate on my personal loan went up without notice."
+},
+{
+"id": "C0373",
+"received": "2026-11-28",
+"closed": "2026-12-17",
+"channel": "branch",
+"text": "Someone asked for my OTP pretending to be your staff and emptied my account."
+},
+{
+"id": "C0397",
+"received": "2026-11-29",
+"closed": "2026-12-01",
+"channel": "call centre",
+"text": "Replacement card still not delivered after 4 weeks."
+},
+{
+"id": "C0019",
+"received": "2026-11-30",
+"closed": "2026-12-07",
+"channel": "branch",
+"text": "Waited 45 minutes at the branch and the counter closed."
+}
+]

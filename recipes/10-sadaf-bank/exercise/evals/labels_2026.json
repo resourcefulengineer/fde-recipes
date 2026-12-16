@@ -1,0 +1,3322 @@
+{
+"C0590": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0126": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0429": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0630": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0038": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0100": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0426": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0203": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0316": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0527": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0157": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0294": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0362": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0584": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0437": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0523": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0344": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0556": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0594": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0036": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0104": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0311": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0416": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0559": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0563": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0607": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0428": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0572": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0185": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0453": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0044": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0254": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0389": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0603": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0329": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0398": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0040": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0048": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0114": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0282": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0321": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0440": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0158": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0444": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0579": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0152": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0200": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0214": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0313": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0623": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0094": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0016": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0366": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0502": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0350": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0341": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0106": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0370": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0043": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0047": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0240": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0451": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0570": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0148": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0266": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0537": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0380": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0629": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0123": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0345": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0533": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0071": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0296": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0562": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0096": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0006": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0543": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0225": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0247": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0280": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0522": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0342": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0369": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0634": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0196": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0201": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0239": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0253": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0055": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0231": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0170": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0221": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0324": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0520": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0589": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0625": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0092": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0618": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0041": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0143": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0463": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0540": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0173": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0128": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0133": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0598": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0108": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0109": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0267": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0431": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0418": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0450": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0458": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0565": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0577": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0619": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0488": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0489": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0551": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0160": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0193": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0394": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0628": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0166": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0198": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0238": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0105": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0077": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0161": {
+"label": "ACCOUNTS",
+"lang": "AR",
+"edge": false
+},
+"C0182": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0297": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0320": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0573": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0159": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0187": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0407": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0339": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0037": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0538": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0068": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0314": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0568": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0004": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0414": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0434": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0378": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0600": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0610": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0300": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0388": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0515": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0087": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0101": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0291": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0368": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0174": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0468": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0483": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0510": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0552": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0547": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0013": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0270": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0029": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0045": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0142": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0224": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0050": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0333": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0609": {
+"label": "LOANS",
+"lang": "AR",
+"edge": false
+},
+"C0127": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0576": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0010": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0264": {
+"label": "LOANS",
+"lang": "AR",
+"edge": false
+},
+"C0561": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0606": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0534": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0581": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0007": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0011": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0057": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0236": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0272": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0256": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0285": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0052": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0054": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0301": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0360": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0504": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0032": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0615": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0028": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0176": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0223": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0512": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0528": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0086": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0381": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0564": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0138": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0384": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0558": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0343": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0571": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0192": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0273": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0015": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0132": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0411": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0412": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0209": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0461": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0202": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0335": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0124": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0215": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0493": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0614": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0237": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0353": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0473": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0263": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0621": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0325": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0035": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0356": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0498": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0172": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0009": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0351": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0099": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0334": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0295": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0611": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0228": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0268": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0633": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0308": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0188": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0211": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0222": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0599": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0526": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0587": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0070": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0090": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0165": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0525": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0307": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0449": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0112": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0210": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0385": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0542": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0616": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0234": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0401": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0557": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0582": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0419": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0066": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0509": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0293": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0371": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0423": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0130": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0310": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0508": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0184": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0408": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0503": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0008": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0167": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0279": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0514": {
+"label": "LOANS",
+"lang": "AR",
+"edge": false
+},
+"C0216": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0583": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0111": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0361": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0304": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0375": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0088": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0194": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0566": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0001": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0230": {
+"label": "CHARGES",
+"lang": "AR",
+"edge": false
+},
+"C0305": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0553": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0438": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0486": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0034": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0076": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0269": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0288": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0093": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0500": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0524": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0532": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0275": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0491": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0544": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0098": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0217": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0030": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0060": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0507": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0555": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0631": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0151": {
+"label": "LOANS",
+"lang": "AR",
+"edge": false
+},
+"C0441": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0064": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0097": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0168": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0455": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0318": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0328": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0220": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0578": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0392": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"J006": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"J020": {
+"label": "CARDS",
+"lang": "EN",
+"edge": true
+},
+"C0271": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0393": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0410": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"J001": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"J002": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"J005": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": true
+},
+"C0180": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0539": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"J009": {
+"label": "CARDS",
+"lang": "EN",
+"edge": true
+},
+"J011": {
+"label": "CARDS",
+"lang": "EN",
+"edge": true
+},
+"J021": {
+"label": "CARDS",
+"lang": "EN",
+"edge": true
+},
+"C0021": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": false
+},
+"C0083": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0085": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0516": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"J007": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"J008": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"J018": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": true
+},
+"C0420": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"J019": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"J024": {
+"label": "LOANS",
+"lang": "EN",
+"edge": true
+},
+"C0306": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0457": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"J022": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"J003": {
+"label": "LOANS",
+"lang": "EN",
+"edge": true
+},
+"J010": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": true
+},
+"J012": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"J013": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"C0332": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0357": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0549": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0597": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"J004": {
+"label": "CHARGES",
+"lang": "EN",
+"edge": true
+},
+"J014": {
+"label": "CARDS",
+"lang": "EN",
+"edge": true
+},
+"J015": {
+"label": "LOANS",
+"lang": "EN",
+"edge": true
+},
+"J016": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": true
+},
+"J017": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"J023": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": true
+},
+"C0017": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0062": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0226": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0235": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0287": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0338": {
+"label": "LOANS",
+"lang": "EN",
+"edge": false
+},
+"C0413": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0492": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0061": {
+"label": "ACCOUNTS",
+"lang": "AR",
+"edge": false
+},
+"C0156": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0497": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0448": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0189": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0003": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0322": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0134": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0317": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0575": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0115": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0456": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0131": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0511": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0122": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0593": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0442": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0102": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0136": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0257": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0379": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0436": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0218": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0274": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0402": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0415": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0569": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0340": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0227": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0315": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0465": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0624": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0204": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0424": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0056": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0065": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0232": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0023": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0027": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0286": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0290": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0550": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0377": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0382": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0400": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0518": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0022": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0405": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0567": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0422": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0638": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0206": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0154": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0359": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0472": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0622": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0053": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0186": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0259": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0433": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0276": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0137": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0246": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0251": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0033": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0364": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0020": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0535": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0031": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0330": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0462": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0213": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0248": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0588": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0039": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0546": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0147": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0258": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0374": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0447": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0012": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0617": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0175": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0530": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0574": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0252": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0383": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0149": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0391": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0469": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0303": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0171": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0323": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0049": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0541": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0014": {
+"label": "FEES",
+"lang": "AR",
+"edge": false
+},
+"C0191": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0464": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0207": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0079": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0298": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0336": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0349": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0354": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0396": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0117": {
+"label": "FEES",
+"lang": "AR",
+"edge": false
+},
+"C0169": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0470": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0482": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0116": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0432": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0046": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0241": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0312": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0355": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0199": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0265": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0592": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0249": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0513": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0145": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0439": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0459": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0635": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0346": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0481": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0063": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0164": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0245": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0141": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0395": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0129": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0409": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0490": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0153": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0474": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0326": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0585": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0250": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0484": {
+"label": "DIGITAL",
+"lang": "AR",
+"edge": false
+},
+"C0548": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0627": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0195": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0261": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0386": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0197": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0471": {
+"label": "LENDING",
+"lang": "AR",
+"edge": false
+},
+"C0084": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0348": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0529": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0284": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0580": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0477": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0612": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0376": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0517": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0135": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0139": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0319": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0399": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0506": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0636": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0406": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0190": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0521": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0478": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0229": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0363": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0119": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0390": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0178": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0445": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0075": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0113": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0443": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0519": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0069": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0110": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0365": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0496": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0080": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0163": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0466": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0505": {
+"label": "ACCOUNTS",
+"lang": "AR",
+"edge": false
+},
+"C0058": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0637": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0144": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0281": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0387": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0150": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0302": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0604": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0146": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0155": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0125": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0283": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0460": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0018": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0454": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0605": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0632": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0067": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0352": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0501": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0494": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0059": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0327": {
+"label": "FRAUD",
+"lang": "AR",
+"edge": false
+},
+"C0430": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0255": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0595": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0024": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0107": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0208": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0140": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0613": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0025": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0089": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0233": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0421": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0608": {
+"label": "ACCOUNTS",
+"lang": "AR",
+"edge": false
+},
+"C0183": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0476": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0082": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0120": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0005": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0309": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0427": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0244": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0051": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0289": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0337": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0591": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0179": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0262": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0073": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0162": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0480": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0103": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0118": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0467": {
+"label": "FEES",
+"lang": "AR",
+"edge": false
+},
+"C0081": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0002": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0487": {
+"label": "DIGITAL",
+"lang": "AR",
+"edge": false
+},
+"C0639": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0212": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0219": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0620": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0205": {
+"label": "SERVICE",
+"lang": "AR",
+"edge": false
+},
+"C0095": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0495": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0545": {
+"label": "FEES",
+"lang": "AR",
+"edge": false
+},
+"C0626": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0121": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0425": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0601": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0331": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0347": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0403": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0479": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0091": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0292": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0640": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0042": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0181": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0367": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0404": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0452": {
+"label": "LENDING",
+"lang": "AR",
+"edge": false
+},
+"C0586": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0260": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0358": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0417": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0485": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0242": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0499": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0554": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0372": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0177": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0531": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0596": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0026": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0072": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0074": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0277": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+},
+"C0299": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0078": {
+"label": "ACCOUNTS",
+"lang": "EN",
+"edge": false
+},
+"C0435": {
+"label": "FEES",
+"lang": "EN",
+"edge": false
+},
+"C0475": {
+"label": "CARDS",
+"lang": "AR",
+"edge": false
+},
+"C0536": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0278": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0560": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0243": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0446": {
+"label": "DIGITAL",
+"lang": "EN",
+"edge": false
+},
+"C0602": {
+"label": "LENDING",
+"lang": "EN",
+"edge": false
+},
+"C0373": {
+"label": "FRAUD",
+"lang": "EN",
+"edge": false
+},
+"C0397": {
+"label": "CARDS",
+"lang": "EN",
+"edge": false
+},
+"C0019": {
+"label": "SERVICE",
+"lang": "EN",
+"edge": false
+}
+}
