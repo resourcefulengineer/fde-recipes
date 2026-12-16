@@ -1,0 +1,104 @@
+[
+ {
+  "id": "F01",
+  "series": "MNM|DETERG",
+  "check": "steady",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F02",
+  "series": "MNM|WATER",
+  "check": "steady",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F03",
+  "series": "RIF|DETERG",
+  "check": "steady",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F04",
+  "series": "RIF|WATER",
+  "check": "steady",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F05",
+  "series": "MNM|LABAN",
+  "check": "small_lift",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F06",
+  "series": "RIF|LABAN",
+  "check": "small_lift",
+  "fact": "not-everything"
+ },
+ {
+  "id": "F07",
+  "series": "MNM|DATES",
+  "check": "ramadan_shift",
+  "fact": "ramadan-shift"
+ },
+ {
+  "id": "F08",
+  "series": "MNM|PASTRY",
+  "check": "ramadan_shift",
+  "fact": "ramadan-shift"
+ },
+ {
+  "id": "F09",
+  "series": "RIF|PASTRY",
+  "check": "ramadan_shift",
+  "fact": "ramadan-shift"
+ },
+ {
+  "id": "F10",
+  "series": "MNM|CORDIAL",
+  "check": "stockouts",
+  "fact": "stockouts"
+ },
+ {
+  "id": "F11",
+  "series": "RIF|CORDIAL",
+  "check": "stockouts",
+  "fact": "stockouts"
+ },
+ {
+  "id": "F12",
+  "series": "RIF|DATES",
+  "check": "stockouts",
+  "fact": "stockouts"
+ },
+ {
+  "id": "F13",
+  "series": "MNM|DATES",
+  "check": "stock_up_week",
+  "fact": "pre-ramadan"
+ },
+ {
+  "id": "F14",
+  "series": "MNM|CORDIAL",
+  "check": "stock_up_week",
+  "fact": "pre-ramadan"
+ },
+ {
+  "id": "F15",
+  "series": "MHQ|DATES",
+  "check": "new_store",
+  "fact": "new-store"
+ },
+ {
+  "id": "F16",
+  "series": "MHQ|CORDIAL",
+  "check": "new_store",
+  "fact": "new-store"
+ },
+ {
+  "id": "F17",
+  "series": "MHQ|WATER",
+  "check": "new_store",
+  "fact": "new-store"
+ }
+]

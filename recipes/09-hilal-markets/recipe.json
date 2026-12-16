@@ -1,0 +1,12 @@
+{
+  "title": "Hilal Markets wants a Ramadan demand forecast",
+  "company": "Hilal Markets",
+  "part": 2,
+  "kind": "build",
+  "builds": "a Ramadan forecast that lines up on the lunar calendar and corrects for empty shelves",
+  "sinks": "last year's sales capped by stockouts, Ramadan eleven days earlier every year, a store with no Ramadan history",
+  "starter_score": 6,
+  "modes": ["nextyear"],
+  "edit": ["exercise/forecast/forecast.py", "exercise/evals/mine.json"],
+  "next": "Now add checks for series these didn't cover, in exercise/evals/mine.json, then try --nextyear: the real forecast, for Ramadan 2027."
+}

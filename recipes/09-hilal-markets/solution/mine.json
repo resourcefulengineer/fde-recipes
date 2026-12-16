@@ -1,0 +1,6 @@
+[
+ {"id": "M01", "series": "MHQ|PASTRY", "check": "new_store"},
+ {"id": "M02", "series": "RIF|DATES", "check": "stock_up_week"},
+ {"id": "M03", "series": "MHQ|DETERG", "check": "steady"},
+ {"id": "M04", "series": "ISA|WATER", "check": "new_store", "mode": "nextyear"}
+]
