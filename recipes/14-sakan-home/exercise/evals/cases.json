@@ -1,0 +1,6 @@
+[
+ {"id": "R01", "fact": "reviewers", "check": "within_budget"},
+ {"id": "R02", "fact": "best-sellers", "check": "best_sellers"},
+ {"id": "R03", "fact": "categories", "check": "every_category"},
+ {"id": "R04", "fact": "passthrough", "check": "held_reviewed"}
+]

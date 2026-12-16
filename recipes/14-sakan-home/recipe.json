@@ -1,0 +1,12 @@
+{
+  "title": "Sakan Home wants 40,000 product pages in Arabic",
+  "company": "Sakan Home",
+  "part": 3,
+  "kind": "build",
+  "builds": "batch translation with a glossary and spot checks",
+  "sinks": "brand names translated, sizes reversed, codes scrambled right to left, English left in, two reviewers",
+  "starter_score": 6,
+  "modes": ["nextbatch"],
+  "edit": ["exercise/pipeline/pipeline.py", "exercise/evals/mine.json"],
+  "next": "Add pages for what these didn't test to exercise/evals/mine.json, then try --nextbatch: tomorrow's pages, new brands, new units."
+}
