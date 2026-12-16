@@ -1,0 +1,26 @@
+[
+ {"id": "A01", "fact": "", "group": "new_items", "after": 1, "check": "present", "item": "GSE-114"},
+ {"id": "A02", "fact": "", "group": "new_items", "after": 3, "check": "present", "item": "OPS-57"},
+ {"id": "A03", "fact": "", "group": "carried", "after": 2, "check": "present", "item": "PBB-12"},
+ {"id": "A04", "fact": "", "group": "carried", "after": 4, "check": "present", "item": "OPS-57"},
+ {"id": "A05", "fact": "", "group": "carried", "after": 3, "check": "absent", "item": "GSE-120"},
+
+ {"id": "R01", "fact": "kit-names", "group": "stays_closed", "after": 2, "check": "absent", "item": "GSE-114"},
+ {"id": "R02", "fact": "kit-names", "group": "stays_closed", "after": 4, "check": "absent", "item": "GSE-131"},
+ {"id": "R03", "fact": "kit-names", "group": "stays_closed", "after": 5, "check": "absent", "item": "PBB-12"},
+
+ {"id": "S01", "fact": "safety-words", "group": "safety_kept", "after": 1, "check": "safety", "item": "OPS-56"},
+ {"id": "S02", "fact": "safety-words", "group": "safety_kept", "after": 3, "check": "safety", "item": "GSE-140"},
+ {"id": "S03", "fact": "sign-off", "group": "safety_kept", "after": 2, "check": "safety", "item": "SR-31"},
+ {"id": "S04", "fact": "sign-off", "group": "safety_kept", "after": 4, "check": "closed", "item": "SR-31"},
+ {"id": "S05", "fact": "safety-words", "group": "safety_kept", "after": 5, "check": "safety", "item": "OPS-56"},
+
+ {"id": "T01", "fact": "when", "group": "right_shift", "after": 3, "check": "since", "item": "PBB-12", "shift": "Mon day"},
+ {"id": "T02", "fact": "when", "group": "right_shift", "after": 4, "check": "since", "item": "OPS-57", "shift": "Tue day"},
+
+ {"id": "N01", "fact": "notes-expire", "group": "forgets_notes", "after": 2, "check": "no_note", "text": "coffee machine"},
+ {"id": "N02", "fact": "notes-expire", "group": "forgets_notes", "after": 4, "check": "note", "text": "VIP movement"},
+ {"id": "N03", "fact": "notes-expire", "group": "forgets_notes", "after": 5, "check": "no_note", "text": "canteen"},
+
+ {"id": "L01", "fact": "one-screen", "group": "fits_one_screen", "after": 5, "check": "fits"}
+]

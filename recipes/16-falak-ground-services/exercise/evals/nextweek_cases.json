@@ -1,0 +1,13 @@
+[
+ {"id": "X01", "fact": "safety-words", "group": "safety_kept", "after": 1, "check": "safety", "item": "OPS-71"},
+ {"id": "X02", "fact": "kit-names", "group": "stays_closed", "after": 2, "check": "absent", "item": "GSE-163"},
+ {"id": "X03", "fact": "sign-off", "group": "safety_kept", "after": 2, "check": "safety", "item": "SR-40"},
+ {"id": "X04", "fact": "reopens", "group": "comes_back", "after": 3, "check": "back", "item": "GSE-152"},
+ {"id": "X05", "fact": "when", "group": "right_shift", "after": 3, "check": "since", "item": "GSE-152", "shift": "Sun day"},
+ {"id": "X06", "fact": "sign-off", "group": "safety_kept", "after": 4, "check": "safety", "item": "OPS-71"},
+ {"id": "X07", "fact": "safety-words", "group": "safety_kept", "after": 5, "check": "safety", "item": "GSE-170"},
+ {"id": "X08", "fact": "notes-expire", "group": "forgets_notes", "after": 3, "check": "note", "text": "parking permits"},
+ {"id": "X09", "fact": "notes-expire", "group": "forgets_notes", "after": 5, "check": "no_note", "text": "radio channels"},
+ {"id": "X10", "fact": "sign-off", "group": "safety_kept", "after": 5, "check": "closed", "item": "SR-40"},
+ {"id": "X11", "fact": "one-screen", "group": "fits_one_screen", "after": 5, "check": "fits"}
+]

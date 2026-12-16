@@ -1,0 +1,26 @@
+{"shifts": [
+ {"name": "Sun day", "lines": [
+  "[0605] [OPS] GSE-152 GPU 5 tripping on stand 15",
+  "[0720] [OPS] OPS-71 small hydraulic fluid and fuel smell at stand 2, crew moved away",
+  "[0810] [NOTE] parking permits renewed",
+  "[0930] [OPS] GSE-163 hi-loader 3 platform stuck, tagged out",
+  "[1100] [SAFETY] SR-40 ramp agent minor injury, hand caught in belt"]},
+ {"name": "Sun night", "lines": [
+  "[1910] [OPS] GPU 5 serviceable after breaker reset",
+  "[2000] [OPS] HL3 platform freed, back in service",
+  "[2130] [SAFETY] SR-40 first aid given, agent back on shift",
+  "[2300] [OPS] OPS-72 stand 15 bridge door alarm sounding"]},
+ {"name": "Mon day", "lines": [
+  "[0615] [OPS] GPU 5 tripping again on stand 15",
+  "[0700] [NOTE] parking permits renewed",
+  "[0830] [OPS] GSE-170 catering truck 1 spotted smoke from engine bay, parked",
+  "[0945] [OPS] OPS-72 fixed"]},
+ {"name": "Mon night", "lines": [
+  "[1945] [OPS] OPS-71 fuel smell traced and cleared by fire service",
+  "[2100] [NOTE] new radio channels from Thursday",
+  "[2215] [OPS] OPS-73 baggage tug lights out"]},
+ {"name": "Tue day", "lines": [
+  "[0620] [SAFETY] SR-40 closed, signed off by Deepa (DM)",
+  "[0740] [OPS] CT1 engine checked, serviceable",
+  "[0900] [OPS] OPS-74 stand 6 marshalling wand missing"]}
+]}

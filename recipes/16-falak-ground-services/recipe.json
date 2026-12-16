@@ -1,0 +1,12 @@
+{
+  "title": "Falak Ground Services wants shift handovers written for them",
+  "company": "Falak Ground Services",
+  "part": 3,
+  "kind": "build",
+  "builds": "handover summaries that know what to forget",
+  "sinks": "fixed kit coming back, safety items dropped, everything called 'this shift', notes that never die",
+  "starter_score": 6,
+  "modes": ["nextweek"],
+  "edit": ["exercise/handover/handover.py", "exercise/evals/mine.json"],
+  "next": "Write cases for what these didn't test in exercise/evals/mine.json, then try --nextweek: a new week, kit that breaks twice."
+}

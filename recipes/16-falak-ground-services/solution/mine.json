@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "group": "mine", "after": 5, "check": "since", "item": "OPS-56", "shift": "Mon day"},
+ {"id": "M02", "group": "mine", "after": 5, "check": "absent", "item": "SR-34"},
+ {"id": "M03", "group": "mine", "after": 3, "check": "safety", "item": "SR-34"}
+]

@@ -1,0 +1,32 @@
+{"shifts": [
+ {"name": "Mon day", "lines": [
+  "[0615] [OPS] GSE-114 belt loader 4 hydraulic leak, tagged out",
+  "[0702] [SAFETY] SR-31 fuel spill stand 7 during refuel, absorbent down",
+  "[0840] [OPS] PBB-12 jet bridge stand 12 slow to dock, engineering informed",
+  "[0915] [NOTE] crew room coffee machine broken",
+  "[1010] [OPS] GSE-120 GPU 2 intermittent fault",
+  "[1130] [OPS] OPS-56 minor FOD on taxi lane C near stand 4, reported to airside ops",
+  "[1300] [NOTE] new roster posted"]},
+ {"name": "Mon night", "lines": [
+  "[1930] [OPS] BL4 back in service after hose change",
+  "[2045] [SAFETY] SR-31 spill cleared by ramp team",
+  "[2200] [OPS] GSE-131 tug 6 brakes soft, tagged out",
+  "[2310] [NOTE] canteen closes early this week",
+  "[0100] [OPS] PBB-12 still slow, engineering booked Wednesday"]},
+ {"name": "Tue day", "lines": [
+  "[0630] [OPS] GSE-120 fixed",
+  "[0740] [SAFETY] SR-34 near miss, tug and catering truck at stand 9",
+  "[0900] [OPS] OPS-57 baggage belt 3 jams on oversize bags",
+  "[1015] [NOTE] VIP movement Thursday, extra staff on stand 1",
+  "[1100] [OPS] GSE-140 slight smoke from pushback 2 exhaust, monitoring"]},
+ {"name": "Tue night", "lines": [
+  "[1950] [SAFETY] SR-31 closed, signed off by Deepa (DM)",
+  "[2030] [OPS] tug 6 brakes replaced, back in service",
+  "[2200] [NOTE] VIP movement Thursday, extra staff on stand 1",
+  "[2330] [OPS] OPS-58 stand 3 apron lighting out"]},
+ {"name": "Wed day", "lines": [
+  "[0640] [OPS] jet bridge stand 12 repaired by engineering",
+  "[0800] [OPS] GSE-188 water truck 2 leaking hose",
+  "[0915] [SAFETY] SR-34 investigation done, closed, signed off by Marco (DM)",
+  "[1000] [NOTE] fire drill Friday 1000"]}
+]}

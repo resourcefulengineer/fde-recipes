@@ -1,0 +1,12 @@
+{
+  "GSE-114": ["belt loader 4", "BL4"],
+  "GSE-120": ["GPU 2"],
+  "GSE-131": ["tug 6"],
+  "GSE-140": ["pushback 2", "PB2"],
+  "GSE-152": ["GPU 5"],
+  "GSE-163": ["hi-loader 3", "HL3"],
+  "GSE-170": ["catering truck 1", "CT1"],
+  "GSE-188": ["water truck 2", "WT2"],
+  "PBB-12": ["jet bridge stand 12", "stand 12 jet bridge", "stand 12 bridge"],
+  "PBB-15": ["jet bridge stand 15", "stand 15 bridge"]
+}
