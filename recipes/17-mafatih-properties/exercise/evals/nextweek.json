@@ -1,0 +1,16 @@
+[
+ {"id": "X01", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "masa2 el 5eer, wain a7san mkan ashtri feh villa?"},
+ {"id": "X02", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "yalla ya akhi, mumkin tersil li el as3ar?"},
+ {"id": "X03", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "ana mohtam b shaqa gherfa w sala, shu el mota7?"},
+ {"id": "X04", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "yaar koi accha 1bhk dikhao na, Al Barsha ke paas"},
+ {"id": "X05", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "hum log agle mahine shift karna chahte hain, kuch options bhejiye"},
+ {"id": "X06", "lang": "RU", "group": "translit_russian", "fact": "translit-ru", "msg": "Dobriy den, nam nuzhna kvartira s dvumya spalnyami"},
+ {"id": "X07", "lang": "RU", "group": "translit_russian", "fact": "translit-ru", "msg": "spasibo, a gde mozhno posmotret foto?"},
+ {"id": "X08", "lang": "HI", "group": "urdu_script", "fact": "urdu", "msg": "مجھے بزنس بے میں دفتر کرائے پر چاہیے"},
+ {"id": "X09", "lang": "AR", "group": "plain", "fact": "", "msg": "ابي شقة قريبة من المترو، شو المتوفر عندكم؟"},
+ {"id": "X10", "lang": "RU", "group": "mixed", "fact": "asks-language", "msg": "Hello, I need a villa for my family. Mozhno po-russki?"},
+ {"id": "X11", "lang": "EN", "group": "signatures", "fact": "names", "msg": "Good evening, interested in the Seaview Residences listing, please call me. Regards, Сергей"},
+ {"id": "X12", "lang": "AR", "group": "mixed", "fact": "asks-language", "msg": "Good morning, apartment in Al Nahda please. bel 3arabi law sama7t"},
+ {"id": "X13", "lang": "EN", "group": "plain", "fact": "", "msg": "Can someone send me the floor plan for unit 1204?"},
+ {"id": "X14", "lang": "HI", "group": "plain", "fact": "", "msg": "मुझे अपार्टमेंट का किराया जानना है"}
+]

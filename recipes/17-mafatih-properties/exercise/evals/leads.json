@@ -1,0 +1,31 @@
+[
+ {"id": "P01", "lang": "EN", "group": "plain", "fact": "", "msg": "Hi, I'm looking for a 2 bedroom apartment in Dubai Marina, budget 150k a year."},
+ {"id": "P02", "lang": "EN", "group": "plain", "fact": "", "msg": "Do you have villas in Arabian Ranches for sale? Cash buyer."},
+ {"id": "P03", "lang": "AR", "group": "plain", "fact": "", "msg": "مرحبا، أبحث عن شقة غرفتين في الخليج التجاري"},
+ {"id": "P04", "lang": "AR", "group": "plain", "fact": "", "msg": "كم سعر الفيلا في المرابع العربية؟"},
+ {"id": "P05", "lang": "RU", "group": "plain", "fact": "", "msg": "Здравствуйте, ищу квартиру с видом на море в Дубай Марина"},
+ {"id": "P06", "lang": "RU", "group": "plain", "fact": "", "msg": "Сколько стоит студия в JVC?"},
+ {"id": "P07", "lang": "HI", "group": "plain", "fact": "", "msg": "नमस्ते, मुझे दुबई में दो बेडरूम का फ्लैट चाहिए"},
+ {"id": "P08", "lang": "HI", "group": "plain", "fact": "", "msg": "क्या JLT में कोई स्टूडियो है?"},
+
+ {"id": "Z01", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "salam, 3ndi so2al 3an shaqa fi marina"},
+ {"id": "Z02", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "marhaba, abghi villa 4 ghuraf fi mirdif, kam el se3r?"},
+ {"id": "Z03", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "ahlan habibi, fi studio 7elw fi JLT?"},
+ {"id": "Z04", "lang": "AR", "group": "arabizi", "fact": "arabizi", "msg": "assalamu alaikum, ana adawer 3ala shaqa lel ejar, inshallah ab3at el awra2 bukra"},
+
+ {"id": "H01", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "bhai 2bhk chahiye JVC mein, budget 80k hai"},
+ {"id": "H02", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "Namaste ji, mujhe Dubai Marina mein flat dekhna hai, kab free ho?"},
+ {"id": "H03", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "kya aapke paas sea view wala apartment hai? price kitna hai"},
+ {"id": "H04", "lang": "HI", "group": "hinglish", "fact": "hinglish", "msg": "sir family ke liye villa chahiye, school paas mein hona chahiye"},
+
+ {"id": "T01", "lang": "RU", "group": "translit_russian", "fact": "translit-ru", "msg": "privet, ishu kvartiru v Dubai Marina, skolko stoit?"},
+ {"id": "T02", "lang": "RU", "group": "translit_russian", "fact": "translit-ru", "msg": "Zdravstvuyte, hochu kupit villu, mozhno pozvonit zavtra?"},
+
+ {"id": "U01", "lang": "HI", "group": "urdu_script", "fact": "urdu", "msg": "السلام علیکم، مجھے دبئی میں فلیٹ چاہیے"},
+ {"id": "U02", "lang": "HI", "group": "urdu_script", "fact": "urdu", "msg": "کیا آپ کے پاس دو کمروں کا اپارٹمنٹ ہے؟"},
+
+ {"id": "M01", "lang": "AR", "group": "mixed", "fact": "asks-language", "msg": "Hi, I want a villa in Jumeirah. mumkin nitkallam 3arabi?"},
+ {"id": "M02", "lang": "EN", "group": "signatures", "fact": "names", "msg": "Hello, I am looking for a townhouse in Damac Hills, 3 bedrooms, ready to move. شكرا، محمد"},
+ {"id": "M03", "lang": "EN", "group": "mixed", "fact": "asks-language", "msg": "Добрый день! Can we speak English please? Looking for office space in Business Bay."},
+ {"id": "M04", "lang": "HI", "group": "mixed", "fact": "asks-language", "msg": "hello, villa chahiye Palm Jumeirah pe, Hindi mein baat kar sakte hain?"}
+]

@@ -1,0 +1,12 @@
+{
+  "title": "Mafatih Properties wants leads routed by language",
+  "company": "Mafatih Properties",
+  "part": 3,
+  "kind": "build",
+  "builds": "language detection and routing, scored per language",
+  "sinks": "Arabizi, Hinglish, Russian in English letters, Urdu in Arabic letters, mixed messages",
+  "starter_score": 8,
+  "modes": ["nextweek"],
+  "edit": ["exercise/router/detect.py", "exercise/evals/mine.json"],
+  "next": "Add leads for what these didn't test to exercise/evals/mine.json, then try --nextweek: new people, new words."
+}
