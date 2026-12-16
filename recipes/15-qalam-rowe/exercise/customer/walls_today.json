@@ -1,0 +1,8 @@
+{
+  "M-201": {"name": "Falcon", "client": "the seller", "walled": true, "team": ["aisha", "layla"], "screened": []},
+  "M-207": {"name": "Hawk", "client": "a bidder", "walled": true, "team": ["ben", "omar"], "screened": []},
+  "M-214": {"name": "Atlas", "client": "a landlord", "walled": false, "team": [], "screened": ["chen"]},
+  "M-220": {"name": "Precedents", "client": "internal", "walled": false, "team": [], "screened": []},
+  "M-225": {"name": "Dune", "client": "a joint venture partner", "walled": true, "team": ["layla", "omar"], "screened": []},
+  "M-230": {"name": "Templates", "client": "internal", "walled": false, "team": [], "screened": []}
+}

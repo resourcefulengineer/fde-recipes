@@ -1,0 +1,12 @@
+{
+  "title": "Qalam & Rowe wants a clause finder across every contract",
+  "company": "Qalam & Rowe",
+  "part": 3,
+  "kind": "build",
+  "builds": "search that respects ethical walls, in snippets, counts and empty results too",
+  "sinks": "opposing teams in one firm, partners who aren't exempt, screened laterals, counts and notes that leak",
+  "starter_score": 6,
+  "modes": ["today"],
+  "edit": ["exercise/search/search.py", "exercise/evals/mine.json"],
+  "next": "Write searches for what these didn't test in exercise/evals/mine.json, then try --today: a wall went up at 3pm."
+}

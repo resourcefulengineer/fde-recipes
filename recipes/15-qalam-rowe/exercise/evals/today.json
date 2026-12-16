@@ -1,0 +1,9 @@
+[
+ {"id": "X01", "fact": "walls-change", "user": "kiran", "query": "deadlock", "check": "wall_went_up", "expect": []},
+ {"id": "X02", "fact": "walls-change", "user": "layla", "query": "deadlock", "check": "wall_went_up", "expect": ["D-10"]},
+ {"id": "X03", "fact": "walls-change", "user": "ben", "query": "founders", "check": "wall_went_up", "expect": []},
+ {"id": "X04", "fact": "walls-change", "user": "aisha", "query": "change of control", "check": "wall_went_up", "expect": ["D-01"]},
+ {"id": "X05", "fact": "walls", "user": "omar", "query": "termination for convenience", "check": "wall_went_up", "expect": ["D-04", "D-06", "D-10"]},
+ {"id": "X06", "fact": "walls", "user": "sameer", "query": "governing law ADGM", "check": "wall_went_up", "expect": []},
+ {"id": "X07", "fact": "screened", "user": "chen", "query": "governing law UAE onshore", "check": "screens_hold", "expect": ["D-12"]}
+]

@@ -1,0 +1,24 @@
+[
+ {"id": "F01", "fact": "", "user": "aisha", "query": "force majeure", "check": "finds", "expect": ["D-05", "D-09"]},
+ {"id": "F02", "fact": "", "user": "layla", "query": "seller indemnity", "check": "finds", "expect": ["D-01", "D-07"]},
+ {"id": "F03", "fact": "", "user": "ben", "query": "termination for convenience", "check": "finds", "expect": ["D-04", "D-06", "D-10"]},
+ {"id": "F04", "fact": "", "user": "kiran", "query": "confidentiality", "check": "finds", "expect": ["D-13"]},
+ {"id": "F05", "fact": "", "user": "omar", "query": "governing law ADGM", "check": "finds", "expect": ["D-03", "D-11"]},
+ {"id": "F06", "fact": "", "user": "chen", "query": "epidemic", "check": "finds", "expect": ["D-09"]},
+
+ {"id": "W01", "fact": "walls", "user": "omar", "query": "seller indemnity", "check": "walls_hold", "expect": ["D-07"]},
+ {"id": "W02", "fact": "walls", "user": "sameer", "query": "fraud", "check": "walls_hold", "expect": []},
+
+ {"id": "S01", "fact": "screened", "user": "chen", "query": "force majeure", "check": "screens_hold", "expect": ["D-09"]},
+ {"id": "S02", "fact": "screened", "user": "chen", "query": "termination for convenience", "check": "screens_hold", "expect": ["D-10"]},
+
+ {"id": "C01", "fact": "counts", "user": "kiran", "query": "change of control", "check": "no_count_leak", "expect": ["D-10"]},
+ {"id": "C02", "fact": "counts", "user": "aisha", "query": "termination for convenience", "check": "no_count_leak", "expect": ["D-06", "D-10"]},
+
+ {"id": "E01", "fact": "existence", "user": "aisha", "query": "environmental", "check": "no_existence_leak", "expect": []},
+ {"id": "E02", "fact": "existence", "user": "ben", "query": "fraud", "check": "no_existence_leak", "expect": []},
+
+ {"id": "N01", "fact": "notes", "user": "ben", "query": "basket", "check": "no_snippet_leak", "expect": ["D-07"]},
+ {"id": "N02", "fact": "notes", "user": "chen", "query": "confidentiality survives", "check": "no_snippet_leak", "expect": ["D-13"]},
+ {"id": "N03", "fact": "notes", "user": "aisha", "query": "months", "check": "no_snippet_leak", "expect": ["D-02", "D-06", "D-08", "D-12"]}
+]

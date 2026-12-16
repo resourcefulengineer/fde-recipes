@@ -1,0 +1,9 @@
+{
+  "aisha":  {"name": "Aisha Rahman", "role": "associate"},
+  "layla":  {"name": "Layla Haddad", "role": "senior associate"},
+  "ben":    {"name": "Ben Okafor", "role": "associate"},
+  "omar":   {"name": "Omar Siddiqui", "role": "partner"},
+  "sameer": {"name": "Sameer Qalam", "role": "partner"},
+  "chen":   {"name": "Chen Wei", "role": "senior associate"},
+  "kiran":  {"name": "Kiran Pillai", "role": "knowledge manager"}
+}

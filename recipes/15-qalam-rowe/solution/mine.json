@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "user": "sameer", "query": "change of control", "check": "mine", "expect": ["D-10"]},
+ {"id": "M02", "user": "chen", "query": "tenant indemnity", "check": "mine", "expect": []},
+ {"id": "M03", "user": "aisha", "query": "liquidated damages", "check": "mine", "expect": []}
+]
