@@ -1,0 +1,12 @@
+{
+  "title": "Sila Connect wants to know what its customers complain about",
+  "company": "Sila Connect",
+  "part": 2,
+  "kind": "build",
+  "builds": "category clean-up and a top-issues count you can put in front of a board",
+  "sinks": "ten years of free-text categories from forty agents, misspellings, Arabic, an 'Other' bucket, duplicate tickets, and a question that means now",
+  "starter_score": 4,
+  "modes": ["nextmonth"],
+  "edit": ["exercise/analysis/top_issues.py", "exercise/evals/mine.json"],
+  "next": "Now add checks for what these didn't test, in exercise/evals/mine.json, then try --nextmonth: January 2027, with five new agents."
+}

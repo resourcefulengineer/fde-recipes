@@ -1,0 +1,52 @@
+category,issue
+billing,BILLING
+billing issue,BILLING
+bill dispute,BILLING
+wrong bill,BILLING
+overcharged,BILLING
+billing - dispute,BILLING
+invoice wrong,BILLING
+slow speed,SLOW_SPEED
+slow internet,SLOW_SPEED
+speed issue,SLOW_SPEED
+low speed,SLOW_SPEED
+internet slow,SLOW_SPEED
+speeds,SLOW_SPEED
+slow browsing,SLOW_SPEED
+no service,NO_SERVICE
+no internet,NO_SERVICE
+outage,NO_SERVICE
+service down,NO_SERVICE
+no connection,NO_SERVICE
+not working at all,NO_SERVICE
+router,ROUTER
+router faulty,ROUTER
+modem,ROUTER
+router issue,ROUTER
+device fault,ROUTER
+wifi router,ROUTER
+modem not working,ROUTER
+installation,INSTALL
+installation delay,INSTALL
+install,INSTALL
+new connection delay,INSTALL
+activation pending,INSTALL
+not installed yet,INSTALL
+roaming,ROAMING
+roaming charges,ROAMING
+roaming bill,ROAMING
+cancellation,CANCEL
+cancel,CANCEL
+cancel contract,CANCEL
+termination,CANCEL
+wants to cancel,CANCEL
+line noise,DSL_LINE
+line noise,DSL_LINE
+dsl,DSL_LINE
+adsl drop,DSL_LINE
+copper line,DSL_LINE
+crackling line,DSL_LINE
+porting,PORTING
+number porting,PORTING
+port in,PORTING
+transfer number,PORTING

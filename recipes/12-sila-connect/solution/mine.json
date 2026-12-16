@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "check": "recall", "label": "router", "issue": "ROUTER"},
+ {"id": "M02", "check": "precision", "label": "precision", "issue": "NO_SERVICE"},
+ {"id": "M03", "check": "subset", "label": "english", "kind": "english"}
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "id": "K01",
+  "check": "subset",
+  "label": "dropdown",
+  "kind": "dropdown",
+  "fact": ""
+ },
+ {
+  "id": "K02",
+  "check": "precision",
+  "label": "precision",
+  "issue": "BILLING",
+  "fact": ""
+ },
+ {
+  "id": "K03",
+  "check": "precision",
+  "label": "precision",
+  "issue": "ROAMING",
+  "fact": ""
+ },
+ {
+  "id": "K04",
+  "check": "precision",
+  "label": "precision",
+  "issue": "SLOW_SPEED",
+  "fact": ""
+ },
+ {
+  "id": "K05",
+  "check": "subset",
+  "label": "spellings",
+  "kind": "typo",
+  "fact": "spellings"
+ },
+ {
+  "id": "K06",
+  "check": "subset",
+  "label": "arabic",
+  "kind": "arabic",
+  "fact": "arabic"
+ },
+ {
+  "id": "K07",
+  "check": "subset",
+  "label": "other_bucket",
+  "kind": "other",
+  "fact": "other-bucket"
+ },
+ {
+  "id": "K08",
+  "check": "recall",
+  "label": "fibre",
+  "issue": "FIBRE",
+  "fact": "fibre-new"
+ },
+ {
+  "id": "K09",
+  "check": "top_now",
+  "label": "recent_window",
+  "fact": "recent-window"
+ },
+ {
+  "id": "K10",
+  "check": "top_five_now",
+  "label": "recent_window",
+  "fact": "recent-window"
+ },
+ {
+  "id": "K11",
+  "check": "counts_now",
+  "label": "duplicates",
+  "fact": "duplicates"
+ }
+]

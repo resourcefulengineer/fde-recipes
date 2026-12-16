@@ -1,0 +1,297 @@
+id,opened,agent,customer,category,description
+J0001,2027-01-01,AG43,C66841,router replacement,"Router wifi drops, device is old"
+J0002,2027-01-01,AG44,C66841,5G router,"Router keeps restarting, needs replacement"
+J0003,2027-01-01,AG45,C41183,Router,"Router wifi drops, device is old"
+J0004,2027-01-01,AG44,C89611,Fiber disconnect,Fibre ONT loses signal several times a day
+J0005,2027-01-01,AG44,C58552,Routr,"Router keeps restarting, needs replacement"
+J0006,2027-01-01,AG42,C64719,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0007,2027-01-01,AG43,C61462,intl roaming,Huge roaming charges after a trip to Turkey
+J0008,2027-01-01,AG42,C88774,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0009,2027-01-01,AG43,C99693,N/A,Very slow speed in the evenings
+J0010,2027-01-01,AG41,C63117,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0011,2027-01-02,AG45,C37328,Slow Speed,Very slow speed in the evenings
+J0012,2027-01-02,AG41,C31015,billing complaint,Charged twice on this month's bill
+J0013,2027-01-02,AG43,C31900,router replacement,"Router wifi drops, device is old"
+J0014,2027-01-02,AG41,C30059,5G router,"Router keeps restarting, needs replacement"
+J0015,2027-01-02,AG41,C24897,Routr,"Router keeps restarting, needs replacement"
+J0016,2027-01-02,AG44,C80617,Slow Speed,Very slow speed in the evenings
+J0017,2027-01-02,AG41,C47228,Fiber disconnect,Fibre ONT loses signal several times a day
+J0018,2027-01-02,AG41,C53359,slowness,Very slow speed in the evenings
+J0019,2027-01-02,AG44,C53359,slowness,Very slow speed in the evenings
+J0020,2027-01-02,AG43,C72916,Others,Speed test shows 5 Mbps on a 100 Mbps plan
+J0021,2027-01-02,AG41,C86022,Installation,Still waiting for installation appointment
+J0022,2027-01-02,AG43,C47013,غير ذلك,Total outage in the building
+J0023,2027-01-02,AG41,C85832,fibre cut,Fibre ONT loses signal several times a day
+J0024,2027-01-02,AG41,C98227,fibre cut,Fibre connection drops at night
+J0025,2027-01-03,AG43,C64478,N/A,Customer says the bill is higher than the plan price
+J0026,2027-01-03,AG41,C26937,5G router,"Router keeps restarting, needs replacement"
+J0027,2027-01-03,AG42,C26937,راوتر,الراوتر يعيد التشغيل باستمرار
+J0028,2027-01-03,AG41,C29186,fibre cut,Fibre connection drops at night
+J0029,2027-01-03,AG42,C45158,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0030,2027-01-03,AG45,C12019,Billing,Customer says the bill is higher than the plan price
+J0031,2027-01-04,AG45,C35644,speeds terrible,Very slow speed in the evenings
+J0032,2027-01-04,AG44,C78485,fibre cut,Fibre ONT loses signal several times a day
+J0033,2027-01-04,AG42,C78485,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0034,2027-01-04,AG45,C47618,Billing,Charged twice on this month's bill
+J0035,2027-01-04,AG41,C16599,intl roaming,Huge roaming charges after a trip to Turkey
+J0036,2027-01-04,AG41,C53048,Overbilled,Charged twice on this month's bill
+J0037,2027-01-04,AG45,C38943,speeds terrible,Very slow speed in the evenings
+J0038,2027-01-04,AG42,C54715,راوتر,الراوتر يعيد التشغيل باستمرار
+J0039,2027-01-05,AG44,C53808,fibre cut,Fibre connection drops at night
+J0040,2027-01-05,AG42,C53808,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0041,2027-01-05,AG43,C31830,غير ذلك,Fibre connection drops at night
+J0042,2027-01-05,AG43,C31830,Others,Fibre ONT loses signal several times a day
+J0043,2027-01-05,AG41,C65373,billing complaint,Charged twice on this month's bill
+J0044,2027-01-05,AG41,C65373,Overbilled,Customer says the bill is higher than the plan price
+J0045,2027-01-05,AG43,C53555,N/A,Total outage in the building
+J0046,2027-01-05,AG45,C90753,Fiber disconnect,Fibre connection drops at night
+J0047,2027-01-05,AG43,C71013,Others,Very slow speed in the evenings
+J0048,2027-01-05,AG42,C47633,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0049,2027-01-06,AG42,C93449,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0050,2027-01-06,AG43,C57750,غير ذلك,"Router keeps restarting, needs replacement"
+J0051,2027-01-06,AG45,C76054,Installation,Still waiting for installation appointment
+J0052,2027-01-06,AG44,C55010,fibre cut,Fibre connection drops at night
+J0053,2027-01-06,AG41,C81803,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0054,2027-01-06,AG45,C22249,Billing,Charged twice on this month's bill
+J0055,2027-01-06,AG42,C39583,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0056,2027-01-06,AG42,C42273,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0057,2027-01-07,AG42,C58189,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0058,2027-01-07,AG41,C58189,slowness,Speed test shows 5 Mbps on a 100 Mbps plan
+J0059,2027-01-07,AG42,C43489,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0060,2027-01-07,AG42,C64840,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0061,2027-01-07,AG43,C50507,غير ذلك,Very slow speed in the evenings
+J0062,2027-01-07,AG45,C79576,Fiber disconnect,Fibre connection drops at night
+J0063,2027-01-07,AG44,C19105,fibre cut,Fibre ONT loses signal several times a day
+J0064,2027-01-07,AG45,C30496,Billing,Customer says the bill is higher than the plan price
+J0065,2027-01-07,AG44,C11559,internet down,"No internet since morning, all lights red"
+J0066,2027-01-07,AG44,C68318,5G router,"Router keeps restarting, needs replacement"
+J0067,2027-01-07,AG41,C68318,5G router,"Router wifi drops, device is old"
+J0068,2027-01-07,AG41,C64734,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0069,2027-01-07,AG43,C46629,غير ذلك,Charged twice on this month's bill
+J0070,2027-01-07,AG45,C90689,Billing,Charged twice on this month's bill
+J0071,2027-01-07,AG44,C70489,Router,"Router wifi drops, device is old"
+J0072,2027-01-07,AG44,C90674,5G router,"Router wifi drops, device is old"
+J0073,2027-01-08,AG45,C44293,Slow Speed,Speed test shows 5 Mbps on a 100 Mbps plan
+J0074,2027-01-08,AG42,C61408,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0075,2027-01-08,AG45,C68011,No Service,Total outage in the building
+J0076,2027-01-08,AG43,C30013,router replacement,"Router keeps restarting, needs replacement"
+J0077,2027-01-08,AG43,C25259,Others,Very slow speed in the evenings
+J0078,2027-01-08,AG41,C15200,internet down,"No internet since morning, all lights red"
+J0079,2027-01-08,AG41,C15200,No srvice,"No internet since morning, all lights red"
+J0080,2027-01-08,AG42,C89129,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0081,2027-01-08,AG43,C73734,General enquiry,Speed test shows 5 Mbps on a 100 Mbps plan
+J0082,2027-01-08,AG44,C60519,slowness,Speed test shows 5 Mbps on a 100 Mbps plan
+J0083,2027-01-08,AG45,C60519,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0084,2027-01-08,AG45,C90913,Roaming,Roaming pack did not apply
+J0085,2027-01-08,AG41,C90913,roaming,Roaming pack did not apply
+J0086,2027-01-08,AG42,C80154,تركيب جديد,طلب التركيب منذ 3 أسابيع ولم يحضر الفني
+J0087,2027-01-08,AG45,C73091,5G router,"Router keeps restarting, needs replacement"
+J0088,2027-01-09,AG45,C13909,Porting,Porting request stuck
+J0089,2027-01-09,AG43,C48893,Fiber disconnect,Fibre connection drops at night
+J0090,2027-01-09,AG42,C20694,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0091,2027-01-09,AG42,C22651,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0092,2027-01-09,AG41,C22651,No srvice,Total outage in the building
+J0093,2027-01-09,AG45,C83579,غير ذلك,Fibre connection drops at night
+J0094,2027-01-09,AG41,C85875,Billing,Charged twice on this month's bill
+J0095,2027-01-09,AG42,C15502,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0096,2027-01-10,AG45,C70117,router replacement,"Router keeps restarting, needs replacement"
+J0097,2027-01-10,AG45,C87822,N/A,Fibre ONT loses signal several times a day
+J0098,2027-01-10,AG43,C31656,General enquiry,Charged twice on this month's bill
+J0099,2027-01-10,AG42,C11956,تجوال دولي,رسوم تجوال عالية بعد السفر
+J0100,2027-01-11,AG44,C95911,Fiber disconnect,Fibre connection drops at night
+J0101,2027-01-11,AG45,C23489,Fiber disconnect,Fibre connection drops at night
+J0102,2027-01-11,AG45,C44461,Others,Fibre connection drops at night
+J0103,2027-01-11,AG42,C71480,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0104,2027-01-11,AG41,C66082,roaming,Roaming pack did not apply
+J0105,2027-01-11,AG41,C91697,Routr,"Router keeps restarting, needs replacement"
+J0106,2027-01-12,AG44,C34917,instalation pending,"Installation ordered 3 weeks ago, technician never came"
+J0107,2027-01-12,AG41,C44553,fibre cut,Fibre connection drops at night
+J0108,2027-01-12,AG44,C12160,slowness,Very slow speed in the evenings
+J0109,2027-01-12,AG43,C36807,General enquiry,"Router keeps restarting, needs replacement"
+J0110,2027-01-12,AG45,C57456,Slow Speed,Speed test shows 5 Mbps on a 100 Mbps plan
+J0111,2027-01-12,AG45,C82591,Slow Speed,Very slow speed in the evenings
+J0112,2027-01-12,AG45,C57028,Fiber disconnect,Fibre ONT loses signal several times a day
+J0113,2027-01-12,AG44,C57028,fibre cut,Fibre ONT loses signal several times a day
+J0114,2027-01-12,AG42,C25756,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0115,2027-01-12,AG42,C73514,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0116,2027-01-13,AG44,C35320,fibre cut,Fibre connection drops at night
+J0117,2027-01-13,AG43,C85111,N/A,Total outage in the building
+J0118,2027-01-13,AG45,C37383,Installation,Still waiting for installation appointment
+J0119,2027-01-13,AG42,C50641,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0120,2027-01-13,AG42,C50641,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0121,2027-01-13,AG45,C38619,Billing,Customer says the bill is higher than the plan price
+J0122,2027-01-13,AG41,C56413,slowness,Very slow speed in the evenings
+J0123,2027-01-13,AG44,C57875,slowness,Very slow speed in the evenings
+J0124,2027-01-13,AG41,C62277,slowness,Very slow speed in the evenings
+J0125,2027-01-14,AG42,C26920,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0126,2027-01-14,AG43,C26920,غير ذلك,Fibre ONT loses signal several times a day
+J0127,2027-01-14,AG42,C27490,تركيب جديد,طلب التركيب منذ 3 أسابيع ولم يحضر الفني
+J0128,2027-01-14,AG43,C92006,fibre cut,Fibre connection drops at night
+J0129,2027-01-14,AG43,C20826,Others,Total outage in the building
+J0130,2027-01-14,AG44,C42387,5G router,"Router keeps restarting, needs replacement"
+J0131,2027-01-14,AG42,C38440,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0132,2027-01-14,AG45,C56749,Slow Speed,Very slow speed in the evenings
+J0133,2027-01-14,AG42,C52084,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0134,2027-01-14,AG42,C62036,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0135,2027-01-14,AG44,C31419,Slow Speed,Very slow speed in the evenings
+J0136,2027-01-14,AG42,C24611,راوتر,الراوتر يعيد التشغيل باستمرار
+J0137,2027-01-14,AG44,C24611,Router,"Router keeps restarting, needs replacement"
+J0138,2027-01-14,AG43,C24388,Others,Fibre connection drops at night
+J0139,2027-01-14,AG45,C62243,No Service,Total outage in the building
+J0140,2027-01-14,AG45,C68459,Billing,Charged twice on this month's bill
+J0141,2027-01-14,AG44,C68459,Billing,Customer says the bill is higher than the plan price
+J0142,2027-01-14,AG43,C57089,Others,"Router keeps restarting, needs replacement"
+J0143,2027-01-15,AG41,C31227,porting,Wants to port the number from another operator
+J0144,2027-01-15,AG41,C21282,Roaming,Roaming pack did not apply
+J0145,2027-01-15,AG45,C48439,Billing,Customer says the bill is higher than the plan price
+J0146,2027-01-15,AG42,C22976,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0147,2027-01-15,AG45,C63892,fibre cut,Fibre connection drops at night
+J0148,2027-01-16,AG43,C33615,N/A,"No internet since morning, all lights red"
+J0149,2027-01-16,AG43,C80177,General enquiry,Charged twice on this month's bill
+J0150,2027-01-16,AG43,C52524,fibre cut,Fibre connection drops at night
+J0151,2027-01-16,AG45,C13783,Cancellation,Asks to cancel the contract early
+J0152,2027-01-16,AG45,C83328,Fiber disconnect,Fibre connection drops at night
+J0153,2027-01-16,AG44,C39308,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0154,2027-01-16,AG43,C75039,Others,Speed test shows 5 Mbps on a 100 Mbps plan
+J0155,2027-01-16,AG44,C10074,intl roaming,Huge roaming charges after a trip to Turkey
+J0156,2027-01-16,AG42,C10074,تجوال دولي,رسوم تجوال عالية بعد السفر
+J0157,2027-01-16,AG43,C89821,غير ذلك,"Router wifi drops, device is old"
+J0158,2027-01-16,AG44,C55541,fibre cut,Fibre ONT loses signal several times a day
+J0159,2027-01-16,AG44,C77641,Fiber disconnect,Fibre connection drops at night
+J0160,2027-01-16,AG42,C12465,تركيب جديد,طلب التركيب منذ 3 أسابيع ولم يحضر الفني
+J0161,2027-01-16,AG45,C34232,Installation,"Installation ordered 3 weeks ago, technician never came"
+J0162,2027-01-16,AG41,C34232,instalation pending,Still waiting for installation appointment
+J0163,2027-01-16,AG42,C50796,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0164,2027-01-16,AG41,C50796,internet down,Total outage in the building
+J0165,2027-01-17,AG43,C42049,General enquiry,"Router wifi drops, device is old"
+J0166,2027-01-17,AG43,C78959,General enquiry,Total outage in the building
+J0167,2027-01-17,AG42,C52953,راوتر,الراوتر يعيد التشغيل باستمرار
+J0168,2027-01-17,AG42,C28934,تركيب جديد,طلب التركيب منذ 3 أسابيع ولم يحضر الفني
+J0169,2027-01-17,AG43,C95893,Fiber disconnect,Fibre ONT loses signal several times a day
+J0170,2027-01-17,AG41,C32272,cancellation request,Wants to cancel and move to a competitor
+J0171,2027-01-18,AG41,C32780,fibre cut,Fibre ONT loses signal several times a day
+J0172,2027-01-18,AG42,C99874,النت بطيء,السرعة 5 ميجا فقط والباقة 100
+J0173,2027-01-18,AG43,C60148,N/A,"Router keeps restarting, needs replacement"
+J0174,2027-01-18,AG43,C93557,Others,Fibre ONT loses signal several times a day
+J0175,2027-01-18,AG42,C30387,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0176,2027-01-18,AG41,C99387,Billing,Customer says the bill is higher than the plan price
+J0177,2027-01-18,AG45,C99387,Billing,Charged twice on this month's bill
+J0178,2027-01-18,AG43,C41597,Others,Still waiting for installation appointment
+J0179,2027-01-19,AG43,C95176,Others,Porting request stuck
+J0180,2027-01-19,AG44,C50351,router replacement,"Router wifi drops, device is old"
+J0181,2027-01-19,AG44,C59521,slowness,Speed test shows 5 Mbps on a 100 Mbps plan
+J0182,2027-01-19,AG43,C59521,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0183,2027-01-19,AG42,C79576,راوتر,الراوتر يعيد التشغيل باستمرار
+J0184,2027-01-19,AG43,C37916,Fiber disconnect,Fibre ONT loses signal several times a day
+J0185,2027-01-19,AG42,C73972,راوتر,الراوتر يعيد التشغيل باستمرار
+J0186,2027-01-20,AG42,C34072,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0187,2027-01-20,AG44,C65010,Fiber disconnect,Fibre ONT loses signal several times a day
+J0188,2027-01-20,AG44,C59196,billing complaint,Customer says the bill is higher than the plan price
+J0189,2027-01-20,AG42,C59196,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0190,2027-01-20,AG42,C87051,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0191,2027-01-20,AG45,C95509,Slow Speed,Very slow speed in the evenings
+J0192,2027-01-21,AG44,C56945,Routr,"Router wifi drops, device is old"
+J0193,2027-01-21,AG41,C31390,roaming,Roaming pack did not apply
+J0194,2027-01-21,AG45,C59158,Router,"Router wifi drops, device is old"
+J0195,2027-01-21,AG42,C23708,راوتر,الراوتر يعيد التشغيل باستمرار
+J0196,2027-01-21,AG43,C21823,Fiber disconnect,Fibre connection drops at night
+J0197,2027-01-21,AG44,C44543,slowness,Speed test shows 5 Mbps on a 100 Mbps plan
+J0198,2027-01-22,AG43,C46234,speeds terrible,Speed test shows 5 Mbps on a 100 Mbps plan
+J0199,2027-01-22,AG44,C23841,instalation pending,Still waiting for installation appointment
+J0200,2027-01-22,AG43,C89178,Fiber disconnect,Fibre ONT loses signal several times a day
+J0201,2027-01-22,AG44,C32923,Routr,"Router keeps restarting, needs replacement"
+J0202,2027-01-22,AG42,C18903,النت مقطوع,لا يوجد انترنت منذ الصباح
+J0203,2027-01-22,AG45,C38981,Billing,Customer says the bill is higher than the plan price
+J0204,2027-01-22,AG43,C28290,غير ذلك,Asks to cancel the contract early
+J0205,2027-01-22,AG45,C72898,porting,Wants to port the number from another operator
+J0206,2027-01-22,AG41,C53849,internet down,Total outage in the building
+J0207,2027-01-23,AG45,C88785,Roaming,Roaming pack did not apply
+J0208,2027-01-23,AG41,C88785,roaming,Roaming pack did not apply
+J0209,2027-01-23,AG43,C23819,bill shock,Charged twice on this month's bill
+J0210,2027-01-23,AG42,C76699,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0211,2027-01-23,AG42,C82386,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0212,2027-01-23,AG43,C82085,General enquiry,"No internet since morning, all lights red"
+J0213,2027-01-24,AG45,C73359,Router,"Router wifi drops, device is old"
+J0214,2027-01-24,AG44,C52131,5G router,"Router wifi drops, device is old"
+J0215,2027-01-24,AG45,C52131,Router,"Router keeps restarting, needs replacement"
+J0216,2027-01-24,AG45,C30426,Router,"Router wifi drops, device is old"
+J0217,2027-01-24,AG45,C23586,Slow Speed,Speed test shows 5 Mbps on a 100 Mbps plan
+J0218,2027-01-24,AG44,C23586,Slow Speed,Very slow speed in the evenings
+J0219,2027-01-24,AG41,C45582,bill shock,Customer says the bill is higher than the plan price
+J0220,2027-01-24,AG44,C14056,billing complaint,Customer says the bill is higher than the plan price
+J0221,2027-01-24,AG44,C12141,Fiber disconnect,Fibre ONT loses signal several times a day
+J0222,2027-01-24,AG44,C64195,bill shock,Charged twice on this month's bill
+J0223,2027-01-24,AG41,C49548,cancellation request,Wants to cancel and move to a competitor
+J0224,2027-01-24,AG41,C47634,fibre cut,Fibre connection drops at night
+J0225,2027-01-24,AG43,C18287,billing complaint,Customer says the bill is higher than the plan price
+J0226,2027-01-25,AG44,C53315,Fiber disconnect,Fibre connection drops at night
+J0227,2027-01-25,AG42,C93473,راوتر,الراوتر يعيد التشغيل باستمرار
+J0228,2027-01-25,AG45,C55404,Fiber disconnect,Fibre ONT loses signal several times a day
+J0229,2027-01-25,AG43,C90006,N/A,Fibre ONT loses signal several times a day
+J0230,2027-01-25,AG44,C66302,Billing,Customer says the bill is higher than the plan price
+J0231,2027-01-25,AG43,C66302,N/A,Customer says the bill is higher than the plan price
+J0232,2027-01-25,AG45,C52944,fibre cut,Fibre ONT loses signal several times a day
+J0233,2027-01-25,AG41,C15784,Fiber disconnect,Fibre ONT loses signal several times a day
+J0234,2027-01-25,AG44,C49487,bill shock,Customer says the bill is higher than the plan price
+J0235,2027-01-25,AG41,C49487,Billing,Charged twice on this month's bill
+J0236,2027-01-25,AG45,C17852,Installation,Still waiting for installation appointment
+J0237,2027-01-25,AG44,C17852,Installation,Still waiting for installation appointment
+J0238,2027-01-25,AG44,C46678,Porting,Porting request stuck
+J0239,2027-01-26,AG41,C14157,cancellation request,Asks to cancel the contract early
+J0240,2027-01-26,AG43,C82670,N/A,Very slow speed in the evenings
+J0241,2027-01-26,AG42,C80098,تجوال دولي,رسوم تجوال عالية بعد السفر
+J0242,2027-01-26,AG42,C59126,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0243,2027-01-26,AG44,C17101,fibre cut,Fibre ONT loses signal several times a day
+J0244,2027-01-26,AG44,C17101,Fiber disconnect,Fibre ONT loses signal several times a day
+J0245,2027-01-26,AG41,C34495,No Service,"No internet since morning, all lights red"
+J0246,2027-01-26,AG44,C40715,internet down,Total outage in the building
+J0247,2027-01-26,AG42,C32249,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0248,2027-01-26,AG44,C10674,intl roaming,Huge roaming charges after a trip to Turkey
+J0249,2027-01-27,AG41,C34666,install appointment,"Installation ordered 3 weeks ago, technician never came"
+J0250,2027-01-27,AG45,C98659,Router,"Router wifi drops, device is old"
+J0251,2027-01-27,AG44,C21578,Fiber disconnect,Fibre connection drops at night
+J0252,2027-01-27,AG45,C21578,N/A,Fibre connection drops at night
+J0253,2027-01-27,AG42,C91829,الغاء,يريد إلغاء الاشتراك
+J0254,2027-01-27,AG44,C61432,instalation pending,Still waiting for installation appointment
+J0255,2027-01-27,AG42,C20679,راوتر,الراوتر يعيد التشغيل باستمرار
+J0256,2027-01-27,AG45,C28767,No Service,Total outage in the building
+J0257,2027-01-27,AG42,C87073,فاتوره,العميل يقول الفاتورة أعلى من سعر الباقة
+J0258,2027-01-27,AG43,C38328,cancellation request,Wants to cancel and move to a competitor
+J0259,2027-01-27,AG43,C51591,fibre cut,Fibre connection drops at night
+J0260,2027-01-27,AG44,C41839,fibre cut,Fibre ONT loses signal several times a day
+J0261,2027-01-28,AG43,C15104,Others,"Router keeps restarting, needs replacement"
+J0262,2027-01-28,AG45,C75350,Billing,Customer says the bill is higher than the plan price
+J0263,2027-01-28,AG45,C87479,Overbilled,Customer says the bill is higher than the plan price
+J0264,2027-01-28,AG45,C33594,Others,Fibre ONT loses signal several times a day
+J0265,2027-01-28,AG42,C56480,تركيب جديد,طلب التركيب منذ 3 أسابيع ولم يحضر الفني
+J0266,2027-01-29,AG41,C55862,cancellation request,Wants to cancel and move to a competitor
+J0267,2027-01-29,AG44,C43258,router replacement,"Router wifi drops, device is old"
+J0268,2027-01-29,AG44,C84843,5G router,"Router wifi drops, device is old"
+J0269,2027-01-29,AG43,C37339,billing complaint,Customer says the bill is higher than the plan price
+J0270,2027-01-29,AG44,C92763,fibre cut,Fibre connection drops at night
+J0271,2027-01-30,AG43,C34983,Others,Fibre connection drops at night
+J0272,2027-01-30,AG42,C34983,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0273,2027-01-30,AG43,C98793,غير ذلك,Speed test shows 5 Mbps on a 100 Mbps plan
+J0274,2027-01-30,AG43,C98793,Others,Very slow speed in the evenings
+J0275,2027-01-30,AG43,C78995,Others,Fibre ONT loses signal several times a day
+J0276,2027-01-30,AG43,C13053,No srvice,Total outage in the building
+J0277,2027-01-30,AG45,C13739,Slow Speed,Speed test shows 5 Mbps on a 100 Mbps plan
+J0278,2027-01-30,AG42,C50861,راوتر,الراوتر يعيد التشغيل باستمرار
+J0279,2027-01-30,AG45,C50861,Router,"Router wifi drops, device is old"
+J0280,2027-01-30,AG44,C63401,billing complaint,Customer says the bill is higher than the plan price
+J0281,2027-01-30,AG45,C69874,Installation,Still waiting for installation appointment
+J0282,2027-01-30,AG44,C45249,instalation pending,Still waiting for installation appointment
+J0283,2027-01-30,AG44,C16271,install appointment,Still waiting for installation appointment
+J0284,2027-01-30,AG41,C16271,instalation pending,"Installation ordered 3 weeks ago, technician never came"
+J0285,2027-01-30,AG42,C59793,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0286,2027-01-30,AG43,C21675,Others,Charged twice on this month's bill
+J0287,2027-01-30,AG43,C88228,internet down,Total outage in the building
+J0288,2027-01-31,AG45,C92653,Slow Speed,Very slow speed in the evenings
+J0289,2027-01-31,AG44,C17050,fibre cut,Fibre connection drops at night
+J0290,2027-01-31,AG44,C58022,Installation,"Installation ordered 3 weeks ago, technician never came"
+J0291,2027-01-31,AG43,C85456,cancellation request,Asks to cancel the contract early
+J0292,2027-01-31,AG45,C52634,fibre cut,Fibre ONT loses signal several times a day
+J0293,2027-01-31,AG41,C13234,No srvice,"No internet since morning, all lights red"
+J0294,2027-01-31,AG43,C13829,Fiber disconnect,Fibre connection drops at night
+J0295,2027-01-31,AG42,C66574,فايبر مقطوع,إشارة الفايبر تنقطع عدة مرات يوميا
+J0296,2027-01-31,AG41,C35651,speeds terrible,Very slow speed in the evenings
