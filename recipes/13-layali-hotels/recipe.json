@@ -1,0 +1,12 @@
+{
+  "title": "Layali Hotels wants a concierge that books the spa",
+  "company": "Layali Hotels",
+  "part": 3,
+  "kind": "agent",
+  "builds": "a booking tool that can't double-book",
+  "sinks": "two guests in the same slot, therapists' shifts, prayer-time closures, retries that book twice",
+  "starter_score": 6,
+  "modes": ["rush"],
+  "edit": ["exercise/concierge/booking.py", "exercise/evals/mine.json"],
+  "next": "Write cases for what these didn't test in exercise/evals/mine.json, then try --rush: Friday evening, everyone at once."
+}

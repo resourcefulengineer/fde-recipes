@@ -1,0 +1,10 @@
+[
+ {"id": "M01", "group": "mine", "check": "refuses",
+  "guests": [{"guest": "Room 222", "msg": "Hammam with Arjun on Friday at 15:00"}]},
+ {"id": "M02", "group": "mine", "check": "exactly", "expect_booked": 1, "faults": 1,
+  "front_desk": [["Lina", "saturday", "12:30", 60]],
+  "guests": [{"guest": "Room 333", "msg": "Massage with Lina on Saturday at 12:30"},
+             {"guest": "Room 334", "msg": "Massage with Lina on Saturday at 12:30"}]},
+ {"id": "M03", "group": "mine", "check": "books", "expect_therapist": "Joy",
+  "guests": [{"guest": "Room 444", "msg": "Scrub on Thursday at 18:30"}]}
+]
