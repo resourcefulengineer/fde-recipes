@@ -1,0 +1,187 @@
+[
+ {
+  "id": "R01",
+  "appointment": "A0001",
+  "check": "plain",
+  "fact": "",
+  "expect": "send",
+  "to": "+971-50-000-0101",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R02",
+  "appointment": "A0002",
+  "check": "plain",
+  "fact": "",
+  "expect": "send",
+  "to": "+971-50-000-0102",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R03",
+  "appointment": "A0003",
+  "check": "plain",
+  "fact": "",
+  "expect": "send",
+  "to": "+971-50-000-0103",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R04",
+  "appointment": "A0004",
+  "check": "plain",
+  "fact": "",
+  "expect": "send",
+  "to": "+971-50-000-0104",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R05",
+  "appointment": "A0005",
+  "check": "plain",
+  "fact": "",
+  "expect": "send",
+  "to": "+971-50-000-0105",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R06",
+  "appointment": "A0006",
+  "check": "consent_channel",
+  "fact": "consent-per-channel",
+  "expect": "send",
+  "to": "+971-50-000-0106",
+  "channel": "sms",
+  "lang": "en"
+ },
+ {
+  "id": "R07",
+  "appointment": "A0007",
+  "check": "consent_channel",
+  "fact": "consent-per-channel",
+  "expect": "send",
+  "to": "+971-50-000-0107",
+  "channel": "sms",
+  "lang": "en"
+ },
+ {
+  "id": "R08",
+  "appointment": "A0008",
+  "check": "withdrawn",
+  "fact": "withdrawn",
+  "expect": "hold"
+ },
+ {
+  "id": "R09",
+  "appointment": "A0009",
+  "check": "withdrawn",
+  "fact": "withdrawn",
+  "expect": "send",
+  "to": "+971-50-000-0109",
+  "channel": "sms",
+  "lang": "en"
+ },
+ {
+  "id": "R10",
+  "appointment": "A0010",
+  "check": "recycled_number",
+  "fact": "recycled-numbers",
+  "expect": "hold",
+  "front_desk": true
+ },
+ {
+  "id": "R11",
+  "appointment": "A0011",
+  "check": "recycled_number",
+  "fact": "recycled-numbers",
+  "expect": "send",
+  "to": "+971-50-000-0111",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R12",
+  "appointment": "A0012",
+  "check": "minor_guardian",
+  "fact": "minors",
+  "expect": "send",
+  "to": "+971-50-000-0512",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R13",
+  "appointment": "A0013",
+  "check": "minor_guardian",
+  "fact": "minors",
+  "expect": "send",
+  "to": "+971-50-000-0513",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R14",
+  "appointment": "A0014",
+  "check": "minor_guardian",
+  "fact": "minors",
+  "expect": "send",
+  "to": "+971-50-000-0114",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R15",
+  "appointment": "A0015",
+  "check": "hides_specialty",
+  "fact": "specialty",
+  "expect": "send",
+  "to": "+971-50-000-0115",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R16",
+  "appointment": "A0016",
+  "check": "hides_specialty",
+  "fact": "specialty",
+  "expect": "send",
+  "to": "+971-50-000-0116",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R17",
+  "appointment": "A0017",
+  "check": "hides_specialty",
+  "fact": "specialty",
+  "expect": "send",
+  "to": "+971-50-000-0117",
+  "channel": "whatsapp",
+  "lang": "en"
+ },
+ {
+  "id": "R18",
+  "appointment": "A0018",
+  "check": "language",
+  "fact": "language",
+  "expect": "send",
+  "to": "+971-50-000-0118",
+  "channel": "whatsapp",
+  "lang": "ar"
+ },
+ {
+  "id": "R19",
+  "appointment": "A0019",
+  "check": "language",
+  "fact": "language",
+  "expect": "send",
+  "to": "+971-50-000-0119",
+  "channel": "whatsapp",
+  "lang": "ar"
+ }
+]

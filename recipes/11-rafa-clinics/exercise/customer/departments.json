@@ -1,0 +1,12 @@
+{
+ "GP": "General Practice",
+ "DERM": "Dermatology",
+ "ORTH": "Orthopaedics",
+ "DENT": "Dental",
+ "ONC": "Oncology",
+ "PSY": "Psychiatry",
+ "IVF": "Fertility (IVF)",
+ "PAED": "Paediatrics",
+ "SXH": "Sexual Health",
+ "ENT": "Ear, Nose and Throat"
+}

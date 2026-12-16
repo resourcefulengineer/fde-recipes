@@ -1,0 +1,12 @@
+{
+  "title": "Rafa Clinics wants appointment reminders by WhatsApp",
+  "company": "Rafa Clinics",
+  "part": 2,
+  "kind": "build",
+  "builds": "a reminder pipeline with consent, recycled-number, guardian and privacy checks",
+  "sinks": "consent per channel and withdrawn, phone numbers that now belong to someone else, children, and messages that say what the appointment is for",
+  "starter_score": 7,
+  "modes": ["nextweek"],
+  "edit": ["exercise/reminders/pipeline.py", "exercise/evals/mine.json"],
+  "next": "Now add cases for what these didn't test, in exercise/evals/mine.json, then try --nextweek: a new batch with new patients."
+}

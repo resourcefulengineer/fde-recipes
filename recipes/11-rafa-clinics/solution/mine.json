@@ -1,0 +1,5 @@
+[
+ {"id": "M01", "appointment": "A0015", "check": "hides_specialty", "expect": "send", "to": "+971-50-000-0115", "channel": "whatsapp", "lang": "en"},
+ {"id": "M02", "appointment": "A0008", "check": "withdrawn", "expect": "hold"},
+ {"id": "M03", "appointment": "A0012", "check": "minor_guardian", "expect": "send", "to": "+971-50-000-0512", "channel": "whatsapp", "lang": "en"}
+]

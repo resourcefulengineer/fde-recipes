@@ -1,0 +1,140 @@
+[
+ {
+  "patient": "P0001",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0002",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0003",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0004",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0005",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2023-11-02"
+ },
+ {
+  "patient": "P0005",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-06-12"
+ },
+ {
+  "patient": "P0006",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2024-01-15"
+ },
+ {
+  "patient": "P0007",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2025-02-20"
+ },
+ {
+  "patient": "P0008",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-02-01"
+ },
+ {
+  "patient": "P0008",
+  "channel": "whatsapp",
+  "status": "withdrawn",
+  "date": "2025-08-19"
+ },
+ {
+  "patient": "P0009",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2024-05-05"
+ },
+ {
+  "patient": "P0009",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-05-05"
+ },
+ {
+  "patient": "P0009",
+  "channel": "whatsapp",
+  "status": "withdrawn",
+  "date": "2026-03-30"
+ },
+ {
+  "patient": "P0010",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0011",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0012",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0013",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0014",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0015",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0016",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0017",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0018",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0019",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ }
+]

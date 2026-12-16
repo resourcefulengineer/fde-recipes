@@ -1,0 +1,62 @@
+[
+ {
+  "patient": "P0201",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0202",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2022-09-09"
+ },
+ {
+  "patient": "P0203",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2023-01-01"
+ },
+ {
+  "patient": "P0203",
+  "channel": "whatsapp",
+  "status": "withdrawn",
+  "date": "2024-04-04"
+ },
+ {
+  "patient": "P0203",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2026-10-10"
+ },
+ {
+  "patient": "P0204",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0205",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0207",
+  "channel": "whatsapp",
+  "status": "granted",
+  "date": "2024-03-01"
+ },
+ {
+  "patient": "P0208",
+  "channel": "sms",
+  "status": "granted",
+  "date": "2024-01-01"
+ },
+ {
+  "patient": "P0208",
+  "channel": "sms",
+  "status": "withdrawn",
+  "date": "2026-11-30"
+ }
+]
