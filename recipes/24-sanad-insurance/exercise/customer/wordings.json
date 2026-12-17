@@ -1,0 +1,304 @@
+[
+ {
+  "wording": "motor 2025",
+  "clauses": [
+   {
+    "id": "MOT25-2.1",
+    "kind": "cover",
+    "title": "Who can drive",
+    "text": "Anyone driving with your permission, subject to section 5.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT25-3.1",
+    "kind": "cover",
+    "title": "Accidental damage",
+    "text": "Accidental damage to your car, including fire.",
+    "topics": []
+   },
+   {
+    "id": "MOT25-3.2",
+    "kind": "cover",
+    "title": "Theft",
+    "text": "Theft of your car, or damage from an attempt to steal it.",
+    "topics": [
+     "theft"
+    ]
+   },
+   {
+    "id": "MOT25-3.4",
+    "kind": "cover",
+    "title": "Windscreen",
+    "text": "Windscreen and window glass, after an excess of BHD 75.",
+    "topics": [
+     "windscreen"
+    ]
+   },
+   {
+    "id": "MOT25-4.2",
+    "kind": "cover",
+    "title": "Flood",
+    "text": "Flood and storm water damage while the car is parked, subject to section 5.",
+    "topics": [
+     "flood"
+    ]
+   },
+   {
+    "id": "MOT25-4.5",
+    "kind": "cover",
+    "title": "Replacement car",
+    "text": "A replacement car for up to 10 days while yours is repaired after a covered claim.",
+    "topics": [
+     "replacement"
+    ]
+   },
+   {
+    "id": "MOT25-4.7",
+    "kind": "cover",
+    "title": "Roadside assistance",
+    "text": "Roadside assistance: towing to the nearest approved garage, battery and tyre help.",
+    "topics": [
+     "roadside"
+    ]
+   },
+   {
+    "id": "MOT25-5.1",
+    "kind": "exclusion",
+    "title": "Racing",
+    "text": "Racing, track days, rallies or speed testing.",
+    "topics": [
+     "racing"
+    ]
+   },
+   {
+    "id": "MOT25-5.3",
+    "kind": "exclusion",
+    "title": "Young drivers",
+    "text": "Any driver under 25, unless named on your schedule.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT25-5.6",
+    "kind": "exclusion",
+    "title": "Flood",
+    "text": "Flood and storm water damage, unless the Flood add-on is shown on your schedule.",
+    "topics": [
+     "flood"
+    ]
+   },
+   {
+    "id": "MOT25-6.1",
+    "kind": "cover",
+    "title": "GCC driving",
+    "text": "Driving in Saudi Arabia, the UAE, Oman, Qatar and Kuwait.",
+    "topics": [
+     "gcc"
+    ]
+   }
+  ]
+ },
+ {
+  "wording": "motor 2024",
+  "clauses": [
+   {
+    "id": "MOT24-2.1",
+    "kind": "cover",
+    "title": "Who can drive",
+    "text": "Anyone driving with your permission, subject to section 5.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT24-3.1",
+    "kind": "cover",
+    "title": "Accidental damage",
+    "text": "Accidental damage to your car, including fire.",
+    "topics": []
+   },
+   {
+    "id": "MOT24-3.2",
+    "kind": "cover",
+    "title": "Theft",
+    "text": "Theft of your car, or damage from an attempt to steal it.",
+    "topics": [
+     "theft"
+    ]
+   },
+   {
+    "id": "MOT24-3.4",
+    "kind": "cover",
+    "title": "Windscreen",
+    "text": "Windscreen and window glass, after an excess of BHD 50.",
+    "topics": [
+     "windscreen"
+    ]
+   },
+   {
+    "id": "MOT24-4.2",
+    "kind": "cover",
+    "title": "Flood",
+    "text": "Flood and storm water damage while the car is parked.",
+    "topics": [
+     "flood"
+    ]
+   },
+   {
+    "id": "MOT24-4.5",
+    "kind": "cover",
+    "title": "Replacement car",
+    "text": "A replacement car for up to 7 days while yours is repaired after a covered claim.",
+    "topics": [
+     "replacement"
+    ]
+   },
+   {
+    "id": "MOT24-5.1",
+    "kind": "exclusion",
+    "title": "Racing",
+    "text": "Racing, track days, rallies or speed testing.",
+    "topics": [
+     "racing"
+    ]
+   },
+   {
+    "id": "MOT24-5.3",
+    "kind": "exclusion",
+    "title": "Young drivers",
+    "text": "Any driver under 25, unless named on your schedule.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT24-6.1",
+    "kind": "cover",
+    "title": "GCC driving",
+    "text": "Driving in Saudi Arabia, the UAE and Oman.",
+    "topics": [
+     "gcc"
+    ]
+   }
+  ]
+ },
+ {
+  "wording": "motor 2023",
+  "clauses": [
+   {
+    "id": "MOT23-2.1",
+    "kind": "cover",
+    "title": "Who can drive",
+    "text": "Anyone driving with your permission, subject to section 5.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT23-3.1",
+    "kind": "cover",
+    "title": "Accidental damage",
+    "text": "Accidental damage to your car, including fire.",
+    "topics": []
+   },
+   {
+    "id": "MOT23-3.2",
+    "kind": "cover",
+    "title": "Theft",
+    "text": "Theft of your car, or damage from an attempt to steal it.",
+    "topics": [
+     "theft"
+    ]
+   },
+   {
+    "id": "MOT23-3.4",
+    "kind": "cover",
+    "title": "Windscreen",
+    "text": "Windscreen and window glass, with no excess.",
+    "topics": [
+     "windscreen"
+    ]
+   },
+   {
+    "id": "MOT23-4.2",
+    "kind": "cover",
+    "title": "Flood",
+    "text": "Flood and storm water damage.",
+    "topics": [
+     "flood"
+    ]
+   },
+   {
+    "id": "MOT23-5.1",
+    "kind": "exclusion",
+    "title": "Racing",
+    "text": "Racing, track days, rallies or speed testing.",
+    "topics": [
+     "racing"
+    ]
+   },
+   {
+    "id": "MOT23-5.3",
+    "kind": "exclusion",
+    "title": "Young drivers",
+    "text": "Any driver under 25, unless named on your schedule.",
+    "topics": [
+     "young_driver"
+    ]
+   },
+   {
+    "id": "MOT23-6.1",
+    "kind": "cover",
+    "title": "Saudi driving",
+    "text": "Driving in Saudi Arabia.",
+    "topics": [
+     "gcc"
+    ]
+   },
+   {
+    "id": "MOT23-6.2",
+    "kind": "exclusion",
+    "title": "Other countries",
+    "text": "Driving anywhere outside Bahrain and Saudi Arabia, including Oman.",
+    "topics": [
+     "gcc"
+    ]
+   }
+  ]
+ },
+ {
+  "wording": "home 2024",
+  "clauses": [
+   {
+    "id": "HOM24-2.1",
+    "kind": "cover",
+    "title": "Contents",
+    "text": "Contents, including laptops, phones and jewellery, against theft and fire, up to BHD 10,000.",
+    "topics": [
+     "belongings"
+    ]
+   },
+   {
+    "id": "HOM24-2.4",
+    "kind": "cover",
+    "title": "Flood",
+    "text": "Flood and storm water damage to the building and its contents.",
+    "topics": [
+     "flood"
+    ]
+   },
+   {
+    "id": "HOM24-5.4",
+    "kind": "exclusion",
+    "title": "Wear and tear",
+    "text": "Wear and tear, damp, and damage that happens gradually.",
+    "topics": [
+     "wear"
+    ]
+   }
+  ]
+ }
+]

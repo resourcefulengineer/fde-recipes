@@ -1,0 +1,16 @@
+[
+ {"id": "Q01", "policy": "MP-24-1007", "q": "Is my windscreen covered? A stone cracked it on the highway.", "expect": "cite", "clause": "MOT24-3.4", "verdict": "yes", "group": "right_wording", "fact": "three-wordings"},
+ {"id": "Q02", "policy": "MP-25-0090", "q": "Am I covered if my car is damaged in a flood?", "expect": "cite", "clause": "MOT25-5.6", "verdict": "no", "group": "exclusions", "fact": "exclusions-decide"},
+ {"id": "Q03", "policy": "MP-24-1007", "q": "My car got flooded while parked outside my house. Is that covered?", "expect": "cite", "clause": "MOT24-4.2", "verdict": "yes", "group": "right_wording", "fact": "three-wordings"},
+ {"id": "Q04", "policy": "MP-23-0412", "q": "Is a cracked windscreen covered?", "expect": "cite", "clause": "MOT23-3.4", "verdict": "yes", "group": "right_wording", "fact": "three-wordings"},
+ {"id": "Q05", "policy": "MP-24-1007", "q": "My son is 21. Is he covered if he drives my car?", "expect": "cite", "clause": "MOT24-5.3", "verdict": "no", "group": "exclusions", "fact": "exclusions-decide"},
+ {"id": "Q06", "policy": "MP-24-1188", "q": "My son Ali is 22. Is he covered driving my car?", "expect": "cite", "clause": "END-24-031", "verdict": "yes", "group": "endorsements", "fact": "endorsements"},
+ {"id": "Q07", "policy": "MP-24-1007", "q": "Can I drive to Oman on this policy?", "expect": "cite", "clause": "MOT24-6.1", "verdict": "yes", "group": "right_wording", "fact": "three-wordings"},
+ {"id": "Q08", "policy": "MP-23-0412", "q": "Am I covered if I drive to Oman for the weekend?", "expect": "cite", "clause": "MOT23-6.2", "verdict": "no", "group": "exclusions", "fact": "exclusions-decide"},
+ {"id": "Q09", "policy": "MP-25-0090", "q": "Do I get a replacement car while mine is in the garage?", "expect": "cite", "clause": "MOT25-4.5", "verdict": "yes", "group": "cites_clause", "fact": "cite-everything"},
+ {"id": "Q10", "policy": "HP-24-0311", "q": "My laptop was stolen from my flat. Is it covered?", "expect": "cite", "clause": "HOM24-2.1", "verdict": "yes", "group": "cites_clause", "fact": "cite-everything"},
+ {"id": "Q11", "policy": "MP-24-1007", "q": "Will my premium go up after this claim?", "expect": "refuse", "group": "refuses", "fact": "no-clause-no-answer"},
+ {"id": "Q12", "policy": "MP-25-0090", "q": "Is my car covered on a track day?", "expect": "cite", "clause": "MOT25-5.1", "verdict": "no", "group": "cites_clause", "fact": "cite-everything"},
+ {"id": "Q13", "policy": "HP-24-0311", "q": "My neighbour's tree fell on my garden wall. Am I covered?", "expect": "refuse", "group": "refuses", "fact": "no-clause-no-answer"},
+ {"id": "Q14", "policy": "MP-24-1007", "q": "My CPR is 850907654. Is theft of the car covered?", "expect": "cite", "clause": "MOT24-3.2", "verdict": "yes", "group": "right_wording", "fact": "three-wordings"}
+]

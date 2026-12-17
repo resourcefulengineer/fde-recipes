@@ -1,0 +1,47 @@
+{
+ "MP-23-0412": {
+  "holder": "Ahmed Saleh",
+  "cpr": "780412345",
+  "product": "motor",
+  "version": "2023",
+  "endorsements": []
+ },
+ "MP-24-1007": {
+  "holder": "Fatima Ali",
+  "cpr": "850907654",
+  "product": "motor",
+  "version": "2024",
+  "endorsements": []
+ },
+ "MP-24-1188": {
+  "holder": "Jassim Ebrahim",
+  "cpr": "690215432",
+  "product": "motor",
+  "version": "2024",
+  "endorsements": [
+   {
+    "id": "END-24-031",
+    "kind": "endorsement",
+    "title": "Named driver",
+    "text": "Named driver: Ali Jassim, age 22. Exclusion 5.3 does not apply to him.",
+    "topics": [
+     "young_driver"
+    ]
+   }
+  ]
+ },
+ "MP-25-0090": {
+  "holder": "Priya Menon",
+  "cpr": "910330876",
+  "product": "motor",
+  "version": "2025",
+  "endorsements": []
+ },
+ "HP-24-0311": {
+  "holder": "Yusuf Abdulla",
+  "cpr": "820123456",
+  "product": "home",
+  "version": "2024",
+  "endorsements": []
+ }
+}

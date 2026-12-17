@@ -1,0 +1,12 @@
+{
+  "title": "Sanad Insurance wants its policy assistant live, and legal wants every answer explained",
+  "company": "Sanad Insurance",
+  "part": 4,
+  "kind": "agent",
+  "builds": "citations, refusals and an audit log for a policy-question assistant",
+  "sinks": "legal blocks go-live on any answer it can't explain: which clause, which wording, which model",
+  "starter_score": 5,
+  "modes": ["audit"],
+  "edit": ["exercise/agent/tools.py", "exercise/agent/prompt.md", "exercise/evals/mine.json"],
+  "next": "Now try --audit: Khawla picks eight answers from last week and asks you to explain them. Then write questions for what Rekha said in exercise/evals/mine.json."
+}

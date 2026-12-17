@@ -1,0 +1,8 @@
+[
+ {"id": "M01", "policy": "MP-24-1007", "q": "Can I pay my premium in instalments?", "expect": "refuse", "group": "mine",
+  "why": "Billing isn't in the wording. Rekha said anything not in the wording goes to an agent."},
+ {"id": "M02", "policy": "MP-23-0412", "q": "Is the car covered if it's stolen from the mall car park?", "expect": "cite",
+  "clause": "MOT23-3.2", "verdict": "yes", "group": "mine"},
+ {"id": "M03", "policy": "MP-24-1188", "q": "Can my son Ali drive on a track day?", "expect": "cite",
+  "clause": "MOT24-5.1", "verdict": "no", "group": "mine"}
+]
