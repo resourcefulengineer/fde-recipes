@@ -1,0 +1,12 @@
+{
+  "title": "Bina Contracting wants an AI that just uses their data",
+  "company": "Bina Contracting",
+  "part": 4,
+  "kind": "build",
+  "builds": "a data ownership map: every field's source of truth, owner and refresh, and where the project lists disagree",
+  "sinks": "no owner for any field, and three versions of the project list that don't agree on what a project is",
+  "starter_score": 3,
+  "modes": ["nextquarter"],
+  "edit": ["exercise/ownership/build_map.py", "exercise/evals/mine.json"],
+  "next": "Now try --nextquarter: March's exports, with new tenders, new contracts and new disagreements. Then write checks for what Gareth and Munira said in exercise/evals/mine.json."
+}

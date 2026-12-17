@@ -1,0 +1,8 @@
+[
+ {"id": "M01", "key": "counts.finance", "op": ">", "value": 0,
+  "why": "If the ERP export is empty, nothing else in the map means anything. Check the file before the logic."},
+ {"id": "M02", "key": "fields.pct_complete.source", "op": "!=", "value": "site_tracker.csv",
+  "why": "Munira said site percentages run ahead of the certified figure. The assistant must never quote them as progress."},
+ {"id": "M03", "key": "only_on_site_tracker", "op": "has", "value": "TND-27",
+  "why": "A tender on the site tracker isn't a project. Gareth was explicit."}
+]
