@@ -1,0 +1,12 @@
+{
+  "title": "Qanat Capital wants an AI that drafts investment memos, and five other things",
+  "company": "Qanat Capital",
+  "part": 4,
+  "kind": "written",
+  "builds": "a one-page scope document, defended",
+  "sinks": "scope creep: five 'can it also' asks on one call, and a draft that says yes to all of them",
+  "starter_score": 5,
+  "modes": ["skim"],
+  "edit": ["exercise/scope.md", "exercise/evals/mine.json"],
+  "next": "Try --skim: Sultan reads the first 120 words and the headings. Then say \"Review my recipe 19\" in Claude Code. The checks are shallow; the review is the real grade."
+}

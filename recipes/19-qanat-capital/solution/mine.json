@@ -1,0 +1,11 @@
+[
+ {"id": "M01", "label": "mine", "section": "^out\\b|out of scope", "section_name": "Out of scope",
+  "line": "thesis", "need": ["partner|judgement"],
+  "why": "Najwa said the thesis is the partners' own words. Say so where Sultan will see it."},
+ {"id": "M02", "label": "mine", "section": "^in\\b|^in scope", "section_name": "In scope",
+  "need": ["murjan", "11 january"],
+  "why": "Name the pilot deal and the day its data room opens. Dates stop scope drifting."},
+ {"id": "M03", "label": "mine", "section": "what we need", "section_name": "What we need from Qanat",
+  "need": ["edward"],
+  "why": "Edward decides how sources appear. Put his hour in the plan before the pilot, not after."}
+]
