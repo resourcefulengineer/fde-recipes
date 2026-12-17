@@ -1,0 +1,8 @@
+[
+  {"id": "M01", "section": "provider", "expect": ["provider use primary"],
+   "why": "the backup costs three times as much: the runbook must say when to switch back"},
+  {"id": "M02", "section": "key", "expect": ["90 days", "expiry"],
+   "why": "the key expires every 90 days: the next date belongs in the runbook"},
+  {"id": "M03", "section": "switch off", "expect": ["shamma", "back on"],
+   "why": "the clinics need to know when texts are back, or they keep phoning"}
+]

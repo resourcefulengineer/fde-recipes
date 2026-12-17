@@ -1,0 +1,30 @@
+reminderctl: control the Rahma General appointment reminder service on rmd-01.
+Run it on rmd-01 as any user in the "reminders" group. Sanjay and Noor are in it.
+
+USAGE
+  reminderctl status                     worker, queue, provider, disk and sending state
+  reminderctl logs [--tail N]            the last N lines of the send log (default 50)
+  reminderctl logs rotate                compress send logs older than 7 days and move
+                                         them to the archive share. Keeps everything.
+  reminderctl worker restart [--from-checkpoint]
+                                         restart the worker. By default it re-runs today's
+                                         batch from the first message. --from-checkpoint
+                                         carries on after the last message that was sent.
+  reminderctl provider use primary|backup
+                                         send through Sawt (primary) or Nida (backup).
+                                         Nida is slower and costs three times as much per
+                                         message. It has its own key and does not expire.
+  reminderctl key reload                 read the Sawt API key again from the vault entry
+                                         SMS-Sawt-API. Put the new key there first.
+  reminderctl pause                      stop sending. Messages queue up, nothing is lost.
+  reminderctl resume [--from-checkpoint] start sending again. By default it re-sends
+                                         today's batch from the first message.
+  reminderctl export --date tomorrow     write tomorrow's appointments, with patient phone
+                                         numbers, to the clinic share as a CSV.
+
+STATUS, WHEN ALL IS WELL
+  worker     running
+  sending    on
+  provider   sawt  ok
+  queue      12    oldest 0m    last sent 14:02
+  disk /var  41%

@@ -1,0 +1,12 @@
+{
+  "title": "Rahma General Hospital wants the reminder system handed over",
+  "company": "Rahma General Hospital",
+  "part": 5,
+  "kind": "written",
+  "builds": "a runbook a stranger can follow at 3am",
+  "sinks": "'operated by IT' names nobody, and the people on call have never restarted it",
+  "starter_score": 8,
+  "modes": ["3am"],
+  "edit": ["exercise/runbook.md", "exercise/checks/mine.json"],
+  "next": "Now try --3am: the same four failures, out of hours. Then hand it to someone who has never seen rmd-01 and watch them use it."
+}
