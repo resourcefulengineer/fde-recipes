@@ -1,0 +1,12 @@
+{
+  "title": "Mizan Bank wants another document parser",
+  "company": "Mizan Bank",
+  "part": 5,
+  "kind": "written",
+  "builds": "a product request to the platform team, instead of a fifth parser",
+  "sinks": "four other teams already built one, each paying for the same OCR",
+  "starter_score": 5,
+  "modes": ["yousef"],
+  "edit": ["exercise/request.md", "exercise/checks/mine.json"],
+  "next": "Now try --yousef: the two questions that sank the 2024 request. Then send it to someone who isn't in lending and ask what they'd do with it."
+}

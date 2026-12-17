@@ -1,0 +1,8 @@
+[
+  {"id": "M01", "section": "who needs", "expect": ["arabic"],
+   "why": "four in ten certificates are in Arabic: the service has to read both"},
+  {"id": "M02", "section": "ask", "expect": ["q3|school"],
+   "why": "says when lending needs its first document type live, and why"},
+  {"id": "M03", "section": "not asking", "expect": ["scor", "upload"],
+   "why": "names the two extras Jassim asked for, so Yousef sees the scope is held"}
+]
