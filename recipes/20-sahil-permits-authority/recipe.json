@@ -1,0 +1,12 @@
+{
+  "title": "Sahil Permits Authority wants the demo shipped for permit season",
+  "company": "Sahil Permits Authority",
+  "part": 4,
+  "kind": "written",
+  "builds": "a migration and identity plan",
+  "sinks": "the demo ran on our cloud, our sign-in and an external model API; production is an in-country cloud with its own SSO and no outbound internet",
+  "starter_score": 7,
+  "modes": ["scan"],
+  "edit": ["exercise/plan.md", "exercise/evals/mine.json"],
+  "next": "Now try --scan: the parts of the demo nobody mentioned on the call are in exercise/demo/stack.md. Then say \"Review my recipe 20\" in Claude Code. The checks are shallow; the review is the real grade."
+}

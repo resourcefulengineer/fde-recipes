@@ -1,0 +1,11 @@
+[
+ {"id": "M01", "label": "mine", "section": "model", "section_name": "Model hosting",
+  "need": ["wafa", "40"],
+  "why": "Switching models changes the answers. Re-run the demo's applications and show Wafa the difference before go-live."},
+ {"id": "M02", "label": "mine", "section": "dates|timeline", "section_name": "Dates",
+  "need": ["slip"],
+  "why": "Say what happens if the assessment runs late. Amal will ask."},
+ {"id": "M03", "label": "mine", "section": "who runs", "section_name": "Who runs it",
+  "need": ["farhan", "service desk"],
+  "why": "Amal said Farhan's team runs it, through the Sahab service desk. Write it down."}
+]
