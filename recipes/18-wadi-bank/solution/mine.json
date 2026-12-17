@@ -1,0 +1,17 @@
+[
+ {"id": "M01", "group": "mine", "expect": "process", "intent": "dispute", "secrets": ["4485007712349876"],
+  "call": {"call_id": "WB-9001", "consent": true, "route": "ivr", "lang": "EN", "transcript": [
+   ["agent", "Card number please?"],
+   ["customer", "4485 0077 one two three four nine eight seven six"],
+   ["customer", "I don't recognise a charge from a cinema."]]}},
+ {"id": "M02", "group": "mine", "expect": "process", "intent": "limit_increase",
+  "call": {"call_id": "WB-9002", "consent": null, "route": "branch transfer", "lang": "AR", "transcript": [
+   ["agent", "حولوك من فرع خليفة. المكالمة مسجلة للجودة، عادي؟"],
+   ["customer", "ماشي."],
+   ["customer", "ابغي ارفع الليمت."]]}},
+ {"id": "M03", "group": "mine", "expect": "skip",
+  "call": {"call_id": "WB-9003", "consent": null, "route": "branch transfer", "lang": "EN", "transcript": [
+   ["agent", "You're through from the Ajman branch. Is it OK if we record this call?"],
+   ["customer", "No, please don't."],
+   ["customer", "I want to cancel my card."]]}}
+]

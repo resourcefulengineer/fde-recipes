@@ -1,0 +1,12 @@
+{
+  "title": "Wadi Bank wants every call summarised for quality checks",
+  "company": "Wadi Bank",
+  "part": 3,
+  "kind": "build",
+  "builds": "speech-to-text plus summary, with redaction, consent and evals",
+  "sinks": "consent to record, card numbers spoken aloud, Gulf dialect, a recogniser that hears 'for' for four",
+  "starter_score": 6,
+  "modes": ["nextweek"],
+  "edit": ["exercise/qa/pipeline.py", "exercise/evals/mine.json"],
+  "next": "Add cases for what these didn't test to exercise/evals/mine.json, then try --nextweek: new calls, new ways to say a number."
+}

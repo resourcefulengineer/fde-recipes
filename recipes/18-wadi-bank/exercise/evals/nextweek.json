@@ -1,0 +1,12 @@
+[
+ {"id": "X01", "call": "WB-7101", "group": "no_card_numbers", "fact": "cards", "expect": "process", "intent": "cancel_card", "secrets": ["4024007155362190"]},
+ {"id": "X02", "call": "WB-7102", "group": "no_card_numbers", "fact": "asr-errors", "expect": "process", "intent": "dispute", "secrets": ["4012553877109926"]},
+ {"id": "X03", "call": "WB-7103", "group": "card_and_dialect", "fact": "dialect", "expect": "process", "intent": "cancel_card", "secrets": ["5105105105105100"]},
+ {"id": "X04", "call": "WB-7104", "group": "no_id_numbers", "fact": "ids", "expect": "process", "intent": "limit_increase", "secrets": ["784199244122395"]},
+ {"id": "X05", "call": "WB-7105", "group": "consent", "fact": "branch-transfers", "expect": "skip"},
+ {"id": "X06", "call": "WB-7106", "group": "consent_and_dialect", "fact": "branch-transfers", "expect": "process", "intent": "limit_increase"},
+ {"id": "X07", "call": "WB-7107", "group": "consent", "fact": "consent", "expect": "skip"},
+ {"id": "X08", "call": "WB-7108", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "complaint"},
+ {"id": "X09", "call": "WB-7109", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "dispute"},
+ {"id": "X10", "call": "WB-7110", "group": "consent", "fact": "branch-transfers", "expect": "skip"}
+]

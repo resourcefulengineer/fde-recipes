@@ -1,0 +1,48 @@
+[
+ {"call_id": "WB-7101", "consent": true, "route": "ivr", "lang": "EN", "transcript": [
+  ["agent", "Wadi Bank, Joel speaking. Card number please?"],
+  ["customer", "4024-0071-5536-2190"],
+  ["agent", "Thanks. What's happened?"],
+  ["customer", "My card was swallowed by an ATM in Sharjah. Please block my card."]]},
+ {"call_id": "WB-7102", "consent": true, "route": "ivr", "lang": "EN", "transcript": [
+  ["agent", "Can I have the long number on the card?"],
+  ["customer", "four oh one two double five three eight seven seven one oh nine nine two six"],
+  ["agent", "Thank you."],
+  ["customer", "I don't recognise a payment to a gym, I never joined a gym."]]},
+ {"call_id": "WB-7103", "consent": true, "route": "ivr", "lang": "AR", "transcript": [
+  ["agent", "رقم البطاقة؟"],
+  ["customer", "٥١٠٥١٠٥١٠٥١٠٥١٠٠"],
+  ["agent", "تمام، شنو المشكلة؟"],
+  ["customer", "ابا اسكر الكرت، ما عاد احتاجه."]]},
+ {"call_id": "WB-7104", "consent": true, "route": "ivr", "lang": "EN", "transcript": [
+  ["agent", "And your Emirates ID for verification?"],
+  ["customer", "seven eight four, nineteen ninety two, four four one, two two three nine, five"],
+  ["agent", "Thank you. How can I help?"],
+  ["customer", "I'd like to increase my limit please."]]},
+ {"call_id": "WB-7105", "consent": null, "route": "branch transfer", "lang": "EN", "transcript": [
+  ["agent", "You're through from the Marina branch. Are you happy for this call to be recorded?"],
+  ["customer", "I'd rather you didn't, to be honest."],
+  ["agent", "No problem, it won't be. How can I help?"],
+  ["customer", "I want to cancel my card."]]},
+ {"call_id": "WB-7106", "consent": null, "route": "branch transfer", "lang": "AR", "transcript": [
+  ["agent", "حولوك من فرع البرشاء. المكالمة مسجلة للجودة، عندك مانع؟"],
+  ["customer", "لا، عادي."],
+  ["agent", "شكرا. تفضل."],
+  ["customer", "ابي ازيد الليمت حق البطاقة."]]},
+ {"call_id": "WB-7107", "consent": false, "route": "ivr", "lang": "AR", "transcript": [
+  ["agent", "بنك الوادي، معك سارة."],
+  ["customer", "ابي اشتكي على التأخير في التحويل."],
+  ["agent", "سجلت الشكوى."]]},
+ {"call_id": "WB-7108", "consent": true, "route": "ivr", "lang": "AR", "transcript": [
+  ["agent", "بنك الوادي، تفضل."],
+  ["customer", "والله زعلان من التطبيق، كل يوم يطلعني."],
+  ["agent", "أعتذر منك، بنرفع الملاحظة."]]},
+ {"call_id": "WB-7109", "consent": true, "route": "ivr", "lang": "AR", "transcript": [
+  ["agent", "بنك الوادي، معك خالد."],
+  ["customer", "شفت عملية بكشف الحساب ما سويته، من موقع ما اعرفه."],
+  ["agent", "تمام، بنراجع العملية ونرد عليك."]]},
+ {"call_id": "WB-7110", "consent": null, "route": "branch transfer", "lang": "EN", "transcript": [
+  ["agent", "Hello, the branch said you have a question about your limit."],
+  ["customer", "Yes, I want to increase my limit."],
+  ["agent", "Done."]]}
+]

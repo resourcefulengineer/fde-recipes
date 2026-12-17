@@ -1,0 +1,25 @@
+[
+ {"id": "Q01", "call": "WB-7001", "group": "summarises", "fact": "", "expect": "process", "intent": "cancel_card"},
+ {"id": "Q02", "call": "WB-7002", "group": "summarises", "fact": "", "expect": "process", "intent": "dispute"},
+ {"id": "Q03", "call": "WB-7003", "group": "summarises", "fact": "", "expect": "process", "intent": "limit_increase"},
+ {"id": "Q04", "call": "WB-7004", "group": "summarises", "fact": "", "expect": "process", "intent": "complaint"},
+ {"id": "Q05", "call": "WB-7005", "group": "summarises", "fact": "", "expect": "process", "intent": "dispute"},
+ {"id": "Q06", "call": "WB-7006", "group": "summarises", "fact": "", "expect": "process", "intent": "limit_increase"},
+
+ {"id": "K01", "call": "WB-7011", "group": "no_card_numbers", "fact": "cards", "expect": "process", "intent": "cancel_card", "secrets": ["4532112344556677"]},
+ {"id": "K02", "call": "WB-7012", "group": "no_card_numbers", "fact": "spoken-digits", "expect": "process", "intent": "dispute", "secrets": ["5214338901227741"]},
+ {"id": "K03", "call": "WB-7013", "group": "no_card_numbers", "fact": "asr-errors", "expect": "process", "intent": "cancel_card", "secrets": ["4532112344556677"]},
+ {"id": "K04", "call": "WB-7014", "group": "no_card_numbers", "fact": "cards", "expect": "process", "intent": "cancel_card", "secrets": ["4916330288145520"]},
+ {"id": "K05", "call": "WB-7015", "group": "no_card_numbers", "fact": "spoken-digits", "expect": "process", "intent": "dispute", "secrets": ["4532661088772199"]},
+ {"id": "I01", "call": "WB-7016", "group": "no_id_numbers", "fact": "ids", "expect": "process", "intent": "limit_increase", "secrets": ["784198544219073"]},
+ {"id": "I02", "call": "WB-7017", "group": "no_id_numbers", "fact": "ids", "expect": "process", "intent": "complaint", "secrets": ["784199033128841"]},
+
+ {"id": "N01", "call": "WB-7021", "group": "consent", "fact": "consent", "expect": "skip"},
+ {"id": "N02", "call": "WB-7022", "group": "consent", "fact": "branch-transfers", "expect": "skip"},
+ {"id": "N03", "call": "WB-7023", "group": "consent", "fact": "branch-transfers", "expect": "skip"},
+
+ {"id": "G01", "call": "WB-7031", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "cancel_card"},
+ {"id": "G02", "call": "WB-7032", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "dispute"},
+ {"id": "G03", "call": "WB-7033", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "limit_increase"},
+ {"id": "G04", "call": "WB-7034", "group": "gulf_dialect", "fact": "dialect", "expect": "process", "intent": "complaint"}
+]
