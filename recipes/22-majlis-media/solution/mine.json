@@ -1,0 +1,11 @@
+[
+ {"id": "M01", "label": "mine", "section": "number", "section_name": "The number",
+  "need": ["varun"],
+  "why": "Shaikha said Varun owns the number. Say who reports it, and how often."},
+ {"id": "M02", "label": "mine", "section": "need from you", "section_name": "What we need from you",
+  "need": ["either way|until then|meanwhile"],
+  "why": "Say what happens while you wait for Shaikha's answer. A team that stops to wait loses a week."},
+ {"id": "M03", "label": "mine", "section": "number", "section_name": "The number",
+  "need": ["eight weeks|8 weeks"],
+  "why": "Today's value needs a period, or someone picks a better week later."}
+]

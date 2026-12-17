@@ -1,0 +1,12 @@
+{
+  "title": "Majlis Media wants the recommender project finished, for a new boss",
+  "company": "Majlis Media",
+  "part": 4,
+  "kind": "written",
+  "builds": "a note re-agreeing the success number",
+  "sinks": "the sponsor left mid-project, and the new head wants a different number than the one the plan was built for",
+  "starter_score": 4,
+  "modes": ["forwarded"],
+  "edit": ["exercise/note.md", "exercise/evals/mine.json"],
+  "next": "Now try --forwarded: Shaikha sends your note to the newsroom. Then say \"Review my recipe 22\" in Claude Code. The checks are shallow; the review is the real grade."
+}
