@@ -1,0 +1,8 @@
+[
+ {"id": "M01", "key": "completion_by_shift.night", "op": "<", "value": 0.4,
+  "why": "Biju said the night shift can't log in. If night completion isn't the worst by far, the analysis is wrong or he is."},
+ {"id": "M02", "key": "unfinished_by_screen.login", "op": ">", "value": 300,
+  "why": "Most abandoned sessions should die on the PIN screen, not spread evenly."},
+ {"id": "M03", "key": "worst_store", "op": "==", "value": 104,
+  "why": "Seeb is Biju's store, mostly nights. It should be the worst, and the first to fix."}
+]

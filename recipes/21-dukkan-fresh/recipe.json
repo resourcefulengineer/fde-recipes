@@ -1,0 +1,12 @@
+{
+  "title": "Dukkan Fresh wants staff made to use the shelf-gap tool",
+  "company": "Dukkan Fresh",
+  "part": 4,
+  "kind": "build",
+  "builds": "a feedback prompt for the tool, and an analysis of where staff drop off",
+  "sinks": "nobody asked the floor staff: six taps on a shared tablet, behind a PIN the night shift doesn't have",
+  "starter_score": 4,
+  "modes": ["december"],
+  "edit": ["exercise/tool/feedback.py", "exercise/analysis/dropoff.py", "exercise/evals/mine.json"],
+  "next": "Now try --december: this month's logs, where the biggest drop has moved. Then write checks for what Biju said in exercise/evals/mine.json."
+}
