@@ -1,0 +1,12 @@
+{
+  "title": "Madar Telecom wants someone to maintain the tool",
+  "company": "Madar Telecom",
+  "part": 5,
+  "kind": "build",
+  "builds": "a smaller, simpler tool that someone else can run, with the same output",
+  "sinks": "a big script nobody can run: dead options, scattered config, a secret in the code",
+  "starter_score": 5,
+  "modes": ["edge"],
+  "edit": ["exercise/tool/simrecon.py", "exercise/tool/README.md", "exercise/tool/mine.json"],
+  "next": "Now try --edge: messier exports that the old script quietly handled. Then watch Muna run it from the README, without you."
+}

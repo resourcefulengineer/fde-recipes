@@ -1,0 +1,12 @@
+[
+  {"id": "M01", "why": "a number with dashes and a lowercase status", "date": "2026-12-01",
+   "billing": [{"account_id": "A1", "msisdn": "96550001234", "plan": "Madar Go 5", "billing_status": "SUSPENDED", "start_date": "2025-01-01"}],
+   "network": [{"imsi": "419040000000001", "msisdn": "+965-5000-1234", "status": "active", "activated_at": "2025-01-01T09:00:00"}]},
+  {"id": "M02", "why": "a SIM activated 47 hours before the report date is left out", "date": "2026-12-01",
+   "billing": [{"account_id": "A2", "msisdn": "96550009999", "plan": "Madar Max", "billing_status": "BILLING", "start_date": "2025-01-01"}],
+   "network": [{"imsi": "419040000000002", "msisdn": "+965 5000 2222", "status": "ACTIVE", "activated_at": "2026-11-29T01:00:00"},
+               {"imsi": "419040000000003", "msisdn": "+965 5000 9999", "status": "ACTIVE", "activated_at": "2025-01-01T09:00:00"}]},
+  {"id": "M03", "why": "a billed SIM missing from the network export", "date": "2026-12-01",
+   "billing": [{"account_id": "A3", "msisdn": "0096550003333", "plan": "Madar Biz 20", "billing_status": "BILLING", "start_date": "2025-01-01"}],
+   "network": [{"imsi": "419040000000004", "msisdn": "+965 5000 4444", "status": "BARRED", "activated_at": "2025-01-01T09:00:00"}]}
+]
