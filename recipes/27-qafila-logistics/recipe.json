@@ -1,0 +1,12 @@
+{
+  "title": "Qafila Logistics wants the renewal signed",
+  "company": "Qafila Logistics",
+  "part": 5,
+  "kind": "build",
+  "builds": "the savings number finance will sign, from before and after ops data",
+  "sinks": "a happy customer with no baseline, and finance wants a number",
+  "starter_score": 4,
+  "modes": ["nextyear"],
+  "edit": ["exercise/value/value.py", "exercise/value/mine.json"],
+  "next": "Now try --nextyear: next renewal's data, with another new warehouse. Then write Victoria the one paragraph that explains the number."
+}

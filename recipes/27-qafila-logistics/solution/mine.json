@@ -1,0 +1,20 @@
+[
+  {"id": "M01", "why": "two new warehouses at once, neither counted",
+   "before": [
+     {"week_start": "2025-09-07", "warehouse": "Dammam", "deliveries": "1000", "late": "50", "driver_hours": "300", "fuel_litres": "950", "fuel_sar": "1577.00", "revenue_sar": "21000"},
+     {"week_start": "2025-09-14", "warehouse": "Dammam", "deliveries": "1000", "late": "50", "driver_hours": "300", "fuel_litres": "950", "fuel_sar": "1577.00", "revenue_sar": "21000"}],
+   "after": [
+     {"week_start": "2026-09-06", "warehouse": "Dammam", "deliveries": "1000", "late": "40", "driver_hours": "250", "fuel_litres": "850", "fuel_sar": "1521.50", "revenue_sar": "22300"},
+     {"week_start": "2026-09-13", "warehouse": "Dammam", "deliveries": "1000", "late": "40", "driver_hours": "250", "fuel_litres": "850", "fuel_sar": "1521.50", "revenue_sar": "22300"},
+     {"week_start": "2026-09-06", "warehouse": "Jubail", "deliveries": "500", "late": "40", "driver_hours": "250", "fuel_litres": "700", "fuel_sar": "1253.00", "revenue_sar": "11000"},
+     {"week_start": "2026-09-13", "warehouse": "Hofuf", "deliveries": "300", "late": "30", "driver_hours": "150", "fuel_litres": "450", "fuel_sar": "805.50", "revenue_sar": "6600"}],
+   "expect": {"deliveries": 2000, "annual_saving_sar": 108108.0}},
+  {"id": "M02", "why": "the week of 15 November is peak, the week of 8 November isn't",
+   "before": [
+     {"week_start": "08/11/2025", "warehouse": "DAMMAM", "deliveries": "1000", "late": "50", "driver_hours": "300", "fuel_litres": "950", "fuel_sar": "1577.00", "revenue_sar": "21000"},
+     {"week_start": "15/11/2025", "warehouse": "DAMMAM", "deliveries": "2000", "late": "200", "driver_hours": "800", "fuel_litres": "2400", "fuel_sar": "3984.00", "revenue_sar": "42000"}],
+   "after": [
+     {"week_start": "2026-11-08", "warehouse": "Dammam", "deliveries": "1000", "late": "40", "driver_hours": "250", "fuel_litres": "850", "fuel_sar": "1521.50", "revenue_sar": "22300"},
+     {"week_start": "2026-11-15", "warehouse": "Dammam", "deliveries": "2000", "late": "150", "driver_hours": "700", "fuel_litres": "2300", "fuel_sar": "4117.00", "revenue_sar": "44600"}],
+   "expect": {"deliveries": 1000, "annual_saving_sar": 108108.0}}
+]
