@@ -1,0 +1,12 @@
+{
+  "title": "Barq Power & Water wants a proof of value",
+  "company": "Barq Power & Water",
+  "part": 5,
+  "kind": "build",
+  "builds": "a working slice by week three: one question, one team, their real data",
+  "sinks": "six weeks of slides and nothing running, built for everyone instead of someone",
+  "starter_score": 5,
+  "modes": ["nextweek"],
+  "edit": ["exercise/slice/run.py", "exercise/slice/mine.json"],
+  "next": "Now try --nextweek: a new week's export with new shapes of the same problems. Then run it with Shamsa on Sunday morning."
+}
